@@ -30,6 +30,7 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - **Not today:** move a task to tomorrow, the weekend or next week from its peek card, its Focus card or the row menu.
   - **Time zone travel mode:** a banner asks whether timed tasks keep their clock times.
   - Tested in the test copy. Published as Artifact Version 297 (app version 391).
+- **Dashboard project order (2026-11-29):** the Projects section and Quick add's project menu follow Execution Order, then the Projects view. "— No project" is first in that menu. Synced 203 tasks and 17 projects; published as Artifact Version 300 (app version 394).
 
 ## What still needs work
 - **Feature Menu picks** (https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk): build one section at a time, in menu order, starting each only when I say so. Sections 1 and 2 are built. Next:

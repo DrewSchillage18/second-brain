@@ -85,3 +85,10 @@
 - **Why:** I called both complete after the last round of changes.
 - **Source:** Claude Code chat, 2026-11-28 to 2026-11-29.
 - **Status:** Current
+
+## Dashboard project lists follow Execution Order
+- **Date:** 2026-11-29
+- **Decision:** The Dashboard's Projects section and Quick add's project menu list projects in Execution Order's order first, then the rest in the Projects view's order (pinned first). "— No project" is first in the Quick add menu. The Projects section still shows up to 5 started projects.
+- **Why:** that's the order I actually work in.
+- **Source:** Claude Code chat, 2026-11-29.
+- **Status:** Current
