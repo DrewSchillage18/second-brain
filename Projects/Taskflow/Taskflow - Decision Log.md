@@ -51,3 +51,37 @@
 - **Why:** `app/` and the published Artifact both change with every edit, and the backups folder only holds data, so there was no lasting copy of a good version of the app.
 - **Source:** Claude Code chat, 2026-11-25.
 - **Status:** Current
+
+## Feature Menu picks built one section at a time
+- **Date:** 2026-11-29
+- **Decision:** I picked my last-round features from the Taskflow Feature Menu (https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk). They're built one section at a time, in menu order, and each section starts only when I say so. Before they're built:
+  - Install as an app and Phone sync need my OK after a walkthrough.
+  - Phone layout needs an interactive phone prototype of the whole app.
+  - Sounds need a playable Sound Menu.
+- **Why:** I want to check each section before the next starts, and to see the phone and sound designs before they go in.
+- **Source:** Claude Code chat, 2026-11-29.
+- **Status:** Current
+
+## Smart quick add replaces Quick add
+- **Date:** 2026-11-29
+- **Decision:** The Dashboard's Quick add is now Smart quick add. It reads dates, times, "due …" or "by …", #project, !priority and @place, and shows them as chips before Enter. × on a chip keeps those words in the name, and the ✨ Smart chip turns the whole thing off. It also works in ⌘K and in a new task's title, but only while the task is new, so older titles never change.
+- **Why:** one box that does both is simpler than switching between two, and plain typing still works the same.
+- **Source:** Claude Code chat, 2026-11-29.
+- **Status:** Current
+
+## Backups go only to this Mac; the app stays open to my phone
+- **Date:** 2026-11-29
+- **Decision:** `taskflow_server.py` hands out and saves backups only when the connection really comes from this Mac. It checks the connecting address, which can't be faked. Other devices on the Wi‑Fi can still open the app. The server was not locked to this Mac entirely.
+- **Why:** the old check trusted a name any device could fake, so anyone on my Wi‑Fi could have downloaded my backups. Locking the whole server would have stopped me using Taskflow on my phone.
+- **Source:** Claude Code chat, 2026-11-29. Tested through the Mac's Wi‑Fi address: the app loads, but backups are refused.
+- **Status:** Current
+
+## View animations and project bands are complete
+- **Date:** 2026-11-29
+- **Decision:**
+  - Each Dashboard view tile plays its picked hover picture, with Play all hidden behind "Views". No picture ever touches text.
+  - Project colour bands start in the icon colour and fade lighter in Light mode or darker in Dark mode. A project's tasks use the same band.
+  - Both are finished.
+- **Why:** I called both complete after the last round of changes.
+- **Source:** Claude Code chat, 2026-11-28 to 2026-11-29.
+- **Status:** Current

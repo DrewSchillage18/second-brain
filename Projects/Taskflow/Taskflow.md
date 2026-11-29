@@ -4,4 +4,4 @@
 
 ## Contents
 - [[Taskflow - Current Brief]] — Goal, what works today, what still needs work, next milestone.
-- [[Taskflow - Decision Log]] — Dated decisions: automatic backups built into the server (2026-11-17); Motion setting, project colour from the icon, and frozen release copies (2026-11-25); Insert between and Unlocks, Distraction-free, and the final polish (2026-11-28).
+- [[Taskflow - Decision Log]] — Dated decisions: automatic backups built into the server (2026-11-17); Motion setting, project colour from the icon, and frozen release copies (2026-11-25); Insert between and Unlocks, Distraction-free, and the final polish (2026-11-28); Feature Menu picks by section, Smart quick add, backups locked to this Mac, and animations complete (2026-11-29).

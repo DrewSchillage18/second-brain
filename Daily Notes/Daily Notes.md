@@ -15,3 +15,4 @@ New daily notes start from [[Daily Note]] in [[Templates]].
 - [[2026-11-23]] — Evening wrap-up only: Taskflow app files changed; no vault changes.
 - [[2026-11-25]] — Taskflow checkpoint: motion update published (Artifact Version 276) and frozen as release v363.
 - [[2026-11-28]] — Taskflow checkpoint: polish update published (Artifact Version 283), data synced, frozen as release v373.
+- [[2026-11-29]] — Taskflow checkpoint: view pictures done, Smart quick add, paste and templates built, server backups locked to this Mac (Artifact Version 296), frozen as release v388.

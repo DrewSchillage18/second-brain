@@ -2,7 +2,7 @@
 Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, which I no longer use.
 
 ## Last reviewed
-2026-11-28
+2026-11-29
 
 ## What works today
 - Dragging a task card between columns on the Status board updates its status (tested).
@@ -15,13 +15,34 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - Paragraph colours that replace colours set on parts of the text.
   - All 21 Polish Menu picks, including the ⌘K command menu, hover peek cards, milestone cards and the overdue count on the tab icon.
   - Tested in the test copy. Published as Artifact Version 283 (app version 373) with 198 tasks and 16 projects synced.
+- **Quick add update (checkpoint, 2026-11-29):**
+  - The Dashboard view pictures are complete: 11 hover animations, plus a hidden Play all switch under "Views".
+  - The project colour bands are complete: thicker, animated, shrink on scroll, and the same gradient on a project's tasks.
+  - Polish fixes: overdue pulse, smooth Schedule glows, the pinned checklist bar, no sideways scrolling, and a sliding side menu.
+  - Tidy one-line Waiting On and Unlocks rows.
+  - From the Feature Menu, section 1: **Smart quick add** (replaces Quick add; also in ⌘K and a new task's title), **Paste a list** and **Task templates**.
+  - The server gives backups only to this Mac. The phone can still open the app over Wi‑Fi.
+  - Tested in the test copy. Published as Artifact Version 296 (app version 388) with 198 tasks and 16 projects synced.
+- **Remember and plan time (Feature Menu, section 2, 2026-11-29):**
+  - **Reminders:** a Remind me field, a bell in the top bar, and reminder cards with Done and Snooze.
+  - **Time estimates:** an Estimate field that sets the Planner block length, plus "Estimates vs actual" in Insights → Time Log.
+  - **Overbooked day warning** in the Planner.
+  - **Not today:** move a task to tomorrow, the weekend or next week from its peek card, its Focus card or the row menu.
+  - **Time zone travel mode:** a banner asks whether timed tasks keep their clock times.
+  - Tested in the test copy. Published as Artifact Version 297 (app version 391).
 
 ## What still needs work
-- Dashboard view pictures: choose one per view in the Taskflow Polish Menu (round 2), send the picks, then build them.
+- **Feature Menu picks** (https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk): build one section at a time, in menu order, starting each only when I say so. Sections 1 and 2 are built. Next:
+  - Find and sort faster: Saved views, Waiting follow-ups, Keyboard triage (its keys go in the "?" list and the Shortcut sheet), Tags.
+  - Plan and build habits: Plan my day, Project target dates, Weekly review notification.
+  - Your data, in and out: Calendar feed, CSV export, Backup check, Import from CSV/Notion.
+  - On the go: Install as an app, Phone layout, Phone sync.
+  - Small touches: Shortcut sheet, Upcoming repeats, Sounds, Automatic carry-over.
+- **On the go needs my OK first:** Install as an app and Phone sync were explained in chat on 2026-11-29. Phone layout needs an interactive phone prototype of the whole app first. Sounds start with a playable Sound Menu.
 - Polish: confirm on screen the circle theme reveal, the drop ring with a real drag, and the overdue badge on the tab inside the Artifact page.
 - Recurring tasks: built on 2026-11-22; check with a real task that finishing it creates the next one on the correct date.
 - Backup and restore: Verify that a real-data restore recovers all current tasks and Library contents.
-- Mobile access: be able to view and add tasks away from my computer.
+- Mobile access: be able to view and add tasks away from my computer. I already open Taskflow on my phone over Wi‑Fi, but that copy is separate: its changes don't reach the Mac and aren't backed up. The On the go picks (Phone layout, Phone sync, Install as an app) cover this.
 - Motion: confirm on screen with a real mouse the few effects the test copy couldn't show (tilted card while dragging, Planner block bounce, Library card tilt, "Step cleared ✓", idle logo breathing).
 
 ## Next milestone
@@ -32,8 +53,8 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
 - Project folder: `~/Documents/Claude/Taskflow`
 - Run it with `python3 taskflow_server.py`, then open http://localhost:8766
 - Online copy (pinned Artifact): https://claude.ai/artifact/UVFqh4APqxpWga4FxhnkwG
-- Frozen release copies: `Taskflow/releases/` (latest: `2026-11-28 polish update (v373)`, with a README on how to go back to it)
-- Design menus (pinned Artifacts): Taskflow Polish Menu https://claude.ai/artifact/XEJbGC4wRyCbmaV5Wp6dSk and Taskflow Motion Menu https://claude.ai/artifact/NhnjvrMAAfphbiXFeEUH61
+- Frozen release copies: `Taskflow/releases/` (latest: `2026-11-29 quick add update (v388)`, with a README on how to go back to it)
+- Design menus (pinned Artifacts): Taskflow Feature Menu https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk, Taskflow Polish Menu https://claude.ai/artifact/XEJbGC4wRyCbmaV5Wp6dSk and Taskflow Motion Menu https://claude.ai/artifact/NhnjvrMAAfphbiXFeEUH61
 
 Related note: [[Taskflow - Decision Log]]
 
