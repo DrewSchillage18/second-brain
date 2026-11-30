@@ -106,3 +106,17 @@
 - **Why:** the feed holds my task names and dates. A phone version needs a secret link on the Wi‑Fi, and Google Calendar needs a public link. Both send data beyond the Mac.
 - **Source:** Claude Code chat, 2026-11-29. Tested over Wi‑Fi: the feed is refused while the app still loads.
 - **Status:** Current
+
+## Saved views keep placed tasks until I leave
+- **Date:** 2026-11-30
+- **Decision:** In every saved view, a task the view has shown stays in it until I go to another view, even after a change means it no longer matches. It also stays through a layout switch or a trip to the task's page. It resets when I leave or change the view's filters.
+- **Why:** when I drop a task into "Needs scheduling" on the Planner, I want to keep adjusting its time instead of watching it disappear.
+- **Source:** Claude Code chat, 2026-11-30.
+- **Status:** Current
+
+## Tags describe how I'll do a task
+- **Date:** 2026-11-30
+- **Decision:** I use seven tags: Research, AI session, Reach out, Money, Eversite, Quick and Deep work. Projects say what a task is part of, Places say where, and Tags say how. There are no Errands or Phone call tags, because Places and Reach out already cover them. "Calls to make" uses the Reach out tag, and "Quick wins" uses the Quick tag.
+- **Why:** batching similar work without keeping track of the same thing in two places.
+- **Source:** Claude Code chat, 2026-11-30.
+- **Status:** Current

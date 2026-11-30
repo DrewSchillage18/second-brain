@@ -2,7 +2,7 @@
 Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, which I no longer use.
 
 ## Last reviewed
-2026-11-29
+2026-11-30
 
 ## What works today
 - Dragging a task card between columns on the Status board updates its status (tested).
@@ -37,12 +37,23 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - **Your data, in and out:** CSV export, Check my backup, Import tasks (CSV or Notion), and a Calendar feed for Apple Calendar on this Mac.
   - **Small touches:** the ? Shortcut sheet, Upcoming repeats, and Automatic carry-over of Daily Goals.
   - Tested in the test copy. Synced 204 tasks and 18 projects; published as Artifact Version 306 (app version 400).
+- **Sounds, saved views and tags (2026-11-30):**
+  - **Sounds** from my Sound Menu picks. Use the Sounds switch under Motion; it's Off by default.
+  - **One hover peek card** on every task in every view.
+  - **Not today** is in the task menu (⋯ or right-click) and on the task page.
+  - **Saved views:** Month and Timeline can save views, and views reopen in their saved layout. There are eight starter views. Placed tasks stay put until I leave the view.
+  - **Side menu:** the Views and Saved views groups fold.
+  - **Seven tags** on my open tasks: Research, AI session, Reach out, Money, Eversite, Quick and Deep work.
+  - **Follow-ups:** labelled "Follow up · date" in Upcoming.
+  - **Waiting box:** Recent name chips, each with a × to remove it.
+  - Tested in the test copy. Synced 211 tasks and 18 projects; published as Artifact Version 322 (app version 417).
 
 ## What still needs work
 - **Feature Menu picks** (https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk): build one section at a time, starting each only when I say so.
-  - Sections 1 to 5 are built, and so are three of the four Small touches. What's left:
-  - **Sounds:** I'm choosing in the Taskflow Sound Menu (https://claude.ai/artifact/B4RzTUQsiLuRVbc9ThLf7W). They get built from the list I paste back, and stay off until I turn them on.
+  - Sections 1 to 5 and all of Small touches (including Sounds) are built. What's left:
   - **On the go comes last:** Install as an app, Phone layout and Phone sync. Install as an app and Phone sync need my OK (explained in chat on 2026-11-29). Phone layout needs an interactive phone prototype of the whole app first.
+- **Tasks redesign:** replace the Tasks table with a non-table look that keeps every feature. I pick one of six options in the Tasks Redesign Menu (https://claude.ai/artifact/McVehSpUT6tGMbX1fCri1j), and only that one gets built.
+- **Library tabs keep their page:** Lists and Notes each remember the open page. Saved for later; build only when I say I'm ready.
 - **Calendar feed:** subscribing in Apple Calendar is my step (Schedule › Calendar feed › Add to Apple Calendar). I still need to decide whether the feed should also reach my phone or Google Calendar. It's Mac-only for now.
 - Polish: confirm on screen the circle theme reveal, the drop ring with a real drag, and the overdue badge on the tab inside the Artifact page.
 - Recurring tasks: built on 2026-11-22; check with a real task that finishing it creates the next one on the correct date.
