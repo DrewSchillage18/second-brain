@@ -6,3 +6,4 @@
 - [[Welcome]] — Obsidian's starter note.
 - [[create a link]] — Empty note created by the starter note's link.
 - [[Claude Connection Test]] — Test note from first connecting Claude to the vault.
+- [[Weekly Review 2026-11-22]] — First weekly tidy-up: nothing to fix; one failed backup push and a possibly missed evening wrap-up to check.

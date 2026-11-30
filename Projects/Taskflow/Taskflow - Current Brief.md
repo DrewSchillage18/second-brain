@@ -31,23 +31,27 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - **Time zone travel mode:** a banner asks whether timed tasks keep their clock times.
   - Tested in the test copy. Published as Artifact Version 297 (app version 391).
 - **Dashboard project order (2026-11-29):** the Projects section and Quick add's project menu follow Execution Order, then the Projects view. "— No project" is first in that menu. Synced 203 tasks and 17 projects; published as Artifact Version 300 (app version 394).
+- **Feature Menu sections 3 to 5, and Small touches (2026-11-29):**
+  - **Find and sort faster:** Tags, Saved views, Waiting follow-ups and Keyboard triage.
+  - **Plan and build habits:** Plan my day, Project target dates with a forecast, and a Weekly review reminder.
+  - **Your data, in and out:** CSV export, Check my backup, Import tasks (CSV or Notion), and a Calendar feed for Apple Calendar on this Mac.
+  - **Small touches:** the ? Shortcut sheet, Upcoming repeats, and Automatic carry-over of Daily Goals.
+  - Tested in the test copy. Synced 204 tasks and 18 projects; published as Artifact Version 306 (app version 400).
 
 ## What still needs work
-- **Feature Menu picks** (https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk): build one section at a time, in menu order, starting each only when I say so. Sections 1 and 2 are built. Next:
-  - Find and sort faster: Saved views, Waiting follow-ups, Keyboard triage (its keys go in the "?" list and the Shortcut sheet), Tags.
-  - Plan and build habits: Plan my day, Project target dates, Weekly review notification.
-  - Your data, in and out: Calendar feed, CSV export, Backup check, Import from CSV/Notion.
-  - On the go: Install as an app, Phone layout, Phone sync.
-  - Small touches: Shortcut sheet, Upcoming repeats, Sounds, Automatic carry-over.
-- **On the go needs my OK first:** Install as an app and Phone sync were explained in chat on 2026-11-29. Phone layout needs an interactive phone prototype of the whole app first. Sounds start with a playable Sound Menu.
+- **Feature Menu picks** (https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk): build one section at a time, starting each only when I say so.
+  - Sections 1 to 5 are built, and so are three of the four Small touches. What's left:
+  - **Sounds:** I'm choosing in the Taskflow Sound Menu (https://claude.ai/artifact/B4RzTUQsiLuRVbc9ThLf7W). They get built from the list I paste back, and stay off until I turn them on.
+  - **On the go comes last:** Install as an app, Phone layout and Phone sync. Install as an app and Phone sync need my OK (explained in chat on 2026-11-29). Phone layout needs an interactive phone prototype of the whole app first.
+- **Calendar feed:** subscribing in Apple Calendar is my step (Schedule › Calendar feed › Add to Apple Calendar). I still need to decide whether the feed should also reach my phone or Google Calendar. It's Mac-only for now.
 - Polish: confirm on screen the circle theme reveal, the drop ring with a real drag, and the overdue badge on the tab inside the Artifact page.
 - Recurring tasks: built on 2026-11-22; check with a real task that finishing it creates the next one on the correct date.
-- Backup and restore: Verify that a real-data restore recovers all current tasks and Library contents.
+- Backup and restore: Verify that a real-data restore recovers all current tasks and Library contents. The new "Check my backup" button does this. It matched on the test copy; run it on the localhost copy after reloading.
 - Mobile access: be able to view and add tasks away from my computer. I already open Taskflow on my phone over Wi‑Fi, but that copy is separate: its changes don't reach the Mac and aren't backed up. The On the go picks (Phone layout, Phone sync, Install as an app) cover this.
 - Motion: confirm on screen with a real mouse the few effects the test copy couldn't show (tilted card while dragging, Planner block bounce, Library card tilt, "Step cleared ✓", idle logo breathing).
 
 ## Next milestone
-- Verify that a real-data restore recovers all current tasks and Library contents.
+- Verify that a real-data restore recovers all current tasks and Library contents: reload the localhost tab, then click "Check my backup" in the side menu.
 - Check with a real task that finishing a repeating task creates its next one on the correct date.
 
 ## Where to look
@@ -55,7 +59,7 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
 - Run it with `python3 taskflow_server.py`, then open http://localhost:8766
 - Online copy (pinned Artifact): https://claude.ai/artifact/UVFqh4APqxpWga4FxhnkwG
 - Frozen release copies: `Taskflow/releases/` (latest: `2026-11-29 quick add update (v388)`, with a README on how to go back to it)
-- Design menus (pinned Artifacts): Taskflow Feature Menu https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk, Taskflow Polish Menu https://claude.ai/artifact/XEJbGC4wRyCbmaV5Wp6dSk and Taskflow Motion Menu https://claude.ai/artifact/NhnjvrMAAfphbiXFeEUH61
+- Design menus (pinned Artifacts): Taskflow Sound Menu https://claude.ai/artifact/B4RzTUQsiLuRVbc9ThLf7W, Taskflow Feature Menu https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk, Taskflow Polish Menu https://claude.ai/artifact/XEJbGC4wRyCbmaV5Wp6dSk and Taskflow Motion Menu https://claude.ai/artifact/NhnjvrMAAfphbiXFeEUH61
 
 Related note: [[Taskflow - Decision Log]]
 

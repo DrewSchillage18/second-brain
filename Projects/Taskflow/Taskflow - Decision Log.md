@@ -92,3 +92,17 @@
 - **Why:** that's the order I actually work in.
 - **Source:** Claude Code chat, 2026-11-29.
 - **Status:** Current
+
+## On the go is the last Feature Menu section
+- **Date:** 2026-11-29
+- **Decision:** Small touches (Shortcut sheet, Upcoming repeats, Sounds, Automatic carry-over) was built before On the go. On the go (Install as an app, Phone layout, Phone sync) comes after everything else.
+- **Why:** I want the phone work to be the final section. Small touches didn't depend on it.
+- **Source:** Claude Code chat, 2026-11-29.
+- **Status:** Current
+
+## Calendar feed and backup check stay on this Mac
+- **Date:** 2026-11-29
+- **Decision:** The calendar feed (`/calendar.ics`) and the backup check go through the same lock as backups, so only this Mac can read them. The app itself still opens on my phone over Wi‑Fi. Whether the feed should also reach my phone or Google Calendar is still my call.
+- **Why:** the feed holds my task names and dates. A phone version needs a secret link on the Wi‑Fi, and Google Calendar needs a public link. Both send data beyond the Mac.
+- **Source:** Claude Code chat, 2026-11-29. Tested over Wi‑Fi: the feed is refused while the app still loads.
+- **Status:** Current

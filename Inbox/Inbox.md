@@ -9,4 +9,4 @@
 - When Claude files a note, it also updates that folder's index note.
 
 ## Contents
-- [[Weekly Review 2026-11-22]] — First weekly tidy-up: nothing to fix; one failed backup push and a possibly missed evening wrap-up to check.
+- [[Weekly Review 2026-11-29]] — Weekly tidy-up: nothing to fix besides archiving last week's review; one week-old open item to check.
