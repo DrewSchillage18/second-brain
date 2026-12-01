@@ -137,6 +137,25 @@
 - **Source:** Claude Code chat, 2026-11-30.
 - **Status:** Current
 
+## Tasks view: option A rows with E's drawer
+- **Date:** 2026-12-01
+- **Decision:** The Tasks table is replaced with airy rows from the Tasks Redesign Menu (https://claude.ai/artifact/McVehSpUT6tGMbX1fCri1j).
+  - Each row has the name on top and soft chips underneath for Status, Priority, Project, Do Date and step, plus any property I filter by. Empty properties stay hidden.
+  - The ▸ drawer (option E) holds the rest.
+  - The number turns into a select box. A round tick sets Done and the row stays in place.
+  - A quick add bar at the top works like the Dashboard's.
+  - Saved views use the same rows. Completed keeps its table.
+- **Why:** I didn't like the table's grid and borders. I compared a one-line layout with lined-up chips against two lines in real screenshots and picked two lines.
+- **Source:** Claude Code chat, 2026-12-01.
+- **Status:** Current
+
+## Library top layout and project page order
+- **Date:** 2026-12-01
+- **Decision:** An open list or note uses option C · Cover + toolbar from the Library Top Layouts mockup (https://claude.ai/artifact/XL1ftH1xXyejSQEFYJqcsE): a chips row under the name and one rounded toolbar. On project pages, the Library section sits above Tasks.
+- **Why:** one tidy toolbar instead of loose rows of buttons, and linked notes and lists are the reference I want first on a project.
+- **Source:** Claude Code chat, 2026-12-01.
+- **Status:** Current
+
 ## Tags describe how I'll do a task
 - **Date:** 2026-11-30
 - **Decision:** I use seven tags: Research, AI session, Reach out, Money, Eversite, Quick and Deep work. Projects say what a task is part of, Places say where, and Tags say how. There are no Errands or Phone call tags, because Places and Reach out already cover them. "Calls to make" uses the Reach out tag, and "Quick wins" uses the Quick tag.

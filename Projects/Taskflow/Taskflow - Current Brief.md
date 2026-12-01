@@ -2,7 +2,7 @@
 Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, which I no longer use.
 
 ## Last reviewed
-2026-11-30
+2026-12-01
 
 ## What works today
 - Dragging a task card between columns on the Status board updates its status (tested).
@@ -61,12 +61,29 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
     - A side menu lock.
     - Undo and Redo cover filters and sorts, and return to the right page and scroll spot.
   - Tested in the test copy. Synced 214 tasks and 17 projects; published as Artifact Version 335 (app version 440).
+- **Library, Duplicate and the new Tasks view (2026-12-01):**
+  - **Project pages:** the header no longer shakes on a slow scroll, and Library sits above Tasks.
+  - **Duplicate:** right-click, double-click a project head, the selection bars, or ⌘D.
+  - **Library:**
+    - One-click opening.
+    - A pinned top, with top layout option C (chips row and toolbar).
+    - A note and a list open side by side or as tabs.
+    - Card marks for notes and lists.
+    - Slide animations.
+    - Progress bars pinned under the top.
+    - A faster Lists/Notes switch and smooth folds.
+  - **Tasks view:** the table is replaced by option A rows (name on top, chips underneath) with E's ▸ drawer.
+    - The quick add bar works like the Dashboard's.
+    - Numbers turn into select boxes, and dragging down them selects several.
+    - A round tick keeps the row in place.
+    - Saved views use the same rows. Completed keeps its table.
+  - Tested in the test copy. Synced 213 tasks and 17 projects; published as Artifact Version 347 (app version 470).
 
 ## What still needs work
 - **Feature Menu picks** (https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk): build one section at a time, starting each only when I say so.
   - Sections 1 to 5 and all of Small touches (including Sounds) are built. What's left:
   - **On the go comes last:** Install as an app, Phone layout and Phone sync. Install as an app and Phone sync need my OK (explained in chat on 2026-11-29). Phone layout needs an interactive phone prototype of the whole app first.
-- **Tasks redesign:** replace the Tasks table with a non-table look that keeps every feature. I pick one of six options in the Tasks Redesign Menu (https://claude.ai/artifact/McVehSpUT6tGMbX1fCri1j), and only that one gets built.
+- **Check with my own mouse and trackpad:** the Lists/Notes swipe, the Library animations, a binder fold, and drag-selecting tasks in the new Tasks view.
 - **Library tabs keep their page:** Lists and Notes each remember the open page. Saved for later; build only when I say I'm ready.
 - **Calendar feed:** subscribing in Apple Calendar is my step (Schedule › Calendar feed › Add to Apple Calendar). I still need to decide whether the feed should also reach my phone or Google Calendar. It's Mac-only for now.
 - Estimate alert and White colour: confirm a real desktop notification when an estimate is up, and how the White band looks in Light mode.
