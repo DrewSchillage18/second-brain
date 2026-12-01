@@ -114,6 +114,29 @@
 - **Source:** Claude Code chat, 2026-11-30.
 - **Status:** Current
 
+## Settings pop-up and one header order
+- **Date:** 2026-11-30
+- **Decision:**
+  - Dark mode, Motion, Sounds and the data tools (counts, backup check, Export, Import, Reset) moved into a **Settings pop-up** opened from the bottom of the side menu.
+  - Every view's header orders its buttons the same way: view options, then Filter · Sort · Save view, then export or clean-up, then ＋ New last. Titles never get squeezed; buttons wrap evenly instead.
+- **Why:** I wanted the side menu and the headers to look organized. A pop-up is quicker than a full page, and it keeps my place.
+- **Source:** Claude Code chat, 2026-11-30.
+- **Status:** Current
+
+## "Default" colour is White
+- **Date:** 2026-11-30
+- **Decision:** The icon colour once called Default is now **White**, and a White icon gives a White project band. In Dark mode White icons are pure white; in Light mode they use the text colour so they still show.
+- **Why:** the colour picker said Default while the band said Gray for the same choice.
+- **Source:** Claude Code chat, 2026-11-30.
+- **Status:** Current
+
+## Estimate alert counts from In Progress
+- **Date:** 2026-11-30
+- **Decision:** Estimates are typed freely (like 45m, 1h 20m or 1:15). When a task has been In Progress for its estimate, counted from the last time it went In Progress, Taskflow plays a sound and shows a card with Done, +15 min and +30 min, plus a desktop notification if allowed.
+- **Why:** I want to know when I've spent the time I planned on a task.
+- **Source:** Claude Code chat, 2026-11-30.
+- **Status:** Current
+
 ## Tags describe how I'll do a task
 - **Date:** 2026-11-30
 - **Decision:** I use seven tags: Research, AI session, Reach out, Money, Eversite, Quick and Deep work. Projects say what a task is part of, Places say where, and Tags say how. There are no Errands or Phone call tags, because Places and Reach out already cover them. "Calls to make" uses the Reach out tag, and "Quick wins" uses the Quick tag.

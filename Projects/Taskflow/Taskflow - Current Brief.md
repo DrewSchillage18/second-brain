@@ -47,6 +47,20 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - **Follow-ups:** labelled "Follow up · date" in Upcoming.
   - **Waiting box:** Recent name chips, each with a × to remove it.
   - Tested in the test copy. Synced 211 tasks and 18 projects; published as Artifact Version 322 (app version 417).
+- **To-do batches (2026-11-30, evening):**
+  - **Settings:** a pop-up from the side menu holds Dark mode, Motion, Sounds and the data tools.
+  - **Headers:** every view orders its buttons the same way (view options, Filter · Sort, export, ＋ New). Wrapped lines are split evenly.
+  - **Projects:** filter and sort whole projects, project descriptions, and a tidier project page header.
+  - **Execution Order:** Reorder projects (arrows on each row, plus a drag list).
+  - **Dates and time:** type a date in every date menu, type any Estimate, and get an alert when a task's estimate is up after it goes In Progress.
+  - **Other:**
+    - "Done today" from the Focus ring.
+    - Collapse all / Expand all in the side menu.
+    - White icons and bands.
+    - No empty space at the bottom of pages.
+    - A side menu lock.
+    - Undo and Redo cover filters and sorts, and return to the right page and scroll spot.
+  - Tested in the test copy. Synced 214 tasks and 17 projects; published as Artifact Version 335 (app version 440).
 
 ## What still needs work
 - **Feature Menu picks** (https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk): build one section at a time, starting each only when I say so.
@@ -55,6 +69,7 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
 - **Tasks redesign:** replace the Tasks table with a non-table look that keeps every feature. I pick one of six options in the Tasks Redesign Menu (https://claude.ai/artifact/McVehSpUT6tGMbX1fCri1j), and only that one gets built.
 - **Library tabs keep their page:** Lists and Notes each remember the open page. Saved for later; build only when I say I'm ready.
 - **Calendar feed:** subscribing in Apple Calendar is my step (Schedule › Calendar feed › Add to Apple Calendar). I still need to decide whether the feed should also reach my phone or Google Calendar. It's Mac-only for now.
+- Estimate alert and White colour: confirm a real desktop notification when an estimate is up, and how the White band looks in Light mode.
 - Polish: confirm on screen the circle theme reveal, the drop ring with a real drag, and the overdue badge on the tab inside the Artifact page.
 - Recurring tasks: built on 2026-11-22; check with a real task that finishing it creates the next one on the correct date.
 - Backup and restore: Verify that a real-data restore recovers all current tasks and Library contents. The new "Check my backup" button does this. It matched on the test copy; run it on the localhost copy after reloading.
