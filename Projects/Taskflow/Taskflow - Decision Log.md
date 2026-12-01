@@ -162,3 +162,10 @@
 - **Why:** batching similar work without keeping track of the same thing in two places.
 - **Source:** Claude Code chat, 2026-11-30.
 - **Status:** Current
+
+## Page versions are backed up to this Mac
+- **Date:** 2026-12-01
+- **Decision:** Saved versions of my task, project and note pages are backed up by `taskflow_server.py` to `Taskflow/backups/<host>/versions.json`, plus one dated copy a day (the newest 14 kept). They're kept apart from the 10-minute data snapshots, and they come back on their own if browser storage is wiped. Only this Mac can read them, like the other backups.
+- **Why:** versions live in their own browser storage, so without this a wiped browser would have lost them even though my pages came back. Keeping them out of the snapshots stops 200 snapshots from each carrying megabytes of old text.
+- **Source:** Claude Code chat, 2026-12-01. Tested in the test copy: versions were removed from the browser and came back from the backup.
+- **Status:** Current
