@@ -87,10 +87,13 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - **Lists:** item notes live in each item's body. A body opens under the row, in a side panel or as its own page.
   - **View blocks:** Status board, Items table, Checklist and Progress blocks go in any page from the / menu. Library lists have the same look tabs.
   - Tested in the test copy. Synced 231 tasks and 18 projects; published as Artifact Version 370 (app version 493).
+- **Body views, step 4 (2026-12-02):** Matrix and Execution Order looks (app version 494).
+  - **Matrix:** my four quadrants and a "Not placed yet" strip. **Execution Order:** numbered steps left to right with arrows; ⧗ sets what a card waits on, and loops are blocked.
+  - Both are in the / menu, the look tabs and the Table's Quadrant column. Tested in the test copy. Synced 232 tasks and 18 projects; published as Artifact Version 372 (app version 495).
 
 ## What still needs work
-- **Body views, steps 4 to 6** (picks in `design/body-views/picks-2026-12-02.md`; options page https://claude.ai/artifact/7T6544RTwvudGGLp7jM7Fa): Matrix and Execution Order; then Calendar, Planner, Timeline and Focus with the dates switch; then real tasks, Dashboard tiles, search, templates, day lists and phone layouts. Each step starts when I say so.
-- **Check body views with my own mouse:** dragging cards between board columns, the item side panel, and the toolbar under a project description. Not done yet: lists inside table cells and text boxes, and formatting in picture captions.
+- **Body views, steps 5 and 6** (picks in `design/body-views/picks-2026-12-02.md`; options page https://claude.ai/artifact/7T6544RTwvudGGLp7jM7Fa): Calendar, Planner, Timeline and Focus with the dates switch; then real tasks, Dashboard tiles, search, templates, day lists and phone layouts. Each step starts when I say so.
+- **Check body views with my own mouse:** dragging cards on the board, Matrix and Execution Order, the item side panel, and the toolbar under a project description. Not done yet: lists inside table cells and text boxes, and formatting in picture captions.
 - **Check the body editor with my own mouse and trackpad**, especially Document mode, tables, comments and the always-on toolbar.
 - **Feature Menu picks** (https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk): build one section at a time, starting each only when I say so.
   - Sections 1 to 5 and all of Small touches (including Sounds) are built. What's left:
