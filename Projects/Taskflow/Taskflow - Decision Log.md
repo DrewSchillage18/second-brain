@@ -169,3 +169,13 @@
 - **Why:** versions live in their own browser storage, so without this a wiped browser would have lost them even though my pages came back. Keeping them out of the snapshots stops 200 snapshots from each carrying megabytes of old text.
 - **Source:** Claude Code chat, 2026-12-01. Tested in the test copy: versions were removed from the browser and came back from the backup.
 - **Status:** Current
+
+## The editor toolbar is always shown, and Document mode has no block handles
+- **Date:** 2026-12-01
+- **Decision:**
+  - The body editor's toolbar always shows in its own pinned row above the text. It no longer appears only while I'm editing, and it never covers the Expand all, Aa, Copy, History, Comments and ? buttons.
+  - Insert, Layout, Review, Table and View are the last things to fold into ⋯.
+  - Document mode hides the ⋮⋮ and + block handles, so it reads like a Word page. Right-click still opens the block menu.
+- **Why:** the floating toolbar hid the page's tools row, and showing and hiding it felt unreliable. Document mode should look like a document, not blocks.
+- **Source:** Claude Code chat, 2026-12-01. These replace my interview answers ("show the toolbar while I'm editing", "keep handles on hover").
+- **Status:** Current
