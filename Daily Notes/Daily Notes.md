@@ -18,3 +18,4 @@ New daily notes start from [[Daily Note]] in [[Templates]].
 - [[2026-11-29]] — Taskflow checkpoint: view pictures done, Smart quick add, paste and templates built, server backups locked to this Mac (Artifact Version 296), frozen as release v388.
 - [[2026-11-30]] — Taskflow checkpoint: Sounds, one peek card, saved view upgrades, seven tags and Waiting name chips; data synced (Artifact Version 322).
 - [[2026-12-01]] — Taskflow checkpoint: Library to-dos and top layout C, Duplicate, new Tasks view (option A + E drawer); data synced (Artifact Version 347).
+- [[2026-12-02]] — Taskflow checkpoint: body views steps 1–3 (one text system, Lists, view blocks); data synced (Artifact Version 370).

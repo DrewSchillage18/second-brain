@@ -82,9 +82,15 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - Fixes, selection, toolbar, paragraphs and lists, headings and styles, tables, Lists formatting, versions (backed up by the server), comments and suggestions, inserts, Document mode with PDF and Word, outline, paragraph focus and split view.
   - The toolbar is always shown in its own row. Document mode types like Pages or Word.
   - Tested in the test copy. Synced 231 tasks and 18 projects; published as Artifact Version 366 (app version 489).
+- **Body views, steps 1 to 3 (2026-12-02):** built from my Body Views Interview answers and picks (app versions 490 to 492).
+  - **One text system:** the same typing help everywhere, with only the tools that fit each place. The toolbar shrinks and names the place. Pastes keep what fits, with Undo. Project descriptions take headings, lists and comments.
+  - **Lists:** item notes live in each item's body. A body opens under the row, in a side panel or as its own page.
+  - **View blocks:** Status board, Items table, Checklist and Progress blocks go in any page from the / menu. Library lists have the same look tabs.
+  - Tested in the test copy. Synced 231 tasks and 18 projects; published as Artifact Version 370 (app version 493).
 
 ## What still needs work
-- **Body Views Interview** (https://claude.ai/artifact/TAMos6485Z9ZUejJ2W4Whw): waiting on my answers. Part 1 is one text system (the same typing everywhere, with only the tools that fit each place). Part 2 is Taskflow's views (Execution Order, Status board, Eisenhower matrix) inside notes and lists, kept apart from my real tasks. After I answer, Claude proposes options with visuals and recommends one.
+- **Body views, steps 4 to 6** (picks in `design/body-views/picks-2026-12-02.md`; options page https://claude.ai/artifact/7T6544RTwvudGGLp7jM7Fa): Matrix and Execution Order; then Calendar, Planner, Timeline and Focus with the dates switch; then real tasks, Dashboard tiles, search, templates, day lists and phone layouts. Each step starts when I say so.
+- **Check body views with my own mouse:** dragging cards between board columns, the item side panel, and the toolbar under a project description. Not done yet: lists inside table cells and text boxes, and formatting in picture captions.
 - **Check the body editor with my own mouse and trackpad**, especially Document mode, tables, comments and the always-on toolbar.
 - **Feature Menu picks** (https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk): build one section at a time, starting each only when I say so.
   - Sections 1 to 5 and all of Small touches (including Sounds) are built. What's left:

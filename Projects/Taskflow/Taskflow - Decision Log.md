@@ -196,3 +196,16 @@
 - **Why:** I want typing to feel the same everywhere without cluttering small places. This corrects how I first worded it ("universal bodies"). The details, per place, come from my Body Views Interview answers.
 - **Source:** Claude Code chat, 2026-12-01.
 - **Status:** Current
+
+## Body views: one kind of item set everywhere, built in six steps
+- **Date:** 2026-12-02
+- **Decision:** I took all 15 recommendations on the Body Views Options page:
+  - **Items:** one kind of item set everywhere. A view block in any page holds items, and Library lists get the same look tabs.
+  - **Looks and cards:** cards look like the Tasks view.
+  - **Real tasks:** they come in one at a time, and default board columns are tied to statuses.
+  - **Dates and the Dashboard:** a block's dates stay off Schedule unless I switch them on. Day lists ask on a morning card. Any block can be pinned to the Dashboard.
+  - **Build order:** the text system first, then the views in four steps, each started when I say so.
+  - **Fresh start:** nothing is built from my old examples; every view starts empty at its defaults.
+- **Why:** the recommendations matched what I described in the interview. I deleted the Disney packing list and finished the tomorrow list, so the examples no longer apply.
+- **Source:** Claude Code chat, 2026-12-02. Picks saved in `Taskflow/design/body-views/picks-2026-12-02.md`.
+- **Status:** Current
