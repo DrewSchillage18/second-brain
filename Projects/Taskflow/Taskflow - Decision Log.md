@@ -189,3 +189,10 @@
 - **Why:** Document mode should feel like a document, not blocks. The blocks stay underneath, so normal view is unchanged.
 - **Source:** Claude Code chat, 2026-12-01.
 - **Status:** Current
+
+## One text system, with only the tools that fit each place
+- **Date:** 2026-12-01
+- **Decision:** Every place I type in Taskflow should work the same way: the same keys, bar, autocorrect and so on. Each place only gets the tools that make sense there. Not every place gets everything; for example, no drawings in a project description.
+- **Why:** I want typing to feel the same everywhere without cluttering small places. This corrects how I first worded it ("universal bodies"). The details, per place, come from my Body Views Interview answers.
+- **Source:** Claude Code chat, 2026-12-01.
+- **Status:** Current

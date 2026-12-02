@@ -78,8 +78,14 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
     - A round tick keeps the row in place.
     - Saved views use the same rows. Completed keeps its table.
   - Tested in the test copy. Synced 213 tasks and 17 projects; published as Artifact Version 347 (app version 470).
+- **Body editor rework, all 12 sections (2026-12-01):** Word-level tools in task, project and note bodies, built from my editor interview answers (app versions 473 to 488).
+  - Fixes, selection, toolbar, paragraphs and lists, headings and styles, tables, Lists formatting, versions (backed up by the server), comments and suggestions, inserts, Document mode with PDF and Word, outline, paragraph focus and split view.
+  - The toolbar is always shown in its own row. Document mode types like Pages or Word.
+  - Tested in the test copy. Synced 231 tasks and 18 projects; published as Artifact Version 366 (app version 489).
 
 ## What still needs work
+- **Body Views Interview** (https://claude.ai/artifact/TAMos6485Z9ZUejJ2W4Whw): waiting on my answers. Part 1 is one text system (the same typing everywhere, with only the tools that fit each place). Part 2 is Taskflow's views (Execution Order, Status board, Eisenhower matrix) inside notes and lists, kept apart from my real tasks. After I answer, Claude proposes options with visuals and recommends one.
+- **Check the body editor with my own mouse and trackpad**, especially Document mode, tables, comments and the always-on toolbar.
 - **Feature Menu picks** (https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk): build one section at a time, starting each only when I say so.
   - Sections 1 to 5 and all of Small touches (including Sounds) are built. What's left:
   - **On the go comes last:** Install as an app, Phone layout and Phone sync. Install as an app and Phone sync need my OK (explained in chat on 2026-11-29). Phone layout needs an interactive phone prototype of the whole app first.
