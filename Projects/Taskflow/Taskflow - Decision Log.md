@@ -179,3 +179,13 @@
 - **Why:** the floating toolbar hid the page's tools row, and showing and hiding it felt unreliable. Document mode should look like a document, not blocks.
 - **Source:** Claude Code chat, 2026-12-01. These replace my interview answers ("show the toolbar while I'm editing", "keep handles on hover").
 - **Status:** Current
+
+## Document mode types like Pages or Word
+- **Date:** 2026-12-01
+- **Decision:** In Document mode I type the way I would in Pages or Word, and it becomes ordinary blocks in the normal view.
+  - **Typing:** /, @, [[ and : just type, with no pop-up menus. Only Word's own shortcuts work: - or * for bullets, 1. for numbers, --- for a line.
+  - **Looks:** toggles are always open with no arrows, callouts read as plain paragraphs, and there are no block hints, frames or buttons.
+  - **Menus:** Insert ▾ and the style menu offer only word-processor things (no toggles, callouts, columns, bookmarks, embeds or synced blocks).
+- **Why:** Document mode should feel like a document, not blocks. The blocks stay underneath, so normal view is unchanged.
+- **Source:** Claude Code chat, 2026-12-01.
+- **Status:** Current
