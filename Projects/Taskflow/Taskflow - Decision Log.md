@@ -209,3 +209,38 @@
 - **Why:** the recommendations matched what I described in the interview. I deleted the Disney packing list and finished the tomorrow list, so the examples no longer apply.
 - **Source:** Claude Code chat, 2026-12-02. Picks saved in `Taskflow/design/body-views/picks-2026-12-02.md`.
 - **Status:** Current
+
+## Phone sync: the Mac keeps the main copy, newest edit wins
+- **Date:** 2026-12-02
+- **Decision:** `taskflow_server.py` keeps one main copy; the Mac and the phone merge item by item. A phone's first pairing replaces its data with the Mac's (its old data is backed up on the phone first). When both changed the same item, the newest edit wins and the older copy goes to Recently Deleted as "(older copy from a sync)". The Activity log is not synced.
+- **Why:** I wanted to add and change things on the phone without losing anything, and the Activity log was too big for the phone to store (it made up about 75% of the data).
+- **Source:** Claude Code chat, 2026-12-02. Confirmed working on my real iPhone.
+- **Status:** Current
+
+## Startup animation: each line rolls as soon as it has extended
+- **Date:** 2026-12-03
+- **Decision:** Taskflow plays a startup animation on every open, on the phone and the Mac, always in full: draw-on with straight lines, then each line rolls once as soon as it has finished extending (top barely, middle medium, bottom intense) and lands exactly on the real logo, then the logo zooms and docks into an empty logo spot. The opening sound starts at the roll and follows the Sounds setting.
+- **Why:** I chose Draw-on, Wave roll and Zoom and dock from the options page, then asked for this order. Variants with stronger rolls looked "goofy"; the app's own hover ripple in a single pass per line was the keeper.
+- **Source:** Claude Code chat, 2026-12-02 to 2026-12-03. Previews in `Taskflow/design/startup-combo*.html`.
+- **Status:** Current
+
+## Dark mode is the default theme
+- **Date:** 2026-12-03
+- **Decision:** Dark mode is the default on the desktop and phone apps, in every future version. The Mac's or phone's own light/dark setting no longer decides; only the theme switch does.
+- **Why:** I asked for it, for all future app versions.
+- **Source:** Claude Code chat, 2026-12-03.
+- **Status:** Current
+
+## Phone changes stay phone-only
+- **Date:** 2026-12-03
+- **Decision:** Changes made for the phone must not change the Mac layout. They go in rules that only apply on a narrow screen or a touch screen, and I check the Mac layout again before publishing.
+- **Why:** I wanted to be sure fixing the mobile app never alters the desktop app.
+- **Source:** Claude Code chat, 2026-12-03.
+- **Status:** Current
+
+## Phone layouts for Projects, Month, Planner and Timeline
+- **Date:** 2026-12-03
+- **Decision:** On the phone: Projects as cover cards you scroll up and down (P3); Month as a small month with a day list underneath (M2); Planner one day at a time with a week strip, keeping drag-to-plan (W2); Timeline with no names column and names inside tall two-line bars (T1 and T3 combined).
+- **Why:** my picks from the options page. The Mac layouts are unchanged.
+- **Source:** Claude Code chat, 2026-12-03. Options page: https://claude.ai/artifact/B53jUoLKcnURUCZjKqULP7.
+- **Status:** Current
