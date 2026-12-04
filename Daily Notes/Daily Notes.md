@@ -20,4 +20,4 @@ New daily notes start from [[Daily Note]] in [[Templates]].
 - [[2026-12-01]] — Taskflow checkpoint: Library to-dos and top layout C, Duplicate, new Tasks view (option A + E drawer); data synced (Artifact Version 347).
 - [[2026-12-02]] — Taskflow checkpoint: body views steps 1–3 (one text system, Lists, view blocks); data synced (Artifact Version 370).
 - [[2026-12-03]] — Taskflow checkpoint: body views steps 5–6, fonts, pins, phone app (install, fit, sync), startup animation, dark by default and phone layouts; data synced (Artifact Version 401).
-- [[2026-12-04]] — Taskflow checkpoint: cloud sync and push, shareable copy and demo video, final touches to v567, Notion checked and safe to delete, /decision-catalog skill.
+- [[2026-12-04]] — Taskflow checkpoint: cloud sync and push, shareable copy and demo video, final touches to v567, Notion checked and safe to delete, /decision-catalog skill; 13:05: Mac server in the background, a ＋ New note tile per Library folder, deletions that sync (v571).

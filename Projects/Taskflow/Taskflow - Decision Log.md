@@ -293,3 +293,31 @@
 - **Why:** Taskflow was built to replace Notion, and nothing is left there to move.
 - **Source:** Claude Code chat, 2026-12-04.
 - **Status:** Current
+
+## Each Library folder has its own ＋ New note tile
+- **Date:** 2026-12-04
+- **Decision:** In Library, every folder in a binder ends with its own ＋ New note tile (or ＋ New list): next to the folder's last note on the Mac, below its notes on the phone. The single tile under the last folder (version 560) is gone. A folded folder shows no tile.
+- **Why:** I wanted a tile for Taskflow, Habit Tracker and Obsidian, not one at the bottom. I had read my first request wrongly.
+- **Source:** Claude Code chat, 2026-12-04 (version 568). Replaces the binder-level tile from version 560.
+- **Status:** Current
+
+## The Mac server runs in the background with nohup
+- **Date:** 2026-12-04
+- **Decision:** `taskflow_server.py` runs in the background (`nohup python3 taskflow_server.py > ~/Library/Logs/taskflow-server.log 2>&1 &`) so no Terminal window stays open. I do not give Python Full Disk Access, so there is no start-at-login job; I start the server again after a restart.
+- **Why:** I didn't want a Terminal window on screen all the time. A background job started by macOS cannot read the Documents folder without that broad permission.
+- **Source:** Claude Code chat, 2026-12-04. The unused file `Taskflow/launchd/com.taskflow.server.plist` can be deleted.
+- **Status:** Current
+
+## Deletions are remembered and win over later edits
+- **Date:** 2026-12-04
+- **Decision:** A deleted task, project, list, note, folder, binder or place stays deleted on every device. Each delete is remembered by its id (kept for a year); restoring from Recently Deleted writes a newer marker, and the newest of delete or restore wins. A delete beats an edit of the same item made later on another device (the edited copy is lost). Each device also keeps its own last-agreed copy to merge against. Items inside a list still follow "the newest copy of the whole list wins".
+- **Why:** deleted lists and notes were coming back, and then weren't being deleted on the other device. The cloud keeps only 40 saved copies, and a safety step for open tabs put deleted pages back.
+- **Source:** Claude Code chat, 2026-12-04 (versions 569 and 571). Not yet confirmed on my real devices.
+- **Status:** Current
+
+## sync-taskflow is no longer needed
+- **Date:** 2026-12-04
+- **Decision:** I no longer use `sync-taskflow` for daily work. App changes go live with the deploy command, my data syncs through the cloud, and the pinned Taskflow artifact is only an optional old copy (it also holds a snapshot of my real tasks).
+- **Why:** the cloud copy, the phone and the Mac now stay current without it.
+- **Source:** Claude Code chat, 2026-12-04.
+- **Status:** Current
