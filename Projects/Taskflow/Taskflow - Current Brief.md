@@ -2,7 +2,7 @@
 Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, which I no longer use.
 
 ## Last reviewed
-2026-12-03
+2026-12-04
 
 ## What works today
 - Dragging a task card between columns on the Status board updates its status (tested).
@@ -95,13 +95,25 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
 - **On the go, done (2026-12-02):** all three parts are built and confirmed on my real iPhone.
   - **Install** (manifest and icons), **Phone fit** (the same app on a narrow screen) and **Phone sync** (app 5.35 to 5.37).
   - **Sync:** the server keeps one main copy in `backups/_sync/`; the Mac pairs on its own, and a phone pairs by opening the link in Settings › Sync inside its home-screen app. Devices merge item by item. The Activity log stays on each device.
-  - The server must keep running (`python3 taskflow_server.py` in my own Terminal) or the phone shows Offline.
+  - Since 2026-12-03 the phone syncs through the cloud, so the Mac server no longer has to be running for the phone. The Mac still keeps the local backups (`python3 taskflow_server.py` in my own Terminal).
 - **Startup animation (5.38 to 5.40):** plays on every open, on phone and Mac, in full. Draw-on with straight lines, each line rolls once as soon as it has extended, lands on the real logo, then zooms and docks into an empty logo spot. The opening sound starts at the roll and follows the Sounds setting. Code: `app/splash.js`.
 - **Desktop-app fixes (5.39 to 5.42):** blue Execution Order arrowheads, flat drop-downs, Insights Review centred, the app icon logo at about 70% of the icon (same on desktop and phone), **dark mode as the default theme**, and no lift on hovered Completed rows.
 - **Phone-only fixes (5.43 and 5.44):** top row with Back, Forward, Undo and Redo and no breadcrumb list; hover only under a finger; Dashboard view pictures on the phone; a much lighter Tasks list; Execution Order scrolls with a finger; drag fixes; Library binder tidy; tab bars fit; no zoom or moving ring when typing in a search. My picks: Projects as cover cards, Month as a small month with a day list, Planner one day at a time (drag to plan kept), Timeline with names inside tall bars. Options page: https://claude.ai/artifact/B53jUoLKcnURUCZjKqULP7. Code: `app/mobile.js` and the phone blocks at the end of `styles.css`.
 - Synced 232 tasks and 18 projects; published as Artifact Version 401 (app version 545).
+- **Cloud sync, offline and notifications (2026-12-03, app 5.52 to 5.56):** Taskflow also runs on a free Cloudflare setup, so the phone works with the laptop off and an offline copy opens with no connection. Mac and iPhone sync through it (tasks flow both ways, confirmed). Push notifications for due dates, do dates, overdue, a morning summary, the weekly review and task reminders are sent from the cloud, and a test arrived on my iPhone and my Mac. The Mac's server remembers the cloud link (`backups/_sync/cloud.json`) so a Mac browser never quietly syncs with the local server. See [[Taskflow - Decision Log]].
+- **Sharing (2026-12-03, app 5.57 and 5.58):** a separate public copy for friends and family (empty, no accounts or sync), with a welcome screen, a sample project, a Getting started card, a Help & guide page and a made-up demo video with a natural Mac voice. My own copy only gained a Help & guide button.
+- **Final touches (2026-12-04, versions 559 to 567), all deployed to the cloud copy and share link:** blue bars in the Dashboard Projects tile and its animated view tile; a prompt to take a project out of Completed when a task is added to it; no browser swipe back or forward; lighter Tasks and side menu on the desktop (closed rows no longer draw their property drawers); smooth Execution Order zoom and arrows that redraw when the chart changes; one ＋ New tile below a binder's last folder in the phone Library; and a side menu that stays put while the page slides aside (confirmed working in my desktop app, Safari). **I call Taskflow complete.**
+- **Notion:** checked on 2026-12-04. The workspace is empty and free, nothing needs to move, and it is safe to delete.
 
 ## What still needs work
+- **Check on real devices (added 2026-12-04):**
+  - The share link on my iPhone (welcome screen, Help & guide, Watch the demo).
+  - A real due-date or do-date notification arriving on schedule, with the Mac asleep or off.
+  - The phone in Airplane Mode (the offline copy).
+  - The desktop Execution Order arrows after a zoom or a window resize, and the Library ＋ New tile on my phone.
+- **Cleanup:** delete the "ZZ" test tasks and the old http home-screen icon on my phone.
+- **Pinned Artifact is behind:** it is still at version 558 (Artifact Version 415); the Mac, cloud and share copies are at 567. Republish it only if I want the Artifact up to date.
+- **Not built, only if I ask:** a written guide with screenshots, personal cloud accounts so others get sync and push (Stage 2 of sharing), and a paid or my-own-voice narration.
 - **Phone, still open:**
   - Send the rest of my phone-list item 4 (it was cut off after "Also,").
   - Check the 5.43 and 5.44 phone changes with real touch on my iPhone, especially dragging in the Planner and on the board, Tasks speed, and the new Projects, Month, Planner and Timeline layouts.
@@ -119,7 +131,7 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
 - Polish: confirm on screen the circle theme reveal, the drop ring with a real drag, and the overdue badge on the tab inside the Artifact page.
 - Recurring tasks: built on 2026-11-22; check with a real task that finishing it creates the next one on the correct date.
 - Backup and restore: Verify that a real-data restore recovers all current tasks and Library contents. The new "Check my backup" button does this. It matched on the test copy; run it on the localhost copy after reloading.
-- Mobile access: done. Taskflow runs as an app on my phone and syncs with the Mac over Wi‑Fi while the server is running (the phone's own copy also works away from home but only syncs when the server is reachable).
+- Mobile access: done. Taskflow runs as an app on my phone and syncs with the Mac through the cloud (laptop off is fine); see "Cloud sync, offline and notifications" above.
 - Motion: confirm on screen with a real mouse the few effects the test copy couldn't show (tilted card while dragging, Planner block bounce, Library card tilt, "Step cleared ✓", idle logo breathing).
 
 ## Next milestone
@@ -129,7 +141,9 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
 ## Where to look
 - Project folder: `~/Documents/Claude/Taskflow`
 - Run it with `python3 taskflow_server.py`, then open http://localhost:8766
-- Online copy (pinned Artifact): https://claude.ai/artifact/UVFqh4APqxpWga4FxhnkwG
+- Online copy (pinned Artifact, behind at version 558): https://claude.ai/artifact/UVFqh4APqxpWga4FxhnkwG
+- Cloud copy (my own, with sync and notifications): https://taskflow-b01745e3.drew-tasks-2026.workers.dev. Share copy for friends and family: https://taskflow-app.drew-tasks-2026.workers.dev. Deploy both from the Taskflow folder with `python3 cloud/build.py && (cd cloud && npx wrangler deploy) && python3 share/build.py && (cd share && npx wrangler deploy)`. The video is made with `node video/make-video.mjs`.
+- Design pages are made with the [[Decision Catalog Skill]].
 - Frozen release copies: `Taskflow/releases/` (latest: `2026-11-29 quick add update (v388)`, with a README on how to go back to it)
 - Design menus (pinned Artifacts): Taskflow Sound Menu https://claude.ai/artifact/B4RzTUQsiLuRVbc9ThLf7W, Taskflow Feature Menu https://claude.ai/artifact/7Jb6ramfqVxUGGbXKsDavk, Taskflow Polish Menu https://claude.ai/artifact/XEJbGC4wRyCbmaV5Wp6dSk and Taskflow Motion Menu https://claude.ai/artifact/NhnjvrMAAfphbiXFeEUH61
 

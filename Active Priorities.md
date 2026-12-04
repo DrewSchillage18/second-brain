@@ -14,6 +14,9 @@ The starting point for all open work. Each open item is written down in exactly 
 
 ## Open
 - [ ] **Vault:** Quit and reopen Obsidian, then confirm today's daily note opens automatically.
+- [ ] **Claude artifacts:** choose which of my 21 artifacts to delete and unpin the rest. Recommended: keep 8 (Taskflow, Feature Menu, Motion Menu, Tasks Redesign Menu, Library Top Layouts, Body Views Interview, Startup Animation Options, Taskflow Phone Prototype) and delete 13. All 21 are pinned now.
+- [ ] **Notion:** delete the empty free workspace or account when I'm ready. Nothing needs to move and nothing is being billed. (Checked 2026-12-04.)
+- [ ] **/decision-catalog skill:** use it on a real decision once. If it needs a fix, edit the copy in `Taskflow/skills-staging/`, and delete that folder when the skill works. See [[Decision Catalog Skill]].
 
 ## Completed
 - [x] **Vault:** Fixed the placeholder link in [[Job Template]]. (2026-11-22)

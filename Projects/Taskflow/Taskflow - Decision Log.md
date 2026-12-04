@@ -244,3 +244,52 @@
 - **Why:** my picks from the options page. The Mac layouts are unchanged.
 - **Source:** Claude Code chat, 2026-12-03. Options page: https://claude.ai/artifact/B53jUoLKcnURUCZjKqULP7.
 - **Status:** Current
+
+## Taskflow runs in the cloud, at $0
+- **Date:** 2026-12-03
+- **Decision:** Taskflow is also hosted on a free Cloudflare setup (a Worker with a small database) at https://taskflow-b01745e3.drew-tasks-2026.workers.dev. The Mac and the iPhone sync through it, so the phone works with the laptop off, and an offline copy opens with no connection. The sync key is kept in `~/.taskflow-cloud-key` on the Mac only. Hosting must stay free; paying $0 to $7 a month is the very last resort.
+- **Why:** the phone only worked while the Mac was on and on the same Wi‑Fi, and I wanted to replace the Reminders app too.
+- **Source:** Claude Code chat, 2026-12-03. Confirmed working: tasks flow both ways.
+- **Status:** Current
+
+## Reminders come from the cloud, and the Mac never falls back to its local server
+- **Date:** 2026-12-03
+- **Decision:** Push notifications (due dates, do dates, overdue, a morning summary, the weekly review and task reminders) are sent from the cloud, to the iPhone and to the Mac. The phone builds the list and uploads it, so the cloud never reads my tasks. The Mac's own server remembers the cloud link in `backups/_sync/cloud.json`, so any Mac browser joins the cloud instead of quietly syncing with the local server.
+- **Why:** I wanted reminders with the laptop off, and I didn't want the Mac and the phone to drift apart by syncing with different servers.
+- **Source:** Claude Code chat, 2026-12-03. Confirmed: a test notification arrived on the iPhone and on the Mac.
+- **Status:** Current
+
+## Sharing Taskflow: a clean public copy first, no accounts
+- **Date:** 2026-12-03
+- **Decision:** Friends and family get a separate public copy at https://taskflow-app.drew-tasks-2026.workers.dev. It starts empty, keeps each person's data in their own browser, has no accounts, sync or reminders, and has a welcome screen, a sample project, a Getting started card and a Help & guide page. Personal cloud accounts (so others get sync and push) are built only if I ask. My own copy is unchanged apart from a Help & guide button.
+- **Why:** people I showed Taskflow to wanted to use it. This costs nothing and holds nobody else's data.
+- **Source:** Claude Code chat, 2026-12-03.
+- **Status:** Current
+
+## The demo video is made up, with a natural Mac voice
+- **Date:** 2026-12-03
+- **Decision:** The tutorial video is a scripted tour on made-up example data, not a recording of my own screen, with the Mac's Ava Premium voice (126 seconds). It is built into both copies and plays from the Watch the demo button. A robotic voice was not acceptable.
+- **Why:** I didn't want my own tasks on screen, and I wanted it to sound human.
+- **Source:** Claude Code chat, 2026-12-03. Made with `node video/make-video.mjs`.
+- **Status:** Current
+
+## Side menu: revealed, not slid
+- **Date:** 2026-12-04
+- **Decision:** On the desktop the side menu never moves. Closed, it sits under the page; opening slides the page aside to uncover it, and closing slides the page back over it. The page's real width change happens after the slide.
+- **Why:** my desktop app is Safari (Add to Dock). Safari didn't draw a menu moving in from off screen until it arrived, and the old version hesitated. I confirmed the new one works.
+- **Source:** Claude Code chat, 2026-12-04 (versions 563 to 567).
+- **Status:** Current
+
+## A task added to a Completed project asks to reopen it; no swipe back
+- **Date:** 2026-12-04
+- **Decision:** Adding a task to a Completed project shows a prompt asking whether to take the project out of Completed ("Leave it" stops the prompt for that project until reload). The browser-style swipe back and forward is switched off on the Mac and the phone.
+- **Why:** my final-touches list. Completed projects shouldn't quietly collect open tasks, and swipes shouldn't change pages by accident.
+- **Source:** Claude Code chat, 2026-12-04 (versions 560 and 561).
+- **Status:** Current
+
+## Taskflow is complete; Notion can be deleted
+- **Date:** 2026-12-04
+- **Decision:** After the final touches (version 567) I call Taskflow complete. Notion was checked: its workspace is empty and on the free plan (nothing is billed), all 8 projects from the November export are in Taskflow, and the one real leftover task ("Contact Mrs. Shelley") is skipped on purpose. It is safe to delete. Keep `app/data.notion-original.js` and `app/source/` as the only Notion archive.
+- **Why:** Taskflow was built to replace Notion, and nothing is left there to move.
+- **Source:** Claude Code chat, 2026-12-04.
+- **Status:** Current
