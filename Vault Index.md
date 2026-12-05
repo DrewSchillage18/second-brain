@@ -15,7 +15,7 @@ New to this vault, or need a reminder how it works? Read [[How This Vault Works]
 ## Folders
 - [[Inbox]] — Drop zone: notes for Claude to act on, and Claude's drafts waiting for review.
 - [[Daily Notes]] — One note per day with timestamped work entries. Search each day's `## Index` first.
-- [[Projects]] — One subfolder per project, each with a Current Brief and a Decision Log. Active: [[Taskflow]].
+- [[Projects]] — One subfolder per project, each with a Current Brief and a Decision Log. Active: [[Taskflow]], [[Eversite Sales Automation]].
 - [[Jobs]] — Step-by-step instructions for recurring work, such as [[Checkpoint]].
 - [[Reference]] — Knowledge shared across projects: style, how-tos, checklists.
 - [[Personal]] — Personal projects, preferences and anything about me Claude should know.

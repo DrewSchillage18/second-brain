@@ -11,6 +11,7 @@ The starting point for all open work. Each open item is written down in exactly 
 
 ## Projects
 - **[[Taskflow]]:** open items are in [[Taskflow - Current Brief]] under "What still needs work" and "Next milestone".
+- **[[Eversite Sales Automation]]:** open items are in [[Eversite Sales Automation - Current Brief]] under "What still needs work" and "Next milestone".
 
 ## Open
 - [ ] **Vault:** Quit and reopen Obsidian, then confirm today's daily note opens automatically.

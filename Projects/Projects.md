@@ -9,3 +9,4 @@
 
 ## Contents
 - [[Taskflow]] — Personal task manager app that replaced Notion. Code is in `~/Documents/Claude/Taskflow`.
+- [[Eversite Sales Automation]] — Automated Sales Log (Make + Airtable) and AI-Powered Lead Intelligence. Files are in `~/Documents/ChatGPT/Sales/Eversite-Claude-Code-Workspace`.

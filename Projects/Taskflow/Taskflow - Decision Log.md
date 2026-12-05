@@ -321,3 +321,24 @@
 - **Why:** the cloud copy, the phone and the Mac now stay current without it.
 - **Source:** Claude Code chat, 2026-12-04.
 - **Status:** Current
+
+## Quick add tasks start as Inbox
+- **Date:** 2026-12-04
+- **Decision:** A task made from a quick add bar (Dashboard or Tasks, Mac and phone) starts with the status Inbox. Tasks made with ＋ New or from a checklist item still start as Ready.
+- **Why:** quick capture should wait in Holding to be sorted, not skip straight to Ready.
+- **Source:** Claude Code chat, 2026-12-04 (version 572).
+- **Status:** Current
+
+## View tiles play only on a real hover
+- **Date:** 2026-12-04
+- **Decision:** The animated view tiles on the Dashboard animate and glow only when the mouse really moves onto them (3 pixels or more) or Play all is on, never because the page scrolled under a still pointer.
+- **Why:** tiles playing while scrolling was distracting; Safari sends made-up pointer moves after a scroll, so those are ignored.
+- **Source:** Claude Code chat, 2026-12-04 (versions 573 and 579). Not yet confirmed in the desktop app.
+- **Status:** Current
+
+## A project's icon sits beside its name
+- **Date:** 2026-12-04
+- **Decision:** Everywhere a project is shown, its icon sits directly left of the first line of its name, even when a long name wraps. On the task page the Project field is a two-column layout with the "✓ Completed" badge under the name.
+- **Why:** the icon and name must read as one item.
+- **Source:** Claude Code chat, 2026-12-04 (versions 574 to 578).
+- **Status:** Current

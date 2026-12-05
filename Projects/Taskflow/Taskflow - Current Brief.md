@@ -2,7 +2,7 @@
 Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, which I no longer use.
 
 ## Last reviewed
-2026-12-04
+2026-12-05
 
 ## What works today
 - Dragging a task card between columns on the Status board updates its status (tested).
@@ -107,8 +107,10 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
 - **Deletions that sync (2026-12-04, versions 569 and 571, deployed to the cloud copy and share link):** a list, note, folder, binder, task, project or place deleted on one device now stays deleted on the other, and nothing comes back. Each delete leaves a marker that syncs (the newest delete or restore wins), applying a synced copy no longer puts deleted Library pages back, and each device keeps its own last-agreed copy so it doesn't depend on the cloud's newest 40 copies. Tested with a simulated Mac, phone and cloud; **not yet tried on my real devices.**
 - **The Mac server runs in the background (2026-12-04):** started with `nohup`, so no Terminal window is needed. It does not start by itself after a restart (see "What still needs work"). Code: `taskflow_server.py`. The unused start-at-login file is in `Taskflow/launchd/`.
 - **sync-taskflow is no longer needed for daily use.** App changes go live with the deploy command; data syncs through the cloud.
+- **Small fixes after "complete" (2026-12-04 evening, versions 572 to 579, all deployed to the cloud copy and share link):** a task made from a quick add bar (Dashboard or Tasks, Mac and phone) starts as Inbox, while ＋ New still starts as Ready; the Dashboard view tiles animate and glow only on a real mouse hover or Play all, not when tiles scroll under a still pointer (v579 ignores Safari's made-up pointer moves; **not yet confirmed in the desktop app**); and a project's icon sits beside the first line of its name (task page Project field as a two-column layout, plus pickers, Execution Order headings and card tags).
 
 ## What still needs work
+- **Check the small fixes in my desktop app (added 2026-12-05, version 579):** scroll the Dashboard past the view tiles and confirm none play or glow until I move the mouse onto one; add a new task from each quick add bar and check "Created as Inbox"; look for any project name without its icon beside it (send a screenshot of the screen).
 - **Test deletions on my real devices (added 2026-12-04, both on version 571):** delete a list and a note on the Mac and check they disappear on the iPhone, then do it the other way. Lists and notes that were stuck should clear after the first sync. Deleting something inside a list (an item or section) still follows "the newest copy of the whole list wins".
 - **After a Mac restart,** start the server again: `cd ~/Documents/Claude/Taskflow && nohup python3 taskflow_server.py > ~/Library/Logs/taskflow-server.log 2>&1 &`. Stop it with `pkill -f taskflow_server.py`. A start-at-login job needs Full Disk Access for Python, which I chose not to grant.
 - **Check on real devices (added 2026-12-04):**
@@ -117,7 +119,7 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - The phone in Airplane Mode (the offline copy).
   - The desktop Execution Order arrows after a zoom or a window resize, and the ＋ New note tile in each Library folder on my phone.
 - **Cleanup:** delete the "ZZ" test tasks and the old http home-screen icon on my phone.
-- **Pinned Artifact is behind:** it is still at version 558 (Artifact Version 415); the Mac, cloud and share copies are at 571. Republish it only if I want the Artifact up to date.
+- **Pinned Artifact is behind:** it is still at version 558 (Artifact Version 415); the Mac, cloud and share copies are at 579. Republish it only if I want the Artifact up to date.
 - **Not built, only if I ask:** a written guide with screenshots, personal cloud accounts so others get sync and push (Stage 2 of sharing), and a paid or my-own-voice narration.
 - **Phone, still open:**
   - Send the rest of my phone-list item 4 (it was cut off after "Also,").
