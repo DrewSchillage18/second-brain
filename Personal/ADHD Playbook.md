@@ -212,4 +212,13 @@ Free, research-based self-tests. None of them diagnoses anything: they add data 
 - **Books:** *Taking Charge of Adult ADHD* (Russell Barkley), *Mastering Your Adult ADHD* (Safren and colleagues, CBT workbook), *The Adult ADHD Tool Kit* (Ramsay and Rostain), *How to ADHD* (Jessica McCabe), *ADHD 2.0* (Hallowell and Ratey).
 - **Sites:** CHADD.org for reliable information. ADDitude for ideas.
 - **Tools:** Focusmate, visual timers, Goblin Tools, calendar blocking.
-- **Possible [[Taskflow]] features:** idea inbox, "done means ___" field, active-project cap, plus Goblin Tools-style helpers. Options to pick from: Taskflow ADHD Menu (https://claude.ai/artifact/XnBfy52tP4uZXBaE8EVHmb); seen inside the app: Taskflow ADHD Preview (https://claude.ai/artifact/4W8GrJM5m2tML9R68SzsfZ).
+- **[[Taskflow]] features (built 2026-12-06, version 580):**
+  - Ideas shelf: "idea:" in quick add, with a 7-day cool-off.
+  - "Done means": asked when a task starts, and checked once more before Done.
+  - Finish sprint at 80% of a checklist.
+  - Soft cap of 3 active projects, with Pause.
+  - Estimates from my own history.
+  - Never miss twice.
+  - Shutdown card.
+  - Phone-away nudge.
+  - Details: [[Taskflow - Current Brief]]. The options came from the Taskflow ADHD Menu (https://claude.ai/artifact/XnBfy52tP4uZXBaE8EVHmb).

@@ -342,3 +342,17 @@
 - **Why:** the icon and name must read as one item.
 - **Source:** Claude Code chat, 2026-12-04 (versions 574 to 578).
 - **Status:** Current
+
+## ADHD features: build only my picks from the ADHD Menu, with no AI
+- **Date:** 2026-12-06
+- **Decision:** Taskflow gets the ADHD Menu picks and nothing else: an Ideas shelf ("idea:" in quick add, ⌘K › New idea) with a cool-off before an idea can become a project (7 days, changeable in Settings), an idea count on the Dashboard, and "Make it a project" keeps the idea's note and date. "Done means" on tasks and projects, asked when a task moves to In Progress or opens in Distraction-free, checked once more ("Checked it?") before Done, and a 45-minute Finish sprint at 80% of a checklist. A soft cap on active projects (3, changeable in Settings) with Pause, Finish, Drop or "Go over anyway", and "N of 3 active" on the Dashboard. Estimates corrected from my own Estimates vs actual history. Never miss twice for repeating tasks, a Shutdown card on the Dashboard, and a phone-away nudge. All of it works on the Mac and the phone. No AI features, so no API key.
+- **Why:** these come from my [[ADHD Playbook]]: park ideas instead of starting them, make finish lines visible, and limit how much is active at once. The cap is soft because my low duty score means hard rules get worked around.
+- **Source:** Claude Code chat, 2026-12-06 (version 580), picks pasted from the Taskflow ADHD Menu.
+- **Status:** Current
+
+## Paused projects don't count toward the cap
+- **Date:** 2026-12-06
+- **Decision:** A project can be paused from its page (or from the cap dialog). Active means not paused, not completed and not a sample. A paused project keeps its tasks and shows "Paused" on the Projects board. Resuming it goes through the cap check.
+- **Why:** the cap needs a way to set a project aside without finishing or deleting it. I had 16 open projects when the cap was built.
+- **Source:** Claude Code chat, 2026-12-06 (version 580).
+- **Status:** Current

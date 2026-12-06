@@ -2,7 +2,7 @@
 Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, which I no longer use.
 
 ## Last reviewed
-2026-12-05
+2026-12-06
 
 ## What works today
 - Dragging a task card between columns on the Status board updates its status (tested).
@@ -108,9 +108,20 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
 - **The Mac server runs in the background (2026-12-04):** started with `nohup`, so no Terminal window is needed. It does not start by itself after a restart (see "What still needs work"). Code: `taskflow_server.py`. The unused start-at-login file is in `Taskflow/launchd/`.
 - **sync-taskflow is no longer needed for daily use.** App changes go live with the deploy command; data syncs through the cloud.
 - **Small fixes after "complete" (2026-12-04 evening, versions 572 to 579, all deployed to the cloud copy and share link):** a task made from a quick add bar (Dashboard or Tasks, Mac and phone) starts as Inbox, while ＋ New still starts as Ready; the Dashboard view tiles animate and glow only on a real mouse hover or Play all, not when tiles scroll under a still pointer (v579 ignores Safari's made-up pointer moves; **not yet confirmed in the desktop app**); and a project's icon sits beside the first line of its name (task page Project field as a two-column layout, plus pickers, Execution Order headings and card tags).
+- **ADHD helpers (2026-12-06, version 580, tested in the test copy at Mac and phone sizes, deployed to the cloud copy and share link):** my picks from the Taskflow ADHD Menu, with no AI.
+  - **Ideas:** an Ideas page in the side menu with a count. Start a quick add with "idea:", or use ⌘K › New idea. Ideas never show in Tasks, Today or the Planner. Each idea cools off (7 days by default, set in Settings › ADHD helpers) before "Make it a project" works. The new project keeps the idea's note and date. The Dashboard date line shows "N ideas waiting".
+  - **Done means:** a field under the title of every task and project, also shown on Focus cards, peek cards, Distraction-free and the Finish sprint bar.
+    - Moving a task to In Progress, or opening it in Distraction-free, asks for one (Enter saves, Esc skips).
+    - Marking a task Done when it has one asks "Checked it?" first. "Not yet" keeps it open.
+    - When 80% of a task's checklist is ticked, a "Finish sprint · 45:00" button starts a 45-minute timer bar pinned to the screen, showing the finish line (at the top on the Mac, at the bottom on the phone).
+  - **Project cap:** starting or resuming a project past the cap (3 by default, set in Settings) shows my active projects, each with Pause, Finish or Drop, plus Not now and Go over anyway. Projects can be paused from their page. The Dashboard Projects tile shows "N of 3 active".
+  - **Estimates:** the Estimate field and its pop-up say how long tasks like this really take me, from finished tasks: the same tag first, then the same project, then all tasks, with at least 3 examples. "Use 48m" sets it and keeps my first guess for the next comparison.
+  - **Never miss twice:** a repeating task that slipped once says "Missed once. Do it today to keep it going." on Focus cards and its page. Only a second miss in a row restarts the run.
+  - **Shutdown card on the Dashboard:** it opens from 3 PM, or earlier with Start now. It catches loose ends into Inbox, then I pick tomorrow's top 3, each with a Done means. They get tomorrow's Do Date and become tomorrow's Daily Goals.
+  - **Phone-away nudge:** starting Focus, Distraction-free or a sprint asks "Phone in another room?" (on the phone: "Do Not Disturb on?"), at most every 2 hours.
 
 ## What still needs work
-- **ADHD features (added 2026-12-06):** pick from the Taskflow ADHD Menu (https://claude.ai/artifact/XnBfy52tP4uZXBaE8EVHmb, pinned), then paste my answers to Claude to plan the build. Twenty options from my [[ADHD Playbook]]: idea inbox, "Done means ___", an active-project cap, Goblin Tools-style AI helpers, and playbook extras. See them inside the app first in the Taskflow ADHD Preview (https://claude.ai/artifact/4W8GrJM5m2tML9R68SzsfZ). The AI options need a Claude API key on the cloud copy. Nothing is built yet.
+- **ADHD features (version 580, built 2026-12-06, deployed to the cloud copy and share link on 2026-12-06):** my picks from the Taskflow ADHD Menu are built and tested in the test copy at Mac and phone sizes (see "What works today"). Both sites were checked serving 580. Still to do: (1) reload the localhost tab, and the app on my phone, to get version 580; (2) I have 16 active projects and the cap is 3, so the first new project will ask me to pause some, or I raise the cap in Settings › ADHD helpers; (3) the estimate hint needs 3 finished tasks that had an Estimate and In Progress time (I have 2 so far); (4) try it on my real iPhone. Deploying from Claude's sandbox fails when wrangler's Cloudflare login has expired, so I run the deploy command in my own terminal.
 - **Check the small fixes in my desktop app (added 2026-12-05, version 579):** scroll the Dashboard past the view tiles and confirm none play or glow until I move the mouse onto one; add a new task from each quick add bar and check "Created as Inbox"; look for any project name without its icon beside it (send a screenshot of the screen).
 - **Test deletions on my real devices (added 2026-12-04, both on version 571):** delete a list and a note on the Mac and check they disappear on the iPhone, then do it the other way. Lists and notes that were stuck should clear after the first sync. Deleting something inside a list (an item or section) still follows "the newest copy of the whole list wins".
 - **After a Mac restart,** start the server again: `cd ~/Documents/Claude/Taskflow && nohup python3 taskflow_server.py > ~/Library/Logs/taskflow-server.log 2>&1 &`. Stop it with `pkill -f taskflow_server.py`. A start-at-login job needs Full Disk Access for Python, which I chose not to grant.
