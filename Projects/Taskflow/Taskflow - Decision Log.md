@@ -370,3 +370,10 @@
 - **Why:** I asked for a way to edit the sprint time and suggested Helpers; it sits next to the other helper settings and needs no extra buttons on the task page.
 - **Source:** Claude Code chat, 2026-12-06 (version 581).
 - **Status:** Current
+
+## Attachments are kept on the Mac and in the cloud
+- **Date:** 2026-12-06
+- **Decision:** Attached files stay in Taskflow/files on the Mac and are also copied to the cloud's file store (Cloudflare KV, free plan), so the phone can open them and attach its own. Files from the phone are capped at 25 MB; bigger files attached on the Mac stay on the Mac only. A file link carries a key for that one file, never the sync key.
+- **Why:** I asked for Open and Download to work on both the Mac and the phone; before this, files existed only on the Mac, so the phone could never open them.
+- **Source:** Claude Code chat, 2026-12-06 (version 583).
+- **Status:** Current
