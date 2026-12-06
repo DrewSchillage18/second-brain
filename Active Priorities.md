@@ -18,6 +18,9 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **Claude artifacts:** choose which of my 21 artifacts to delete and unpin the rest. Recommended: keep 8 (Taskflow, Feature Menu, Motion Menu, Tasks Redesign Menu, Library Top Layouts, Body Views Interview, Startup Animation Options, Taskflow Phone Prototype) and delete 13. All 21 are pinned now.
 - [ ] **Notion:** delete the empty free workspace or account when I'm ready. Nothing needs to move and nothing is being billed. (Checked 2026-12-04.)
 - [ ] **/decision-catalog skill:** use it on a real decision once. If it needs a fix, edit the copy in `Taskflow/skills-staging/decision-catalog`, and delete the whole `skills-staging` folder when the skill works. The `_test` folder inside it can be deleted now. See [[Decision Catalog Skill]].
+- [ ] **ADHD experiments:** run the three one-week experiments in [[ADHD Playbook]], one per week, rating each day from 1 to 10. Then write the results in the note and review them with Claude. (Added 2026-12-05.)
+- [ ] **ADHD, prescriber:** at my next appointment, ask when my medication works best and wears off, and whether evening coverage is worth discussing. Questions are in [[ADHD Playbook]].
+- [ ] **ADHD tests:** take the tests listed under "Tests to take" in [[ADHD Playbook]] and write the results there, then have Claude update the playbook from them. (Added 2026-12-05.)
 
 ## Completed
 - [x] **Vault:** Fixed the placeholder link in [[Job Template]]. (2026-11-22)
