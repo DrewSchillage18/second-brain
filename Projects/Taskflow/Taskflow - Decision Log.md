@@ -356,3 +356,17 @@
 - **Why:** the cap needs a way to set a project aside without finishing or deleting it. I had 16 open projects when the cap was built.
 - **Source:** Claude Code chat, 2026-12-06 (version 580).
 - **Status:** Current
+
+## Sync never waits forever, and says when it's stuck
+- **Date:** 2026-12-06
+- **Decision:** Every cloud request has a time limit, a sync run that never finished stops blocking the next one, and an open dialog only delays taking in the other device's changes, never sending this device's own. When this device's changes haven't reached the cloud for 2 minutes, a "Not synced" button shows in the header with the reason, and clicking it retries.
+- **Why:** on 2026-12-06 the Mac and phone silently stopped syncing for hours, and nothing on screen said so. The cause was the cloud database filling up (its old-copy clean-up never ran), now fixed: the cloud deletes old copies before each save and keeps 40.
+- **Source:** Claude Code chat, 2026-12-06 (version 581).
+- **Status:** Current
+
+## The sprint length lives in Settings › Helpers
+- **Date:** 2026-12-06
+- **Decision:** Finish sprint length is a number in Settings › Helpers (45 minutes by default, 5 to 180), synced between devices. The section formerly called "ADHD helpers" is now "Helpers".
+- **Why:** I asked for a way to edit the sprint time and suggested Helpers; it sits next to the other helper settings and needs no extra buttons on the task page.
+- **Source:** Claude Code chat, 2026-12-06 (version 581).
+- **Status:** Current
