@@ -21,6 +21,7 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **ADHD experiments:** run the three one-week experiments in [[ADHD Playbook]], one per week, rating each day from 1 to 10. Then write the results in the note and review them with Claude. (Added 2026-12-05.)
 - [ ] **ADHD, prescriber:** at my next appointment, ask when my medication works best and wears off, and whether evening coverage is worth discussing. Questions are in [[ADHD Playbook]].
 - [ ] **ADHD tests:** take the tests listed under "Tests to take" in [[ADHD Playbook]] and write the results there, then have Claude update the playbook from them. (Added 2026-12-05.)
+- [ ] **Eversite setup:** finish [[Eversite Setup Walkthrough]] in Inbox. (Added 2026-12-07.)
 
 ## Completed
 - [x] **Vault:** Fixed the placeholder link in [[Job Template]]. (2026-11-22)
