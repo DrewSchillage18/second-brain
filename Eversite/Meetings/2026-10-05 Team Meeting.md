@@ -1,16 +1,14 @@
-**Note name:** 2026-10-05 Team Meeting
+---
+type: meeting
+date: 2026-10-05
+meeting_type: team
+attendees:
+  - Eversite team
+granola: https://notes.granola.ai/t/7e9da374-06cd-4c5f-b80d-ffb20974ae3c
+---
+# 2026-10-05 Team Meeting
 
-**Properties to fill in:**
-- date: 2026-10-05
-- meeting_type: team
-- attendees: Eversite team
-- granola: https://notes.granola.ai/t/7e9da374-06cd-4c5f-b80d-ffb20974ae3c
-
-**Original heading in Meeting Summaries:** 1st Team Meeting: (10/5 — 1:30 - 2:00)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Team Introductions and Announcements
 - Drew introduced to the team as new sales hire, focused on boots-on-the-ground local outreach in Hammond, Louisiana
 - Born and raised in Hammond; previously built his own websites independently
@@ -46,3 +44,9 @@
 ### Next Steps
 - **Message Rob about Strawberry Pediatrics domain transfer** — Client needs to move domain from their IT person's Network Solutions account to their own.
 - **Flag website-only clients needing a touchpoint to Carrie** — Proactive outreach to retain clients at risk of switching to AI-built solutions.
+
+## My takeaways
+- 
+
+## Updated notes
+- None
