@@ -9,4 +9,4 @@
 - When Claude files a note, it also updates that folder's index note.
 
 ## Contents
-- [[Weekly Review 2026-11-29]] — Weekly tidy-up: nothing to fix besides archiving last week's review; one week-old open item to check.
+- [[Weekly Review 2026-12-06]] — Weekly tidy-up: indexes and links all fine; a stray Untitled.canvas is back, and the oldest open item is two weeks old.
