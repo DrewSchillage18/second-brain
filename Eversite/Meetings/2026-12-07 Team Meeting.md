@@ -1,16 +1,14 @@
-**Note name:** 2026-12-07 Team Meeting
+---
+type: meeting
+date: 2026-12-07
+meeting_type: team
+attendees:
+  - Eversite team
+granola: https://notes.granola.ai/t/af2f3860-9efe-49ac-a959-20c96566768a
+---
+# 2026-12-07 Team Meeting
 
-**Properties to fill in:**
-- date: 2026-12-07
-- meeting_type: team
-- attendees: Eversite team
-- granola: https://notes.granola.ai/t/af2f3860-9efe-49ac-a959-20c96566768a
-
-**Original heading in Meeting Summaries:** [Next Team Meeting] (Team Updates and Project Status)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 - Knight Outdoor Products: launch call done, finishing touches before go-live
 - La Yuzaland: approved logo, homepage work starting, call scheduled next week
 - Bayoucasion interior pages call complete, edits underway, then to development
@@ -58,3 +56,9 @@
 - Follow up with Beezy this week (Drew)
 - Planned once vehicle is in hand.
 - Send photo of new vehicle to the team (Drew)
+
+## My takeaways
+- 
+
+## Updated notes
+- None

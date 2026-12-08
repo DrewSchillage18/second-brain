@@ -4,7 +4,7 @@ date: 2026-09-30
 meeting_type: coaching
 attendees:
   - Patrick
-granola: none
+granola: (none)
 ---
 # 2026-09-30 Coaching - Patrick kickoff and shared notes
 

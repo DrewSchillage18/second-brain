@@ -1,16 +1,14 @@
-**Note name:** 2026-11-02 Team Meeting
+---
+type: meeting
+date: 2026-11-02
+meeting_type: team
+attendees:
+  - Eversite team
+granola: https://notes.granola.ai/t/c5b4bfae-ed96-4bb0-b3d7-a16ba7b75c78
+---
+# 2026-11-02 Team Meeting
 
-**Properties to fill in:**
-- date: 2026-11-02
-- meeting_type: team
-- attendees: Eversite team
-- granola: https://notes.granola.ai/t/c5b4bfae-ed96-4bb0-b3d7-a16ba7b75c78
-
-**Original heading in Meeting Summaries:** 4th Team Meeting (11/2 — 1:30 - 2:00)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Team Announcements
 - Joe out this week: traveling from southern to northern hemisphere, leaves Thursday (Wednesday US time)
 - Noah on jury duty qualification tomorrow (Tuesday), potential trial Wednesday onward
@@ -40,3 +38,9 @@
 
 ### Next Steps
 - **Identify clients for case studies on the website** — Reach out to Ashley to find suitable candidates; also needed for Renon to add proof/social validation.
+
+## My takeaways
+- 
+
+## Updated notes
+- None

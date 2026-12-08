@@ -1,16 +1,14 @@
-**Note name:** 2026-11-30 Team Meeting
+---
+type: meeting
+date: 2026-11-30
+meeting_type: team
+attendees:
+  - Eversite team
+granola: https://notes.granola.ai/t/c194af96-a7db-49af-971a-e021211cc7e3
+---
+# 2026-11-30 Team Meeting
 
-**Properties to fill in:**
-- date: 2026-11-30
-- meeting_type: team
-- attendees: Eversite team
-- granola: https://notes.granola.ai/t/c194af96-a7db-49af-971a-e021211cc7e3
-
-**Original heading in Meeting Summaries:** 8th Team Meeting: (12/30 — 1:30 - 2:00)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Client Updates and Launches
 - Night Outdoor Products launching Thursday
 - 3 new projects signed for Lyusa Land: 2 wedding venues and the main Lyusa Land website
@@ -52,3 +50,9 @@
 - Tron at night was a highlight
 - Gary baked a homemade apple pie from scratch over Thanksgiving, also made mini pies for neighbors
 - Neighbor put Christmas lights on Gary’s house in return; Gary had to turn off floodlights to avoid washing them out
+
+## My takeaways
+- 
+
+## Updated notes
+- None

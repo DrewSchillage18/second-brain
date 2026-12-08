@@ -1,16 +1,14 @@
-**Note name:** 2026-11-16 Team Meeting
+---
+type: meeting
+date: 2026-11-06
+meeting_type: team
+attendees:
+  - Eversite team
+granola: https://notes.granola.ai/t/082fa01f-bd06-424c-a379-923bcfc2e419
+---
+# 2026-11-16 Team Meeting
 
-**Properties to fill in:**
-- date: 2026-11-16
-- meeting_type: team
-- attendees: Eversite team
-- granola: https://notes.granola.ai/t/082fa01f-bd06-424c-a379-923bcfc2e419
-
-**Original heading in Meeting Summaries:** 6th Team Meeting: (11/16 — 1:30 - 2:00)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Project Updates
 - Precision launched
 - Cajun Pest new homepage approved
@@ -66,3 +64,9 @@
 - **Send Lit Lighting campaign stats to Joe (Wren)** — Screenshot of cost per lead and lead volume so Joe can follow up on his earlier post about crushing it for them.
 - **Record Trello walkthrough video for the team (Carrie)** — Cover how to correctly add action items, especially for web and SEO team members.
 - **Prepare culture lesson to share next week (Dan)** — Dan to present a local word for Brooke ahead of next year's World Cup visit.
+
+## My takeaways
+- 
+
+## Updated notes
+- None

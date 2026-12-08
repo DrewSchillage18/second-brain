@@ -1,16 +1,15 @@
-**Note name:** 2026-10-06 Joe & Rob - Sales process and client handoff
+---
+type: meeting
+date: 2026-10-06
+meeting_type: leadership
+attendees:
+  - Joe Benson
+  - Rob Benson
+granola: https://notes.granola.ai/t/49941242-3838-4b91-afa6-7b7f75e8ec38
+---
+# 2026-10-06 Joe & Rob - Sales process and client handoff
 
-**Properties to fill in:**
-- date: 2026-10-06
-- meeting_type: leadership
-- attendees: Joe Benson, Rob Benson
-- granola: https://notes.granola.ai/t/49941242-3838-4b91-afa6-7b7f75e8ec38
-
-**Original heading in Meeting Summaries:** Joe & Rob | Sales Process & Client Handoff: (10/6 — 1:00 - 2:00)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Prospecting Recap
 - First day of door-knocking went well overall
 - First call was rough but expected; everything improved from there
@@ -83,3 +82,9 @@
 - **Build a pricing cheat sheet from the Slack price sheet** — Covers SEO tiers, ads management fees, and the $999 starter bundle for upcoming appointments.
 - **Watch Eversite YouTube roast videos (link coming via Slack)** — Spot the 5 recurring issues Joe hits every time; builds ability to assess sites before walking in.
 - **Use Slack for pre-appointment prep and quick questions** — Team is available; send URL to Rob or Joe to get a roast lined up for strong-fit prospects.
+
+## My takeaways
+- 
+
+## Updated notes
+- None

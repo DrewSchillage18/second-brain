@@ -1,16 +1,14 @@
-**Note name:** 2026-10-12 Team Meeting
+---
+type: meeting
+date: 2026-10-12
+meeting_type: team
+attendees:
+  - Eversite team
+granola: https://notes.granola.ai/t/4d928faf-77e7-4351-85c1-58c00b8b9139
+---
+# 2026-10-12 Team Meeting
 
-**Properties to fill in:**
-- date: 2026-10-12
-- meeting_type: team
-- attendees: Eversite team
-- granola: https://notes.granola.ai/t/4d928faf-77e7-4351-85c1-58c00b8b9139
-
-**Original heading in Meeting Summaries:** 2nd Team Meeting (10/12 — 1:30 - 2:00)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Project Updates
 - Strawberry Patch launching today in V6 after hours
 - Night Outdoor Products on track; client happy, homepage in V6 with internal pages close behind
@@ -42,3 +40,9 @@
 ### Drew’s Sales Update
 - Strong first few days: knocked on 21 doors, booked first client meetings
 - Follow-ups scheduled from initial appointments; more prospects being identified this week
+
+## My takeaways
+- 
+
+## Updated notes
+- None

@@ -1,16 +1,14 @@
-**Note name:** 2026-10-20 Coaching - Patrick demo performance and buying triggers
+---
+type: meeting
+date: 2026-10-20
+meeting_type: coaching
+attendees:
+  - Patrick
+granola: https://notes.granola.ai/t/c66e7174-105a-4447-b4bc-8c4dabd89f5a
+---
+# 2026-10-20 Coaching - Patrick demo performance and buying triggers
 
-**Properties to fill in:**
-- date: 2026-10-20
-- meeting_type: coaching
-- attendees: Patrick
-- granola: https://notes.granola.ai/t/c66e7174-105a-4447-b4bc-8c4dabd89f5a
-
-**Original heading in Meeting Summaries:** 3rd sales meeting notes: (10/20 — 9:00 - 9:30)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Demo Performance and Prospecting Strategy
 - 8 demos run so far; pricing objection in 6 of them
 - Slicks (automotive tint/accessories): strong web presence and Google visibility, no clear pain point
@@ -49,3 +47,9 @@
 ### Next Steps
 - **Set 3 appointments today** — Patrick's direct challenge; activity and volume are the priority right now.
 - **Let Patrick know once appointments are booked** — Will schedule another call next week to work on closing and objection handling.
+
+## My takeaways
+- 
+
+## Updated notes
+- None

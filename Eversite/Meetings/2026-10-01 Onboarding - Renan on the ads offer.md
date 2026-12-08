@@ -1,16 +1,14 @@
-**Note name:** 2026-10-01 Onboarding - Renan on the ads offer
+---
+type: meeting
+date: 2026-10-01
+meeting_type: onboarding
+attendees:
+  - Renan
+granola: (none)
+---
+# 2026-10-01 Onboarding - Renan on the ads offer
 
-**Properties to fill in:**
-- date: 2026-10-01
-- meeting_type: onboarding
-- attendees: Renan
-- granola: (none)
-
-**Original heading in Meeting Summaries:** Onboarding meeting: the ads offer (10/1 — 11:00 - 11:45)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Key Outcomes
 - Renan (Ads Team Lead at Eversite) delivered a comprehensive onboarding walkthrough to Drew, a new sales representative from Hammond, Louisiana. The session covered Eversite's full paid media methodology across Google Ads and Meta Ads, including keyword research, audience targeting, negative keyword management, landing page optimization, competitive analysis, and AI-powered campaign intelligence tools. Drew gained a thorough understanding of what differentiates Eversite's ads approach — particularly the proprietary AI tooling, the forthcoming client portal, real-time budget monitoring, storm tracking for emergency service clients, and live inventory intelligence for large-inventory clients. No formal decisions or commitments were finalized; the session was purely educational and relationship-building in nature.
 
@@ -156,3 +154,9 @@
 - Renan: Notify Drew of any significant new AI tool launches or platform updates that could be relevant to sales messaging.
 - Drew: Use the free audit offer as a standard sales tactic when engaging prospects currently running ads with other agencies.
 - Drew: When discussing AI with prospects, clarify that Eversite uses AI for research, monitoring, and analysis — but all decisions and implementations are human-reviewed and approved.
+
+## My takeaways
+- 
+
+## Updated notes
+- None

@@ -1,16 +1,14 @@
-**Note name:** 2026-10-19 Team Meeting
+---
+type: meeting
+date: 2026-12-07
+meeting_type: team
+attendees:
+  - Eversite team
+granola: https://notes.granola.ai/t/b97c32e2-5ff6-467f-9bf7-97a752662259
+---
+# 2026-10-19 Team Meeting
 
-**Properties to fill in:**
-- date: 2026-10-19
-- meeting_type: team
-- attendees: Eversite team
-- granola: https://notes.granola.ai/t/b97c32e2-5ff6-467f-9bf7-97a752662259
-
-**Original heading in Meeting Summaries:** 3rd Team Meeting (10/19 — 1:30 - 2:00)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Project Updates (Morgan)
 - Strawberry Patch launched on V6 last week
 - Coastal Medical launching this week (not on V6)
@@ -43,3 +41,9 @@
 - **Email Petris Roofing ranking update (Ashley)** — Share the rankings progress to reinforce retention and momentum.
 - **Send Lit Outdoor Lighting Meta ad stats screenshot (Ren)** — Shareable proof of holiday lighting campaign performance for an X post follow-up.
 - **Research Italian citizenship eligibility** — Talk to dad, consult a genealogist if needed, and contact the Italian consulate or embassy in Louisiana or Miami; paperwork trail is the key step.
+
+## My takeaways
+- 
+
+## Updated notes
+- None

@@ -22,6 +22,11 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **ADHD, prescriber:** at my next appointment, ask when my medication works best and wears off, and whether evening coverage is worth discussing. Questions are in [[ADHD Playbook]].
 - [ ] **ADHD tests:** take the tests listed under "Tests to take" in [[ADHD Playbook]] and write the results there, then have Claude update the playbook from them. (Added 2026-12-05.)
 - [ ] **Eversite setup:** finish [[Eversite Setup Walkthrough]] in Inbox. (Added 2026-12-07.)
+- [ ] **Eversite:** Follow up with friend's mom on shopping cart project. End of this week or next week; company is open to discussing the new shopping cart workflow with her. (from [[2026-12-07 Team Meeting]])
+- [ ] **Eversite:** Follow up with Beezy this week (from [[2026-12-07 Team Meeting]])
+- [ ] **Eversite:** … (from [[2026-12-07 Team Meeting]])
+- [ ] **Eversite:** … (from [[2026-12-07 Team Meeting]])
+- [ ] **Eversite:** … (from [[2026-12-07 Team Meeting]])
 
 ## Completed
 - [x] **Vault:** Fixed the placeholder link in [[Job Template]]. (2026-11-22)

@@ -1,16 +1,14 @@
-**Note name:** 2026-10-05 Joe - Post-team-meeting catch-up
+---
+type: meeting
+date: 2026-10-05
+meeting_type: leadership
+attendees:
+  - Joe Benson
+granola: https://notes.granola.ai/t/51d97c4e-4c94-4f5b-a610-a3f4ea0320cb
+---
+# 2026-10-05 Joe - Post-team-meeting catch-up
 
-**Properties to fill in:**
-- date: 2026-10-05
-- meeting_type: leadership
-- attendees: Joe Benson
-- granola: https://notes.granola.ai/t/51d97c4e-4c94-4f5b-a610-a3f4ea0320cb
-
-**Original heading in Meeting Summaries:** Joe | post-team meeting catch-up: (10/5 — 2:00 - 2:45)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Prospecting Update
 - First day of door-to-door prospecting in downtown Hammond
 - First pitch was rough but recovered quickly; each subsequent visit felt easier
@@ -44,3 +42,9 @@
 - **Consolidate field notes into a ChatGPT thread** — Move Notes app logs into a running ChatGPT project to track pitches, roadblocks, and responses after each visit.
 - **Prep for Patrick meeting and Joe/Rob sync tomorrow** — Patrick at 12:00 PM, then Joe and Rob at ~1:00 PM on 6th October.
 - **Schedule intro with Brent Pepitone** — Local dev team member; Joe suggested lunch when he's back in town.
+
+## My takeaways
+- 
+
+## Updated notes
+- None

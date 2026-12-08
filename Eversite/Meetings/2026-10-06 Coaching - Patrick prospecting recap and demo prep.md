@@ -1,16 +1,14 @@
-**Note name:** 2026-10-06 Coaching - Patrick prospecting recap and demo prep
+---
+type: meeting
+date: 2026-10-06
+meeting_type: coaching
+attendees:
+  - Patrick
+granola: https://notes.granola.ai/t/68ce7a7c-ff68-4500-94c6-902d472eb83e
+---
+# 2026-10-06 Coaching - Patrick prospecting recap and demo prep
 
-**Properties to fill in:**
-- date: 2026-10-06
-- meeting_type: coaching
-- attendees: Patrick
-- granola: https://notes.granola.ai/t/68ce7a7c-ff68-4500-94c6-902d472eb83e
-
-**Original heading in Meeting Summaries:** 2nd sales meeting notes: (10/6  — 12:00 - 12:30)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Prospecting Recap
 - 21 doors knocked yesterday, first full prospecting day
 - First visit went poorly but loosened up quickly; felt natural by the end
@@ -58,3 +56,9 @@
 - **Set 2-3 more appointments this week** — Continue prospecting in the same geographic areas, picking up where last session left off.
 - **Build out the prospecting spreadsheet** — Track drop-ins, appointments set, and demos run by week ending.
 - **Next check-in with Patrick: Tuesday 13th October at 11:00 AM (Patrick)** — Patrick to send the calendar invite.
+
+## My takeaways
+- 
+
+## Updated notes
+- None

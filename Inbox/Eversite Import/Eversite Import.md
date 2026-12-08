@@ -7,6 +7,6 @@
 - Each file name starts with `Import - ` so it never clashes with the real note's name.
 
 ## Contents
-- 15 meeting files, `Import - 2026-09-30 …` to `Import - 2026-12-07 Team Meeting` — one per meeting from my Meeting Summaries Pages file, with the properties to fill in at the top.
+- The 15 meeting files are gone: all were pasted into [[Meetings]] on 2026-12-07 and their import files deleted.
 - `Import - Eversite Textbook` — the full Eversite Textbook (77 sections) as Markdown.
 - `Import - Eversite Preparation` — my first research doc (2026-10-01), as Markdown, for the Archive.

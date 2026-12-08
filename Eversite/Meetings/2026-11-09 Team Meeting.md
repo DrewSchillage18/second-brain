@@ -1,16 +1,14 @@
-**Note name:** 2026-11-09 Team Meeting
+---
+type: meeting
+date: 2026-11-09
+meeting_type: team
+attendees:
+  - Eversite team
+granola: https://notes.granola.ai/t/15dd68d8-bb98-4e31-9fc1-397d35e09022
+---
+# 2026-11-09 Team Meeting
 
-**Properties to fill in:**
-- date: 2026-11-09
-- meeting_type: team
-- attendees: Eversite team
-- granola: https://notes.granola.ai/t/15dd68d8-bb98-4e31-9fc1-397d35e09022
-
-**Original heading in Meeting Summaries:** 5th Team Meeting (10/19 — 1:30 - 2:00)
-
-***
-<!-- Copy everything below this line into the note's "Summary (from Granola)" section. -->
-
+## Summary (from Granola)
 ### Team Updates and Project Status
 - Mo’s recap: Bayou Cajun and Climate Hero homepages presenting this week
 - My Outdoor Products and Precision launching soon
@@ -39,3 +37,9 @@
 
 ### Next Steps
 - **Grab lunch with Drew to catch up** — Drew to text his schedule to confirm timing.
+
+## My takeaways
+- 
+
+## Updated notes
+- None

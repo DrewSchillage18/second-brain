@@ -223,42 +223,42 @@ granola:
 Meetings go first because the topic notes in Part 4 link to them.
 
 ### 3.1 The first one, step by step: `2026-10-05 Team Meeting`
-- [ ] **Create it.** Right-click `Meetings` → **New note** → name it `2026-10-05 Team Meeting`.
-- [ ] **Insert the template.** Command + P → "Templates: Insert template" → **Eversite Meeting**. The title fills in by itself.
-- [ ] **Open the import file next to it.** Command + O → type `Import - 2026-10-05 Team` → press **Command + Enter** to open it in a new tab. Drag that tab to the right half of the window so both notes show side by side.
-- [ ] **Fill in the properties** from the top of the import file:
+- [x] **Create it.** Right-click `Meetings` → **New note** → name it `2026-10-05 Team Meeting`.
+- [x] **Insert the template.** Command + P → "Templates: Insert template" → **Eversite Meeting**. The title fills in by itself.
+- [x] **Open the import file next to it.** Command + O → type `Import - 2026-10-05 Team` → press **Command + Enter** to open it in a new tab. Drag that tab to the right half of the window so both notes show side by side.
+- [x] **Fill in the properties** from the top of the import file:
   - `date`: click the value, change it to `2026-10-05`.
   - `meeting_type`: `team`.
   - `attendees`: type `Eversite team`.
   - `granola`: paste the link.
-- [ ] **Set the property types (only needed once for the whole vault).** Click the small icon to the left of `date` → Property type → **Date**. Do the same for `attendees` → **List**. Every future note keeps these types.
-- [ ] **Paste the summary.** In the import file, select everything below the `***` line (click at the start, Shift + click at the end), copy, and paste it under `## Summary (from Granola)`.
+- [x] **Set the property types (only needed once for the whole vault).** Click the small icon to the left of `date` → Property type → **Date**. Do the same for `attendees` → **List**. Every future note keeps these types.
+- [x] **Paste the summary.** In the import file, select everything below the `***` line (click at the start, Shift + click at the end), copy, and paste it under `## Summary (from Granola)`.
 - [ ] **Write your takeaways** under `## My takeaways`: 1–3 bullets on what matters to *you*. For older meetings one line is enough. Don't delete the heading.
-- [ ] **Updated notes:** leave `- None` for now. In Part 4 you'll come back if a meeting fed a topic note (optional).
-- [x] **Open items:** read the summary's **Next Steps**. Anything still not done that's *yours* → add it to [[Active Priorities]] under `## Open` as `- [ ] **Eversite:** … (from [[2026-10-05 Team Meeting]])`. Things that are done or belonged to someone else stay as history.
-- [ ] **Index it.** Open [[Meetings]] and add the line from the table below under its month.
-- [ ] **Delete the import file.** Right-click `Import - 2026-10-05 Team Meeting` → Delete.
+- [x] **Updated notes:** leave `- None` for now. In Part 4 you'll come back if a meeting fed a topic note (optional).
+- [ ] **Open items:** read the summary's **Next Steps**. Anything still not done that's *yours* → add it to [[Active Priorities]] under `## Open` as `- [ ] **Eversite:** … (from [[2026-10-05 Team Meeting]])`. Things that are done or belonged to someone else stay as history.
+- [x] **Index it.** Open [[Meetings]] and add the line from the table below under its month.
+- [x] **Delete the import file.** Right-click `Import - 2026-10-05 Team Meeting` → Delete.
 
 ### 3.2 The other 14, same routine
 For each row: create the note in `Meetings` with this exact name → insert **Eversite Meeting** → fill properties from the import file (multiple attendees: press Enter after each name) → paste the summary → takeaways → open items → index line → delete the import file.
 
-| Note name                                                          | meeting_type   | Line for the Meetings index                                                                                                                   |
-| ------------------------------------------------------------------ | -------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| ==🔵2026-09-30 Coaching - Patrick kickoff and shared notes==       | ==🔵coaching== | ==🔵10-3-2 targets, drop-in pitch, demo prep and flow, closing stats; links to Patrick's doc and tracker.==                                   |
-| 2026-10-01 Onboarding - Renan on the ads offer                     | onboarding     | How the ads team works (Google and Meta), AI tools like ScanBot and the storm tracker, the client portal, and the free ads audit tactic.      |
-| 2026-10-05 Joe - Post-team-meeting catch-up                        | leadership     | My first door-to-door day in Hammond, team introductions, Joe's 3-month runway, Google Maps API offer.                                        |
-| ==🟢2026-10-05 Team Meeting==                                      | ==🟢team==     | ==🟢My introduction to the team, client retention push, project updates, the centralized "brain" idea.==                                      |
-| 2026-10-06 Coaching - Patrick prospecting recap and demo prep      | coaching       | 21 doors and 2 appointments, weekly tracker, work areas like Pac-Man, 4-tab demo prep, demo outline.                                          |
-| 2026-10-06 Joe & Rob - Sales process and client handoff            | leadership     | How to close and hand off, objection handling, SEO and ads pricing, the $999 starter bundle, no shopping carts.                               |
-| 2026-10-12 Team Meeting                                            | team           | Over a dozen sites on V6, A/B testing live, SEO and ads wins, my first appointments.                                                          |
-| 2026-10-19 Team Meeting                                            | team           | Packages being simplified to one $495/mo website, Berryland and Lit Outdoor wins, shout-out for door-knocking.                                |
-| 2026-10-20 Coaching - Patrick demo performance and buying triggers | coaching       | Price objection in 6 of 8 demos, 1-in-5 close rate, ego/FOMO/Joneses, best-fit industries, business-card rule.                                |
-| 2026-10-29 Rob & Joe - Recovery check-in                           | leadership     | After my truck accident: no pressure, borrowing Dad's car, Rob offers joint prospect visits.                                                  |
-| 2026-11-02 Team Meeting                                            | team           | Eversite's ideal client profile, Petris Roofing and PoolReady SEO wins, finding case-study clients.                                           |
-| 2026-11-09 Team Meeting                                            | team           | Launches, SEO and ads wins, Google Ad Grants opportunity, V5-to-V6 proxy, my return after the accident.                                       |
-| 2026-11-16 Team Meeting                                            | team           | Lyuza Farms win (4 sites plus logos), Vimeo to Gumlet, ADP to Gusto, AI usage policy for action items.                                        |
-| 2026-11-30 Team Meeting                                            | team           | Lyuza Land signed, Decorator's Warehouse and Tropical Pools in the pipeline, tell clients about wins, 1Password breach warning.               |
-| 2026-12-07 Team Meeting                                            | team           | AI support-agent workflow, shopping-cart early adopters wanted, Next Level Pest cost per lead $104 to $42, my vehicle and sales-tools update. |
+| Note name                                                          | meeting_type | Line for the Meetings index                                                                                                                   |
+| ------------------------------------------------------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2026-09-30 Coaching - Patrick kickoff and shared notes             | coaching     | 10-3-2 targets, drop-in pitch, demo prep and flow, closing stats; links to Patrick's doc and tracker.                                         |
+| 2026-10-01 Onboarding - Renan on the ads offer                     | onboarding   | How the ads team works (Google and Meta), AI tools like ScanBot and the storm tracker, the client portal, and the free ads audit tactic.      |
+| 2026-10-05 Joe - Post-team-meeting catch-up                        | leadership   | My first door-to-door day in Hammond, team introductions, Joe's 3-month runway, Google Maps API offer.                                        |
+| 2026-10-05 Team Meeting                                            | team         | My introduction to the team, client retention push, project updates, the centralized "brain" idea.                                            |
+| 2026-10-06 Coaching - Patrick prospecting recap and demo prep      | coaching     | 21 doors and 2 appointments, weekly tracker, work areas like Pac-Man, 4-tab demo prep, demo outline.                                          |
+| 2026-10-06 Joe & Rob - Sales process and client handoff            | leadership   | How to close and hand off, objection handling, SEO and ads pricing, the $999 starter bundle, no shopping carts.                               |
+| 2026-10-12 Team Meeting                                            | team         | Over a dozen sites on V6, A/B testing live, SEO and ads wins, my first appointments.                                                          |
+| 2026-10-19 Team Meeting                                            | team         | Packages being simplified to one $495/mo website, Berryland and Lit Outdoor wins, shout-out for door-knocking.                                |
+| 2026-10-20 Coaching - Patrick demo performance and buying triggers | coaching     | Price objection in 6 of 8 demos, 1-in-5 close rate, ego/FOMO/Joneses, best-fit industries, business-card rule.                                |
+| 2026-10-29 Rob & Joe - Recovery check-in                           | leadership   | After my truck accident: no pressure, borrowing Dad's car, Rob offers joint prospect visits.                                                  |
+| 2026-11-02 Team Meeting                                            | team         | Eversite's ideal client profile, Petris Roofing and PoolReady SEO wins, finding case-study clients.                                           |
+| 2026-11-09 Team Meeting                                            | team         | Launches, SEO and ads wins, Google Ad Grants opportunity, V5-to-V6 proxy, my return after the accident.                                       |
+| 2026-11-16 Team Meeting                                            | team         | Lyuza Farms win (4 sites plus logos), Vimeo to Gumlet, ADP to Gusto, AI usage policy for action items.                                        |
+| 2026-11-30 Team Meeting                                            | team         | Lyuza Land signed, Decorator's Warehouse and Tropical Pools in the pipeline, tell clients about wins, 1Password breach warning.               |
+| 2026-12-07 Team Meeting                                            | team         | AI support-agent workflow, shopping-cart early adopters wanted, Next Level Pest cost per lead $104 to $42, my vehicle and sales-tools update. |
 
 Index line format, for example under `### October 2026`:
 ```
