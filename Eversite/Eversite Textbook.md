@@ -825,13 +825,12 @@ Clients do not receive access to Eversite's internal systems. [Eversite Terms & 
 ## 25. WEBSITE MONITORING AND PROTECTION
 
 The WaaS service includes:
-- Broken-link monitoring
+### Broken-link monitoring
 - Eversite continuously monitors the site for broken links and makes reasonable efforts to address detected issues.
-- Downtime monitoring
+### Downtime monitoring
 - Eversite monitors website uptime and addresses downtime problems.
-- Form-submission backups
+### Form-submission backups
 - Website form submissions can be automatically backed up to a secure cloud service.
-
 ### SSL
 
 Eversite implements SSL encryption. [Eversite Terms & Conditions]
@@ -851,90 +850,90 @@ The exact SLA/guaranteed turnaround time should not be represented as a contract
 Eversite publicly presents marketing results and case studies.
 
 Examples currently displayed include:
-- Roofing company
+### Roofing company
 - $229,483 in revenue from 102 qualified leads in 90 days
 
-### 19.4X ROI
+19.4X ROI
 
 $116 cost/lead
 
 $3.9K monthly budget
 
-Tree service company
+### Tree service company
 
 $303,027 in revenue from 210 qualified leads in 90 days
 
-### 31.6X ROI
+31.6X ROI
 
 $34 cost/lead
 
 $3.2K monthly budget
 
-Orthodontic practice
+### Orthodontic practice
 
 $981,720 in LTV from 273 qualified leads in 90 days
 
-### 181.9X ROI
+181.9X ROI
 
 $19 cost/lead
 
 $1.8K monthly budget
 
-Title company
+### Title company
 
 $1,098,079 in revenue from 228 qualified leads in six months
 
-### 63.3X ROI
+63.3X ROI
 
 $76 cost/lead
 
 $2.9K monthly budget
 
-Construction company
+### Construction company
 
 $136,688 in revenue from 60 qualified leads in six months
 
-### 11.3X ROI
+11.3X ROI
 
 $199 cost/lead
 
 $2K monthly budget
 
-Rehabilitation hospital
+### Rehabilitation hospital
 
 $626,535 in revenue from 180 qualified leads in six months
 
-### 25.5X ROI
+25.5X ROI
 
 $137 cost/lead
 
 $4.1K monthly budget
 
-Commercial drone solutions
+### Commercial drone solutions
 
 $3,288,000 in LTV from 84 qualified leads in six months
 
-### 169.1X ROI
+169.1X ROI
 
 $236 cost/lead
 
 $3.2K monthly budget
 
-Commercial tire repair
+### Commercial tire repair
 
 $264,600 in revenue from 252 qualified leads in 90 days
 
-### 19.2X ROI
+19.2X ROI
 
 $54 cost/lead
 
 $4.5K monthly budget
 
-Hospice care
+### Hospice care
 
 $889,930 in revenue from 216 qualified leads in six months
 
-### 20.4X ROI
+20.4X ROI
 
 $200 cost/lead
 
@@ -1068,27 +1067,27 @@ Do not promise that any arbitrary third-party platform or complex application wi
 35. Eversite's DIFFERENTIATORS
 
 The major publicly documented differentiators are:
-- 1. Custom design
+### 1. Custom design
 - No standard templates.
-- 2. Managed service
+### 2. Managed service
 - The client does not have to maintain the website.
-- 3. Unlimited updates
+### 3. Unlimited updates
 - Ordinary content changes are included subject to scope/fair use.
-- 4. Human support
+### 4. Human support
 - Customers can contact real people.
-- 5. Hosting included
+### 5. Hosting included
 - No separate standard hosting fee.
-- 6. SSL/security
+### 6. SSL/security
 - Included.
-- 7. Maintenance
+### 7. Maintenance
 - Included.
-- 8. Marketing add-ons
+### 8. Marketing add-ons
 - SEO, PPC, and social advertising are available.
-- 9. Predictable subscription
+### 9. Predictable subscription
 - The client can avoid a large traditional website-development expenditure.
-- 10. Cancellation flexibility
+### 10. Cancellation flexibility
 - WaaS has no minimum term, subject to the 30-day notice requirement.
-- 11. Client website content ownership after obligations are satisfied
+### 11. Client website content ownership after obligations are satisfied
 
 The client can receive the applicable website files/content, although Eversite's proprietary platform/backend does not transfer. [Eversite Terms & Conditions; Eversite Pricing]
 
@@ -1108,25 +1107,25 @@ Eversite is not simply:
 ## 37. SALES-RELEVANT PRODUCT LANGUAGE
 
 Important concepts to understand:
-- "Website-as-a-Service"
+### "Website-as-a-Service"
 - A website provided as an ongoing managed service rather than a one-time project.
-- "Managed website"
+### "Managed website"
 - Eversite handles website maintenance and updates for the client.
-- "Unlimited updates"
+### "Unlimited updates"
 - Ordinary website content changes are included, subject to scope and fair-use limitations.
-- "Custom website"
+### "Custom website"
 - Eversite states that it does not rely on pre-designed templates.
-- "Human support"
+### "Human support"
 - Customers can contact Eversite's team instead of relying entirely on self-service systems.
-- "Marketing add-ons"
+### "Marketing add-ons"
 - SEO, paid advertising, and social advertising can be added.
-- "Lead generation"
+### "Lead generation"
 - Eversite markets its website and digital marketing services as tools for producing business opportunities.
 
 ## 38. CONTRACT STRUCTURE — WEBSITE
 
 Current Terms:
-- WaaS
+### WaaS
 - No minimum term
 - 30 days' written cancellation notice
 - Monthly billing
@@ -1197,9 +1196,9 @@ Eversite's public About page describes the company as a high-trust team emphasiz
 Eversite states that its average team-member tenure is approximately 7.2 years. [Eversite About]
 
 LinkedIn publicly identifies Eversite as a privately held marketing-services company with an 11–50 employee range and identifies specialties including:
-- Web design
+Web design
 
-### SEO
+SEO
 
 Social media marketing
 
@@ -1317,7 +1316,7 @@ The exact interaction between this compensation arrangement and:
 ## 48. SALES ROLE — WHAT MUST BE TRACKED
 
 A personal sales tracker should record at minimum:
-- Activity
+### Activity
 - Date
 - Prospect/company
 - Industry
@@ -1329,7 +1328,7 @@ A personal sales tracker should record at minimum:
 - Call attempt number
 - Call duration
 - Result
-- Prospect diagnosis
+### Prospect diagnosis
 - Current website quality
 - Website age if known
 - Main website problem
@@ -1342,7 +1341,7 @@ A personal sales tracker should record at minimum:
 - Need for advertising
 - Budget information
 - Decision-maker status
-- Pipeline
+### Pipeline
 - Prospect
 - Contacted
 - Connected
@@ -1354,7 +1353,7 @@ A personal sales tracker should record at minimum:
 - Closed won
 - Closed lost
 - Nurture
-- Revenue
+### Revenue
 - Plan sold
 - Setup fee
 - Monthly fee
@@ -1366,25 +1365,18 @@ A personal sales tracker should record at minimum:
 - Commission expected
 - Commission paid
 - Payment date
-- Loss reasons
+### Loss reasons
 - Price
 - Already has website
 - Not interested
 - Bad timing
 - Existing provider
-
-### DIY
-
-No budget
-
-Decision-maker unavailable
-
-Doesn't see value
-
-Competitor
-
-### Other
-
+- DIY
+- No budget
+- Decision-maker unavailable
+- Doesn't see value
+- Competitor
+- Other
 This data will eventually allow the outside-sales department to determine:
 - Calls required per conversation
 - Conversations required per appointment
@@ -1593,9 +1585,9 @@ Never assume:
 - Eversite guarantees that every website will rank at a certain Google position.
 - Eversite guarantees that every customer will receive the same marketing results as a case study.
 
-58. CURRENT MAJOR Eversite SALES ANGLES
+## 58. CURRENT MAJOR Eversite SALES ANGLES
 
-Angle 1 — "Stop managing your website"
+### Angle 1 — "Stop managing your website"
 
 For business owners who are tired of:
 - Logging into a CMS
@@ -1604,12 +1596,11 @@ For business owners who are tired of:
 - Learning technical tools
 - Making website edits themselves
 - Eversite handles the work.
-- Angle 2 — "Get the website now without a giant traditional project"
+### Angle 2 — "Get the website now without a giant traditional project"
 - The subscription model reduces the traditional upfront cost of a website project.
-- Angle 3 — "Your website should keep improving"
+### Angle 3 — "Your website should keep improving"
 - Instead of launching a website and abandoning it, Eversite continues maintaining and updating it.
-- Angle 4 — "Unlimited ordinary updates"
-
+### Angle 4 — "Unlimited ordinary updates"
 The business can change:
 - Services
 - Employees
@@ -1619,24 +1610,20 @@ The business can change:
 - Promotions
 - Other website content
 - without treating every basic update as a new web-development project.
-- Angle 5 — "Human support"
+### Angle 5 — "Human support"
 - The client gets people rather than a self-service builder.
-- Angle 6 — "Website + marketing"
+### Angle 6 — "Website + marketing"
 
 The website can become the foundation for:
-
-### SEO
-
-### PPC
-
-Social advertising
-
-Lead generation
+- SEO
+- PPC
+- Social advertising
+- Lead generation
 
 ## 59. IDEAL OUTBOUND PROSPECT SIGNALS
 
 Potential strong prospect signals:
-- Website appearance
+### Website appearance
 - Outdated
 - Poor mobile experience
 - Broken links
@@ -1644,7 +1631,7 @@ Potential strong prospect signals:
 - Confusing navigation
 - Weak calls to action
 - Missing important information
-- Website management
+### Website management
 - Website appears abandoned
 - Old employee information
 - Old services
@@ -1652,7 +1639,7 @@ Potential strong prospect signals:
 - Outdated contact information
 - No recent updates
 - Business owner is managing it manually
-- Business growth
+### Business growth
 - New location
 - Expansion
 - Hiring
@@ -1660,7 +1647,7 @@ Potential strong prospect signals:
 - Aggressive marketing
 - High-value customers
 - Competitive local market
-- Marketing
+### Marketing
 - Weak Google visibility
 - Weak conversion
 - No obvious lead-generation strategy
@@ -1690,29 +1677,29 @@ The salesperson can identify specific issues such as:
 ## 61. CORE DISCOVERY QUESTIONS FOR PROSPECTS
 
 Potential discovery questions:
-- Current website
+### Current website
 - How are you currently managing your website?
 - Who makes changes when you need something updated?
 - How long does it usually take to get changes made?
 - Are you happy with the current website?
 - When was it last redesigned?
-- Business
+### Business
 - What is the primary purpose of your website?
 - How does your website currently generate business?
 - What are you trying to grow?
 - What services are most important to your business?
-- Marketing
+### Marketing
 - How are people currently finding you?
 - Are you running Google Ads?
 - Are you doing SEO?
 - Are you running social advertising?
 - Are you tracking website leads?
-- Pain
+### Pain
 - What frustrates you about your current website?
 - What would you change if you could?
 - What happens when you need an urgent update?
 - Who has responsibility for keeping the website current?
-- Desired outcome
+### Desired outcome
 - What would you want your website to do better?
 - More calls?
 - More quote requests?
@@ -1726,23 +1713,18 @@ Potential discovery questions:
 A website sale and a marketing sale are not identical.
 
 ### Website sale
-
 The primary problem:
 - "My website needs improvement or management."
-- SEO sale
-
+### SEO sale
 The primary problem:
 - "People aren't finding me through search."
-- Paid advertising sale
-
+### Paid advertising sale
 The primary problem:
 - "I need targeted traffic/leads now."
-- Social advertising
-
+### Social advertising
 The primary problem:
 - "I need to reach and convert a targeted audience through social platforms."
-- Full-growth conversation
-
+### Full-growth conversation
 The primary problem:
 - "My digital presence isn't generating enough business."
 - The salesperson should understand which problem actually exists before presenting the corresponding service.
@@ -1753,40 +1735,29 @@ Public information does not provide enough data to calculate:
 - Eversite's true gross margin
 - Customer lifetime value
 - Churn
-
-### CAC
-
-Contribution margin
-
-Average customer lifespan
-
-Do not assume that the monthly subscription price equals Eversite profit.
-
-A $399/month client generates revenue, not $399 of profit.
+- CAC
+- Contribution margin
+- Average customer lifespan
+- Do not assume that the monthly subscription price equals Eversite profit.
+- A $399/month client generates revenue, not $399 of profit.
 
 ## 64. BUSINESS MODEL
 
 At a high level, Eversite appears to combine:
-- Recurring website revenue
-- Monthly WaaS subscriptions.
-- Recurring marketing revenue
-- SEO, paid advertising, and other recurring marketing services.
-- Setup revenue
-- Website and marketing setup fees.
-- Additional project revenue
-- As-needed billable work.
-- Potential expansion revenue
-
+### Recurring website revenue
+Monthly WaaS subscriptions.
+### Recurring marketing revenue
+SEO, paid advertising, and other recurring marketing services.
+### Setup revenue
+Website and marketing setup fees.
+### Additional project revenue
+As-needed billable work.
+### Potential expansion revenue
 Customers can add:
-
-### SEO
-
-### PPC
-
-Social advertising
-
-### Other services
-
+- SEO
+- PPC
+- Social advertising
+- Other services
 This creates a business model where the initial website relationship can become a longer-term digital marketing relationship.
 
 ## 65. WHAT MAKES THE MODEL INTERESTING FROM A SALES PERSPECTIVE
@@ -1797,10 +1768,10 @@ Potential sequence:
 - Website → Managed Website Relationship → SEO → Paid Ads → Social Ads → Additional Services
 
 Therefore, a salesperson should understand both:
-- Acquisition
-- Expansion
-- The initial website sale can potentially create a foundation for future services.
-- Whether the salesperson receives compensation from those future services must be confirmed with Joe/Rob.
+1. Acquisition
+2. Expansion
+The initial website sale can potentially create a foundation for future services.
+Whether the salesperson receives compensation from those future services must be confirmed with Joe/Rob.
 
 ## 66. PUBLIC CLIENT RESULTS VS. SALES PROMISES
 
@@ -1811,18 +1782,12 @@ They should not be treated as guarantees.
 For example, Eversite publicly displays specific:
 - Revenue figures
 - Lead counts
-
-### ROI
-
-Cost-per-lead
-
-Marketing budgets
-
+- ROI
+- Cost-per-lead
+- Marketing budgets
 These are case-specific results.
-
 A salesperson should say something like:
-- "Eversite has documented examples of producing results like this for certain clients."
-
+"Eversite has documented examples of producing results like this for certain clients."
 rather than:
 - "Eversite will generate this exact result for you."
 
@@ -1859,12 +1824,12 @@ $399 setup [Eversite Pricing; Eversite FAQs; Eversite Alternate Pricing Page]
 ### Cancellation wording
 
 Marketing pages emphasize:
-- Cancel anytime & keep your site.
-- The current Terms clarify that cancellation still requires 30 days' written notice for WaaS.
+Cancel anytime & keep your site.
+The current Terms clarify that cancellation still requires 30 days' written notice for WaaS.
 
 Therefore, "cancel anytime" should not be interpreted as "cancel immediately with no notice." [Eversite Terms & Conditions; Eversite Pricing]
 
-CMS access
+### CMS access
 
 FAQ language allows for login credentials if desired.
 
@@ -1878,12 +1843,11 @@ Public materials use:
 - 60 days or less
 - 8 weeks or less
 - Approximately 8–10 weeks
-
 These are broadly consistent but should not be turned into a hard contractual promise without internal confirmation. [Eversite Website/Process Page; Eversite Pricing; Eversite FAQs]
 
 ## 69. QUESTIONS FOR JOE OR ROB — MASTER LIST
 
-A. Product
+### A. Product
 
 What exactly is included in Bronze?
 
@@ -1919,7 +1883,7 @@ What is the typical turnaround time for updates?
 
 What is guaranteed versus merely expected?
 
-B. Pricing
+### B. Pricing
 
 Is the current setup fee $2,500?
 
@@ -1945,7 +1909,7 @@ Can I quote custom pricing?
 
 Can I sell custom Enterprise plans?
 
-C. Sales
+### C. Sales
 
 What is my exact sales process?
 
@@ -1997,7 +1961,7 @@ What exactly is in the Figma sales deck?
 
 Which claims in the sales deck are approved sales claims?
 
-D. Leads
+### D. Leads
 
 Where do I get my leads?
 
@@ -2021,7 +1985,7 @@ Are there compliance rules for cold calling/emailing?
 
 How should DNC requests be handled?
 
-E. Compensation
+### E. Compensation
 
 Exactly how is my 50% setup commission calculated?
 
@@ -2061,7 +2025,7 @@ When is commission paid?
 
 What is the exact quarterly payment schedule?
 
-F. Client ownership
+### F. Client ownership
 
 Who owns the customer relationship?
 
@@ -2077,7 +2041,7 @@ What happens if a customer contacts another salesperson?
 
 What happens if an existing customer refers a new customer?
 
-G. After-sale process
+### G. After-sale process
 
 What happens immediately after I close?
 
@@ -2103,7 +2067,7 @@ Who handles cancellations?
 
 Who handles failed payments?
 
-H. Marketing services
+### H. Marketing services
 
 What is current SEO pricing?
 
@@ -2127,7 +2091,7 @@ Can I upsell existing website customers?
 
 Who handles the marketing consultation?
 
-I. Company operations
+### I. Company operations
 
 What tools do salespeople use?
 
@@ -2174,10 +2138,10 @@ The following information should be obtained directly from Eversite before relyi
 - Exact client-access policy
 - Exact sales-to-fulfillment handoff process
 
-71. Eversite SALES KNOWLEDGE CHECKLIST
+## 71. Eversite SALES KNOWLEDGE CHECKLIST
 
 Before beginning active selling, I should be able to answer without looking anything up:
-- Product
+### Product
 - What is WaaS?
 - Why is Eversite different from Wix?
 - Why is Eversite different from a traditional web designer?
@@ -2188,19 +2152,19 @@ Before beginning active selling, I should be able to answer without looking anyt
 - Who owns the domain?
 - What happens if the client cancels?
 - What happens to the website after cancellation?
-- Pricing
+### Pricing
 - What are current Bronze/Silver/Gold prices?
 - What is the current setup fee?
 - What can I discount?
 - What can't I promise?
-- Sales
+### Sales
 - Who is the ideal customer?
 - What problems am I looking for?
 - What questions should I ask?
 - What is the objective of my first call?
 - What are the most common objections?
 - How do I transition from website problems to business problems?
-- Operations
+### Operations
 - How do I log a lead?
 - How do I schedule a meeting?
 - How do I record a sale?
@@ -2225,9 +2189,9 @@ If yes:
 - Address objections.
 - Establish next steps.
 - Close only when there is a legitimate fit.
-- Do not manufacture pain.
-- Do not make promises Eversite has not authorized.
-- Do not sell features without connecting them to a customer problem.
+Do not manufacture pain.
+Do not make promises Eversite has not authorized.
+Do not sell features without connecting them to a customer problem.
 
 ## 73. THE FUNDAMENTAL EVERSITE SALES EQUATION
 
@@ -2235,13 +2199,13 @@ A useful mental model:
 - Business problem → Website/marketing problem → Eversite solution → Business outcome
 
 Example:
-- Problem: Owner cannot keep website updated.
-- ↓
-- Consequence: Customers see outdated information.
-- ↓
-- Eversite solution: Managed website + unlimited content updates.
-- ↓
-- Outcome: Business maintains an accurate, professional online presence without the owner managing it.
+Problem: Owner cannot keep website updated.
+↓
+Consequence: Customers see outdated information.
+↓
+Eversite solution: Managed website + unlimited content updates.
+↓
+Outcome: Business maintains an accurate, professional online presence without the owner managing it.
 
 ## 74. THE BIGGEST PRODUCT CONCEPT TO UNDERSTAND
 
@@ -2270,40 +2234,25 @@ Its core WaaS product combines:
 - Custom website design
 - Website development
 - Hosting
-
-### SSL
-
-Maintenance
-
-Ongoing management
-
-Unlimited ordinary content updates
-
-Human support
-
-Monitoring
-
-### Form backups
-
+- SSL
+- Maintenance
+- Ongoing management
+- Unlimited ordinary content updates
+- Human support
+- Monitoring
+- Form backups
 Current public WaaS pricing is:
 - Bronze: $199/month
 - Silver: $399/month
 - Gold: $599/month
 - Current primary pricing page setup fee: $2,500
-
 The public FAQ still contains older $399 setup-fee information, creating a documentation conflict that must be clarified internally.
-
 Eversite also provides:
-
-### SEO
-
-Paid advertising
-
-Social advertising
-
-Consulting
-
-Additional billable work
+- SEO
+- Paid advertising
+- Social advertising
+- Consulting
+- Additional billable work
 
 The website is positioned as a foundation for lead generation and business growth.
 
@@ -2361,4 +2310,4 @@ When public information changes:
 - Update sales claims
 - Update customer qualification criteria
 - Update questions for Joe/Rob
-- Never continue using an old price or policy merely because it appears in an older Eversite webpage.
+Never continue using an old price or policy merely because it appears in an older Eversite webpage.

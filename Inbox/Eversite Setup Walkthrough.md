@@ -615,7 +615,7 @@ source:
 ```
 - [x] Open `Import - Eversite Textbook` (Command + O). Click at the start of the first line below `***`, scroll to the very end, **Shift + click** after the last word, copy, and paste at the bottom of `Eversite Textbook`. (Don't use Command + A: it would also copy the header above `***`.)
 - [x] **Try the Outline panel.** Command + P → "Outline: Show outline". The right sidebar now lists every section; click one to jump. This is how you'll navigate long notes.
-- [ ] Skim it. Machine conversion means some lists are flat and a few lines became headings that shouldn't be. Fix the ones that bother you; it doesn't have to be perfect.
+- [x] Skim it. Machine conversion means some lists are flat and a few lines became headings that shouldn't be. Fix the ones that bother you; it doesn't have to be perfect.
 - [x] Delete `Import - Eversite Textbook`.
 
 ### 4.7 Optional: link meetings back to topic notes
