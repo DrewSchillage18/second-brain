@@ -20,7 +20,9 @@ Run the Automated Sales Log and AI-Powered Lead Intelligence every day as part o
 
 ## What still needs work
 - **Never confirmed:** my first real dictated note going through LIVE, and the first-week watch. Airtable shows no notes since Nov 22, so the empty Make history is expected.
-- The Nov 29 final check of the call list was not recorded as done, and Nov 30 has passed.
+- Nov 30 batch: final duplicate checks, rechecks, my individual approvals and outreach outcomes aren't recorded, and Nov 30 has passed.
+- No installable export of the Apple Shortcut has been found; only the recovered workflow steps.
+- Render services and the validator repo haven't been checked since the audit. Only matters if we go back to building the import.
 - No daily routine exists yet for the lead side.
 
 ## Next milestone

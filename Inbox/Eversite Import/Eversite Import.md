@@ -8,5 +8,5 @@
 
 ## Contents
 - The 15 meeting files are gone: all were pasted into [[Meetings]] on 2026-12-07 and their import files deleted.
-- `Import - Eversite Textbook` — the full Eversite Textbook (77 sections) as Markdown.
+- The Textbook import is gone: it became [[Eversite Textbook]] on 2026-12-07.
 - `Import - Eversite Preparation` — my first research doc (2026-10-01), as Markdown, for the Archive.

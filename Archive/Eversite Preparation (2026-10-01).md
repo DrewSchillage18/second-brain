@@ -1,10 +1,14 @@
-**Note name:** Eversite Preparation (2026-10-01)
+---
+type: eversite-reference
+status: historical
+last_verified: 2026-10-01
+source:
+  - Eversite Preparation (Pages doc, 2026-10-01, ~/Documents/Eversite)
+---
+# Eversite Preparation (2026-10-01)
 
-**Properties:** see Step 7.2 of the walkthrough.
-
-***
-<!-- Copy everything below this line into the note, under its properties and title. -->
-
+> [!note] Historical
+> My first research doc, written before I started at Eversite. Rebuilt into [[Eversite Textbook]] on 2026-10-05, including the questions for Joe and Rob (Textbook sections 49–56 and 69). Kept as-is.
 
 ChatGPT Prompts:
 

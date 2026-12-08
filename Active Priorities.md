@@ -25,6 +25,9 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **Eversite:** Follow up with friend's mom on shopping cart project. End of this week or next week; company is open to discussing the new shopping cart workflow with her. (from [[2026-12-07 Team Meeting]])
 - [ ] **Eversite:** Follow up with Beezy this week. Planned once vehicle is in hand. (from [[2026-12-07 Team Meeting]])
 - [ ] **Eversite:** Send photo of new vehicle to the team. (from [[2026-12-07 Team Meeting]])
+- [ ] **Eversite pricing:** confirm with Rob or Joe the current setup fee ($2,500 or $399), whether the single $495/mo website replaced the tiers, the social ads Bronze rate (25% or 30%), and the approved discount, dashboard and migration language. Update [[Services, Pricing & Terms]]. (Added 2026-12-07.)
+- [ ] **Eversite sales materials:** get Patrick's tracker contents and the complete training library, and add what matters to [[Sales Playbook]]. (Added 2026-12-07.)
+- [ ] **Eversite contractor:** find my signed contractor terms and get the commission rules in writing; note where they're kept in [[Contractor Admin]]. (Added 2026-12-07.)
 
 ## Completed
 - [x] **Vault:** Fixed the placeholder link in [[Job Template]]. (2026-11-22)

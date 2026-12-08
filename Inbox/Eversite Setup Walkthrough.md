@@ -775,8 +775,8 @@ Older versions of the lead system, kept for reference. [[Lead Research Rules]] r
 ```
 
 ### 5.5 Update the project's index note
-- [ ] Open [[Eversite Sales Automation]]. At the end of the "What this folder is for" paragraph, add: `Company knowledge (pricing, playbook, people, meetings) is in [[Eversite]].`
-- [ ] Under `## Contents`, add:
+- [x] Open [[Eversite Sales Automation]]. At the end of the "What this folder is for" paragraph, add: `Company knowledge (pricing, playbook, people, meetings) is in [[Eversite]].`
+- [x] Under `## Contents`, add:
 ```
 - [[Lead Research Rules]] — How a business becomes a Ready lead: READY_RULES, duplicate status, Hold and Reject, guardrails.
 - [[Lead Research Examples]] — The 3-lead sample (Nov 22) and the Baton Rouge roofers batch (Nov 30).
@@ -785,11 +785,11 @@ Older versions of the lead system, kept for reference. [[Lead Research Rules]] r
 ```
 
 ### 5.6 Add the leftover gaps to the Current Brief
-- [ ] Open [[Eversite Sales Automation - Current Brief]]. Under `## What still needs work`, replace the bullet that starts "The Nov 29 final check" with:
+- [x] Open [[Eversite Sales Automation - Current Brief]]. Under `## What still needs work`, replace the bullet that starts "The Nov 29 final check" with:
 ```
 - Nov 30 batch: final duplicate checks, rechecks, my individual approvals and outreach outcomes aren't recorded, and Nov 30 has passed.
 ```
-- [ ] And add:
+- [x] And add:
 ```
 - No installable export of the Apple Shortcut has been found; only the recovered workflow steps.
 - Render services and the validator repo haven't been checked since the audit. Only matters if we go back to building the import.
@@ -800,7 +800,7 @@ Older versions of the lead system, kept for reference. [[Lead Research Rules]] r
 ---
 
 ## Part 6 — Archive the Eversite Preparation doc (10 min)
-- [ ] Right-click `Archive` → **New note** → `Eversite Preparation (2026-10-01)`. Paste:
+- [x] Right-click `Archive` → **New note** → `Eversite Preparation (2026-10-01)`. Paste:
 ```markdown
 ---
 type: eversite-reference
@@ -815,8 +815,8 @@ source:
 > My first research doc, written before I started at Eversite. Rebuilt into [[Eversite Textbook]] on 2026-10-05, including the questions for Joe and Rob (Textbook sections 49–56 and 69). Kept as-is.
 
 ```
-- [ ] From `Import - Eversite Preparation`, copy everything below `***` and paste it at the bottom. Then delete the import file.
-- [ ] Open [[Archive]] and add under `## Contents`:
+- [x] From `Import - Eversite Preparation`, copy everything below `***` and paste it at the bottom. Then delete the import file.
+- [x] Open [[Archive]] and add under `## Contents`:
 ```
 - [[Eversite Preparation (2026-10-01)]] — My first Eversite research doc; replaced by the Eversite Textbook.
 ```
@@ -826,20 +826,20 @@ source:
 ## Part 7 — Connect it to the rest of the vault (15 min)
 
 ### 7.1 Vault Index (so Claude knows the folder exists)
-- [ ] Open [[Vault Index]]. Under `## Folders`, after the `[[Projects]]` line, add:
+- [x] Open [[Vault Index]]. Under `## Folders`, after the `[[Projects]]` line, add:
 ```
 - [[Eversite]] — The company I sell for: services and pricing, sales playbook, people, tools, contractor admin, and Granola meeting notes. My sales tools are the [[Eversite Sales Automation]] project.
 ```
-- [ ] Under `## About me`, change the **Work** line to:
+- [x] Under `## About me`, change the **Work** line to:
 ```
 - **Work:** I sell for Eversite, a website-as-a-service and digital marketing company (see [[Eversite]]), and I also build personal tools with Claude.
 ```
 
 ### 7.2 Projects index
-- [ ] Open [[Projects]]. At the end of the `[[Eversite Sales Automation]]` line, add: ` Company knowledge is in [[Eversite]].`
+- [x] Open [[Projects]]. At the end of the `[[Eversite Sales Automation]]` line, add: ` Company knowledge is in [[Eversite]].`
 
 ### 7.3 Active Priorities: the real open items
-- [ ] Open [[Active Priorities]] and add under `## Open`:
+- [x] Open [[Active Priorities]] and add under `## Open`:
 ```
 - [ ] **Eversite pricing:** confirm with Rob or Joe the current setup fee ($2,500 or $399), whether the single $495/mo website replaced the tiers, the social ads Bronze rate (25% or 30%), and the approved discount, dashboard and migration language. Update [[Services, Pricing & Terms]]. (Added 2026-12-07.)
 - [ ] **Eversite sales materials:** get Patrick's tracker contents and the complete training library, and add what matters to [[Sales Playbook]]. (Added 2026-12-07.)
@@ -848,12 +848,12 @@ source:
 Open items you found in meeting Next Steps (Part 3) should already be here.
 
 ### 7.4 How This Vault Works (the manual)
-- [ ] Open [[How This Vault Works]]. In the folder table in section 3, add a row after `[[Projects]]`:
+- [x] Open [[How This Vault Works]]. In the folder table in section 3, add a row after `[[Projects]]`:
 ```
 | [[Eversite]] | Everything about Eversite, the company I sell for: pricing, sales playbook, people, tools, contractor admin and meeting notes. |
 ```
-- [ ] In the same table's `[[Reference]]` row, delete the words `, and future sales knowledge` (sales knowledge now lives in Eversite).
-- [ ] In the "Quick reference: how do I…" table at the bottom, add:
+- [x] In the same table's `[[Reference]]` row, delete the words `, and future sales knowledge` (sales knowledge now lives in Eversite).
+- [x] In the "Quick reference: how do I…" table at the bottom, add:
 ```
 | Add an Eversite meeting or new Eversite info | Paste it and say "add this to Eversite" |
 ```
@@ -867,7 +867,7 @@ Open items you found in meeting Next Steps (Part 3) should already be here.
 
 This job note is what makes "add this to Eversite" work in every future session.
 
-- [ ] Right-click `Jobs` → **New note** → `Add Eversite Content`. Paste:
+- [x] Right-click `Jobs` → **New note** → `Add Eversite Content`. Paste:
 ```markdown
 # Add Eversite Content
 
@@ -906,7 +906,7 @@ This job note is what makes "add this to Eversite" work in every future session.
 ## Lessons
 <!-- When I correct how Eversite content was added, add the lesson here. -->
 ```
-- [ ] Open [[Jobs]] and add under `## Contents`:
+- [x] Open [[Jobs]] and add under `## Contents`:
 ```
 - [[Add Eversite Content]] — When I share Eversite info or a Granola meeting: file it in the right Eversite note, update properties, indexes and open items, and flag conflicts.
 ```
@@ -916,9 +916,9 @@ This job note is what makes "add this to Eversite" work in every future session.
 ## Part 9 — Check your work (15 min)
 
 ### 9.1 Checklist
-- [ ] `Eversite` folder has 7 notes plus `Meetings` (16 notes including its index).
-- [ ] Every note in Eversite is listed in its folder's index: open [[Eversite]] and [[Meetings]] and switch to reading view (Command + E). No faded links should remain.
-- [ ] The 4 new project notes are listed in [[Eversite Sales Automation]].
+- [x] `Eversite` folder has 7 notes plus `Meetings` (16 notes including its index).
+- [x] Every note in Eversite is listed in its folder's index: open [[Eversite]] and [[Meetings]] and switch to reading view (Command + E). No faded links should remain.
+- [x] The 4 new project notes are listed in [[Eversite Sales Automation]].
 - [ ] The PDF shows inside `Services, Pricing & Terms` in reading view.
 - [ ] [[Vault Index]], [[Projects]], [[Templates]], [[Jobs]], [[Archive]], [[Active Priorities]] and [[How This Vault Works]] have their new lines.
 - [ ] `Inbox/Eversite Import` has only its index note `Eversite Import` left.

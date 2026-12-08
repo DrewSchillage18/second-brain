@@ -16,6 +16,7 @@ New to this vault, or need a reminder how it works? Read [[How This Vault Works]
 - [[Inbox]] — Drop zone: notes for Claude to act on, and Claude's drafts waiting for review.
 - [[Daily Notes]] — One note per day with timestamped work entries. Search each day's `## Index` first.
 - [[Projects]] — One subfolder per project, each with a Current Brief and a Decision Log. Active: [[Taskflow]], [[Eversite Sales Automation]].
+- [[Eversite]] — The company I sell for: services and pricing, sales playbook, people, tools, contractor admin, and Granola meeting notes. My sales tools are the [[Eversite Sales Automation]] project.
 - [[Jobs]] — Step-by-step instructions for recurring work, such as [[Checkpoint]].
 - [[Reference]] — Knowledge shared across projects: style, how-tos, checklists.
 - [[Personal]] — Personal projects, preferences and anything about me Claude should know.
@@ -24,7 +25,7 @@ New to this vault, or need a reminder how it works? Read [[How This Vault Works]
 - [[Archive]] — Inactive notes. Not searched unless asked.
 
 ## About me
-- **Work:** I work in sales, and I also build personal tools with Claude.
+- **Work:** I sell for Eversite, a website-as-a-service and digital marketing company (see [[Eversite]]), and I also build personal tools with Claude.
 - **What I use Claude and this vault for:**
   - Building [[Taskflow]], my task manager.
   - Sales work.
