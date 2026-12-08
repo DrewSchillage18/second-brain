@@ -56,13 +56,13 @@ Every folder has a note named after it (for example `Jobs/Jobs`). It says what t
 | [[Inbox]]       | Things in transit both ways: notes for Claude to act on, Claude's drafts and Weekly Reviews for me. New notes I create in Obsidian land here. Nothing should stay long. |
 | [[Daily Notes]] | One note per day.                                                                                                                                                       |
 | [[Projects]]    | One subfolder per project, each with a Current Brief and a Decision Log.                                                                                                |
+| [[Eversite]]    | Everything about Eversite, the company I sell for: pricing, sales playbook, people, tools, contractor admin and meeting notes.                                          |
 | [[Jobs]]        | Instructions for recurring work.                                                                                                                                        |
 | [[Reference]]   | Knowledge shared across projects, such as this guide, [[Vault Backup]].                                                                                                 |
 | [[Personal]]    | My own projects and preferences.                                                                                                                                        |
 | [[Templates]]   | Starting layouts for new notes.                                                                                                                                         |
 | [[Attachments]] | Images and files pasted into notes. Obsidian fills it.                                                                                                                  |
 | [[Archive]]     | Retired notes, kept instead of deleted. Claude skips it unless asked.                                                                                                   |
-| [[Eversite]]    | Everything about Eversite, the company I sell for: pricing, sales playbook, people, tools, contractor admin and meeting notes. \|                                       |
 
 Subfolders work the same way: `Projects/Taskflow/Taskflow` is the index for the Taskflow folder.
 

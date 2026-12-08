@@ -233,7 +233,7 @@ Meetings go first because the topic notes in Part 4 link to them.
   - `granola`: paste the link.
 - [x] **Set the property types (only needed once for the whole vault).** Click the small icon to the left of `date` → Property type → **Date**. Do the same for `attendees` → **List**. Every future note keeps these types.
 - [x] **Paste the summary.** In the import file, select everything below the `***` line (click at the start, Shift + click at the end), copy, and paste it under `## Summary (from Granola)`.
-- [ ] **Write your takeaways** under `## My takeaways`: 1–3 bullets on what matters to *you*. For older meetings one line is enough. Don't delete the heading.
+- [x] **Write your takeaways** under `## My takeaways`: 1–3 bullets on what matters to *you*. For older meetings one line is enough. Don't delete the heading.
 - [x] **Updated notes:** leave `- None` for now. In Part 4 you'll come back if a meeting fed a topic note (optional).
 - [x] **Open items:** read the summary's **Next Steps**. Anything still not done that's *yours* → add it to [[Active Priorities]] under `## Open` as `- [ ] **Eversite:** … (from [[2026-10-05 Team Meeting]])`. Things that are done or belonged to someone else stay as history.
 - [x] **Index it.** Open [[Meetings]] and add the line from the table below under its month.
@@ -859,7 +859,7 @@ Open items you found in meeting Next Steps (Part 3) should already be here.
 ```
 
 ### 7.5 Bookmark the Eversite index
-- [ ] Right-click the `Eversite` note → **Bookmark**. It now sits next to Vault Index and Active Priorities in the bookmarks list.
+- [x] Right-click the `Eversite` note → **Bookmark**. It now sits next to Vault Index and Active Priorities in the bookmarks list.
 
 ---
 
@@ -919,34 +919,34 @@ This job note is what makes "add this to Eversite" work in every future session.
 - [x] `Eversite` folder has 7 notes plus `Meetings` (16 notes including its index).
 - [x] Every note in Eversite is listed in its folder's index: open [[Eversite]] and [[Meetings]] and switch to reading view (Command + E). No faded links should remain.
 - [x] The 4 new project notes are listed in [[Eversite Sales Automation]].
-- [ ] The PDF shows inside `Services, Pricing & Terms` in reading view.
-- [ ] [[Vault Index]], [[Projects]], [[Templates]], [[Jobs]], [[Archive]], [[Active Priorities]] and [[How This Vault Works]] have their new lines.
-- [ ] `Inbox/Eversite Import` has only its index note `Eversite Import` left.
+- [x] The PDF shows inside `Services, Pricing & Terms` in reading view.
+- [x] [[Vault Index]], [[Projects]], [[Templates]], [[Jobs]], [[Archive]], [[Active Priorities]] and [[How This Vault Works]] have their new lines.
+- [x] `Inbox/Eversite Import` has only its index note `Eversite Import` left.
 
 ### 9.2 See it from three angles
-- [ ] **Graph:** Command + P → "Graph view: Open graph view". Eversite should show as a cluster of dots linked to the Eversite index, with meetings linking into the topic notes.
-- [ ] **Search:** Command + Shift + F → `setup fee`. You should see the conflict in `Services, Pricing & Terms` and the Textbook.
-- [ ] **Properties search:** search `[status:verify]`. You get every note that still needs checking.
+- [x] **Graph:** Command + P → "Graph view: Open graph view". Eversite should show as a cluster of dots linked to the Eversite index, with meetings linking into the topic notes.
+- [x] **Search:** Command + Shift + F → `setup fee`. You should see the conflict in `Services, Pricing & Terms` and the Textbook.
+- [x] **Properties search:** search `[status:verify]`. You get every note that still needs checking.
 
 ### 9.3 Ask Claude to inspect it
 In a new chat, say: **"Check my Eversite setup against the Eversite Setup Walkthrough in Inbox. Report problems; don't fix anything."** Fix what it reports yourself.
 
 ### 9.4 Optional: an Eversite dashboard (Bases)
 A base is a live table of notes built from their properties.
-- [ ] Command + P → "Bases: Create new base". Rename it `Eversite Dashboard` and drag it into the `Eversite` folder.
-- [ ] Click **Filters** → add a filter: `file folder` **contains** `Eversite`. (This matches the Eversite folder and the project folder, and leaves out Templates.)
-- [ ] Add a second filter: `type` **is** `eversite-reference`.
-- [ ] Click **Properties** and tick `status` and `last_verified`. Sort by `last_verified`, oldest first: the top rows are what to re-check next.
-- [ ] Add it to the [[Eversite]] Contents: `- [[Eversite Dashboard]] — Table of every Eversite note by status and last-verified date.`
+- [x] Command + P → "Bases: Create new base". Rename it `Eversite Dashboard` and drag it into the `Eversite` folder.
+- [x] Click **Filters** → add a filter: `file folder` **contains** `Eversite`. (This matches the Eversite folder and the project folder, and leaves out Templates.)
+- [x] Add a second filter: `type` **is** `eversite-reference`.
+- [x] Click **Properties** and tick `status` and `last_verified`. Sort by `last_verified`, oldest first: the top rows are what to re-check next.
+- [x] Add it to the [[Eversite]] Contents: `- [[Eversite Dashboard]] — Table of every Eversite note by status and last-verified date.`
 Menu wording can differ a little between Obsidian versions. Nothing else depends on this step.
 
 ---
 
 ## Part 10 — Clean up (5 min)
-- [ ] Delete the `Inbox/Eversite Import` folder (right-click → Delete). Remove its line from [[Inbox]].
-- [ ] In [[Active Priorities]], tick the "Eversite setup" item and move it to `## Completed` with today's date.
-- [ ] Move this note to [[Archive]]: drag it onto the Archive folder. Then move its line from the [[Inbox]] index to the [[Archive]] index.
-- [ ] Say "checkpoint" to Claude.
+- [x] Delete the `Inbox/Eversite Import` folder (right-click → Delete). Remove its line from [[Inbox]].
+- [x] In [[Active Priorities]], tick the "Eversite setup" item and move it to `## Completed` with today's date.
+- [x] Move this note to [[Archive]]: drag it onto the Archive folder. Then move its line from the [[Inbox]] index to the [[Archive]] index.
+- [x] Say "checkpoint" to Claude.
 
 ---
 

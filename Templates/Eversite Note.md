@@ -1,8 +1,7 @@
 ---
 type: eversite-reference
 status: verify
-last_verified:
-  "{ date:YYYY-MM-DD }":
+last_verified: "{{date:YYYY-MM-DD}}"
 source:
   -
 ---

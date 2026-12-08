@@ -1,0 +1,14 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.folder.contains("Eversite")
+        - type == "eversite-reference"
+    order:
+      - file.name
+      - status
+      - last_verified
+    sort:
+      - property: last_verified
+        direction: ASC

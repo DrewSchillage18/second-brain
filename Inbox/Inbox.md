@@ -9,6 +9,4 @@
 - When Claude files a note, it also updates that folder's index note.
 
 ## Contents
-- [[Eversite Setup Walkthrough]] — Step-by-step guide for building the Eversite folder by hand, with every note's format and draft text. Archive it when done.
-- [[Eversite Import]] — Temporary folder of paste-ready Eversite meeting, Textbook and Preparation text for the walkthrough. Delete when done.
 - [[Weekly Review 2026-12-06]] — Weekly tidy-up: indexes and links all fine; a stray Untitled.canvas is back, and the oldest open item is two weeks old.

@@ -31,3 +31,4 @@
 - [[Contractor Admin]] — My 1099 contractor setup and what's still missing.
 - [[Eversite Textbook]] — Full public-research reference from 2026-10-05: 77 sections on the company, products, customers, contracts and open questions.
 - [[Meetings]] — One note per Eversite meeting from Granola, newest first.
+- [[Eversite Dashboard.base]] — Table of every Eversite note by status and last-verified date.

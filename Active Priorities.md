@@ -21,15 +21,16 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **ADHD experiments:** run the three one-week experiments in [[ADHD Playbook]], one per week, rating each day from 1 to 10. Then write the results in the note and review them with Claude. (Added 2026-12-05.)
 - [ ] **ADHD, prescriber:** at my next appointment, ask when my medication works best and wears off, and whether evening coverage is worth discussing. Questions are in [[ADHD Playbook]].
 - [ ] **ADHD tests:** take the tests listed under "Tests to take" in [[ADHD Playbook]] and write the results there, then have Claude update the playbook from them. (Added 2026-12-05.)
-- [ ] **Eversite setup:** finish [[Eversite Setup Walkthrough]] in Inbox. (Added 2026-12-07.)
 - [ ] **Eversite:** Follow up with friend's mom on shopping cart project. End of this week or next week; company is open to discussing the new shopping cart workflow with her. (from [[2026-12-07 Team Meeting]])
 - [ ] **Eversite:** Follow up with Beezy this week. Planned once vehicle is in hand. (from [[2026-12-07 Team Meeting]])
 - [ ] **Eversite:** Send photo of new vehicle to the team. (from [[2026-12-07 Team Meeting]])
 - [ ] **Eversite pricing:** confirm with Rob or Joe the current setup fee ($2,500 or $399), whether the single $495/mo website replaced the tiers, the social ads Bronze rate (25% or 30%), and the approved discount, dashboard and migration language. Update [[Services, Pricing & Terms]]. (Added 2026-12-07.)
 - [ ] **Eversite sales materials:** get Patrick's tracker contents and the complete training library, and add what matters to [[Sales Playbook]]. (Added 2026-12-07.)
 - [ ] **Eversite contractor:** find my signed contractor terms and get the commission rules in writing; note where they're kept in [[Contractor Admin]]. (Added 2026-12-07.)
+- [ ] **Eversite takeaways:** write 1–3 takeaways under "My takeaways" in the Eversite meeting notes, recent ones first; one line is enough for older ones. The only setup step left unticked. (Added 2026-12-08.)
 
 ## Completed
+- [x] **Eversite setup:** built the Eversite folder by following [[Eversite Setup Walkthrough]] (now in Archive). (2026-12-08)
 - [x] **Vault:** Fixed the placeholder link in [[Job Template]]. (2026-11-22)
 - [x] **Vault:** Deleted the stray empty "Untitled" canvas and base files. (2026-11-22)
 - [x] **Vault:** Back up the vault off this computer. It's in the private GitHub repository `DrewSchillage18/second-brain`. (2026-11-22)

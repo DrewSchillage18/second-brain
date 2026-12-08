@@ -1,6 +1,6 @@
 ---
 type: meeting
-date: 2026-12-07
+date: 2026-10-19
 meeting_type: team
 attendees:
   - Eversite team
