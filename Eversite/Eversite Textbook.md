@@ -1,9 +1,15 @@
-**Note name:** Eversite Textbook
+---
+type: eversite-reference
+status: verify
+last_verified: 2026-10-05
+source:
+  - Eversite Textbook (Pages doc, 2026-10-05, ~/Documents/Eversite)
+  - https://eversite.com/
+---
+# Eversite Textbook
 
-**Properties:** see Step 4.6 of the walkthrough.
-
-***
-<!-- Copy everything below this line into the note, under its properties and title. -->
+> [!info] How to use this note
+> Public research from 2026-10-05, before I started selling. Where it disagrees with a newer meeting or the internal price sheet, the newer source wins (see [[Services, Pricing & Terms]]). Use the Outline panel to jump between its 77 sections.
 
 
 A managed digital presence that removes website-management responsibility and can be expanded into a broader lead-generation/marketing relationship.
@@ -173,13 +179,12 @@ These characteristics are consistent with Eversite's public positioning, althoug
 ## 5. WHY A CUSTOMER WOULD BUY EVERSITE
 
 Potential customer motivations supported by Eversite's public positioning include:
-- Convenience
-- The customer does not have to manage the website themselves.
-- They can simply request changes by phone, email, or Eversite's feedback mechanism.
-- Professional appearance
-- Eversite provides a professionally designed custom website rather than a basic DIY template.
-- Lower upfront financial friction
-
+### Convenience 
+The customer does not have to manage the website themselves.
+They can simply request changes by phone, email, or Eversite's feedback mechanism.
+### Professional appearance
+Eversite provides a professionally designed custom website rather than a basic DIY template.
+### Lower upfront financial friction
 Instead of paying a traditional large one-time website-development bill, the customer pays through a subscription model.
 
 The current pricing page specifically positions the service as a way to avoid a large upfront website expense. [Eversite Pricing]
@@ -245,21 +250,21 @@ A customer who does not need a website at all is different from a customer who n
 ### Current pricing page
 
 The current Eversite pricing page lists:
-- Bronze
-- $199/month
+### Bronze
+#### $199/month
 - Small website
 - $2,500 setup
 - Unlimited updates
 - All listed features and benefits
-- Silver
-- $399/month
+### Silver
+#### $399/month
 - Listed as "Most Popular"
 - Medium website
 - $2,500 setup
 - Unlimited updates
 - All listed features and benefits
-- Gold
-- $599/month
+### Gold
+#### $599/month
 - Large website
 - $2,500 setup
 - Unlimited updates
@@ -293,11 +298,11 @@ The exact pricing and any promotional/discounted pricing that I am authorized to
 
 The current Terms provide more detail about how page counts work.
 
-Silver
+### Silver
 
 Generally covers websites up to 15 pages.
 
-Gold
+### Gold
 
 Generally covers websites up to 50 pages.
 
@@ -347,8 +352,7 @@ The website service includes:
 - Hosting
 - SSL/security
 - Maintenance
-- Content implementation
-
+### Content implementation
 Eversite can implement client-provided:
 - Text
 - Images
@@ -414,7 +418,7 @@ The standard WaaS content-edit service does not automatically include:
 
 Those may fall under separate Eversite services or billable work. [Eversite Terms & Conditions]
 
-Fair-use limitation
+### Fair-use limitation
 
 Eversite's Terms contain a fair-use policy.
 
@@ -498,8 +502,7 @@ Eversite collects:
 - Images
 - Videos
 - Other necessary website content
-- Step 2 — Research and planning
-
+### Step 2 — Research and planning
 Eversite performs research into:
 - The client's business
 - The client's industry
@@ -513,21 +516,19 @@ It develops:
 - Website structure
 - Homepage concept
 - Overall visual direction
-- Step 3 — Design
+### Step 3 — Design
 - Eversite creates the homepage and overall website style.
 - The client gets an opportunity to review and request revisions.
-- Step 4 — Internal-page development
-
+### Step 4 — Internal-page development
 After the design direction is approved, Eversite:
 - Customizes the website layout
 - Builds internal pages
 - Populates content
-- Step 5 — Client approval
+### Step 5 — Client approval
 - The client reviews the completed website and approves it.
-- Step 6 — Launch
+### Step 6 — Launch
 - Eversite performs the launch process, including DNS-related work.
-- Step 7 — Ongoing management
-
+### Step 7 — Ongoing management
 After launch:
 - Website remains hosted
 - Eversite manages updates
@@ -575,16 +576,11 @@ The customer can cancel after a short period rather than being locked into a mul
 The client can receive the website's applicable front-end files/content after satisfying all payment obligations.
 
 This can include:
-
-### HTML
-
-### CSS
-
-JavaScript
-
-Images
-
-### Other website content
+- HTML
+- CSS
+- JavaScript
+- Images
+- Other website content
 
 However, the Eversite hosting environment and proprietary backend/platform do not transfer.
 
@@ -631,7 +627,7 @@ After the initial partial period:
 
 Clients must maintain an approved auto-pay method [Eversite Terms & Conditions]
 
-Invoice authority
+### Invoice authority
 
 The active invoice is extremely important.
 
@@ -668,8 +664,7 @@ Includes:
 - Local directory listings
 - XML sitemap creation/submission
 - Designed for local or niche markets with relatively low competition.
-- Silver SEO
-
+### Silver SEO
 Includes Bronze plus:
 - Competitor analysis
 - More frequent link-building
@@ -678,8 +673,7 @@ Includes Bronze plus:
 - More consistent content
 - Performance tracking
 - Designed for regional growth and moderate competition.
-- Gold SEO
-
+### Gold SEO
 Includes Silver plus:
 - Custom blog creation
 - Specialty page creation
@@ -719,7 +713,6 @@ Eversite provides paid advertising management across platforms including:
 Other available advertising networks [Eversite Terms & Conditions]
 
 ### Bronze Paid Ads
-
 Includes:
 - Initial ad account setup
 - Campaign strategy
@@ -727,8 +720,7 @@ Includes:
 - Basic targeting
 - Monthly reporting
 - Designed for smaller budgets/local reach.
-- Silver Paid Ads
-
+### Silver Paid Ads
 Adds:
 - Expanded campaign structures
 - Additional ad groups
@@ -736,8 +728,7 @@ Adds:
 - Keyword/audience segmentation
 - Multiple platforms
 - Monthly strategist check-ins
-- Gold Paid Ads
-
+### Gold Paid Ads
 Adds:
 - Video ads
 - YouTube
@@ -747,8 +738,7 @@ Adds:
 - More frequent optimization
 - Broader keyword/ad-group coverage
 - Custom dashboards
-- Enterprise Paid Ads
-
+### Enterprise Paid Ads
 Custom service for high-volume advertisers with:
 - Multiple markets
 - Larger teams

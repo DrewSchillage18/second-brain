@@ -235,7 +235,7 @@ Meetings go first because the topic notes in Part 4 link to them.
 - [x] **Paste the summary.** In the import file, select everything below the `***` line (click at the start, Shift + click at the end), copy, and paste it under `## Summary (from Granola)`.
 - [ ] **Write your takeaways** under `## My takeaways`: 1–3 bullets on what matters to *you*. For older meetings one line is enough. Don't delete the heading.
 - [x] **Updated notes:** leave `- None` for now. In Part 4 you'll come back if a meeting fed a topic note (optional).
-- [ ] **Open items:** read the summary's **Next Steps**. Anything still not done that's *yours* → add it to [[Active Priorities]] under `## Open` as `- [ ] **Eversite:** … (from [[2026-10-05 Team Meeting]])`. Things that are done or belonged to someone else stay as history.
+- [x] **Open items:** read the summary's **Next Steps**. Anything still not done that's *yours* → add it to [[Active Priorities]] under `## Open` as `- [ ] **Eversite:** … (from [[2026-10-05 Team Meeting]])`. Things that are done or belonged to someone else stay as history.
 - [x] **Index it.** Open [[Meetings]] and add the line from the table below under its month.
 - [x] **Delete the import file.** Right-click `Import - 2026-10-05 Team Meeting` → Delete.
 
@@ -280,7 +280,7 @@ Within each month, put the newest date at the top.
 Routine for each: right-click `Eversite` → **New note** → exact name → paste the draft (properties and all) → read it through and fix anything you know is wrong → if you fixed a fact, keep `last_verified` as today.
 
 ### 4.1 Services, Pricing & Terms
-- [ ] Create `Services, Pricing & Terms` and paste:
+- [x] Create `Services, Pricing & Terms` and paste:
 ```markdown
 ---
 type: eversite-reference
@@ -370,10 +370,10 @@ source:
 - [Slack thread: price sheet, booking links, roast videos](https://goeversite.slack.com/archives/C0C5393B0J2/p1791312176725159)
 - [Eversite Textbook (ChatGPT Library copy)](https://chatgpt.com/library?file_id=libfile_7710aec3e2248191b5af274ff1915b34&account_id=personal) — the same textbook as [[Eversite Textbook]].
 ```
-- [ ] **Attach the PDF.** In the note, delete the line `![[Eversite Services.pdf]]` and leave the cursor there. In Finder, open `Documents/Eversite/Onboarding Process` and drag `Eversite Services.pdf` into the note at that spot. Obsidian copies the file into [[Attachments]] and writes the `![[Eversite Services.pdf]]` line back for you. Switch to reading view (Command + E): the price sheet now shows inside the note.
+- [x] **Attach the PDF.** In the note, delete the line `![[Eversite Services.pdf]]` and leave the cursor there. In Finder, open `Documents/Eversite/Onboarding Process` and drag `Eversite Services.pdf` into the note at that spot. Obsidian copies the file into [[Attachments]] and writes the `![[Eversite Services.pdf]]` line back for you. Switch to reading view (Command + E): the price sheet now shows inside the note.
 
 ### 4.2 Sales Playbook
-- [ ] Create `Sales Playbook` and paste:
+- [x] Create `Sales Playbook` and paste:
 ```markdown
 ---
 type: eversite-reference
@@ -475,7 +475,7 @@ How I sell Eversite, from Patrick's coaching ("Drew & Patrick – Eversite Sales
 ```
 
 ### 4.3 People & Booking Links
-- [ ] Create `People & Booking Links` and paste:
+- [x] Create `People & Booking Links` and paste:
 ```markdown
 ---
 type: eversite-reference
@@ -527,7 +527,7 @@ Search for every spelling.
 ```
 
 ### 4.4 Tools & Onboarding
-- [ ] Create `Tools & Onboarding` and paste:
+- [x] Create `Tools & Onboarding` and paste:
 ```markdown
 ---
 type: eversite-reference
@@ -572,7 +572,7 @@ The tools Eversite runs on and where to find them. Status is `verify` because th
 ```
 
 ### 4.5 Contractor Admin
-- [ ] Create `Contractor Admin` and paste:
+- [x] Create `Contractor Admin` and paste:
 ```markdown
 ---
 type: eversite-reference
@@ -597,7 +597,7 @@ I work for Eversite as a 1099 contractor, so I handle my own taxes. No tax IDs, 
 ```
 
 ### 4.6 Eversite Textbook (the big one)
-- [ ] Create `Eversite Textbook` and paste just this first:
+- [x] Create `Eversite Textbook` and paste just this first:
 ```markdown
 ---
 type: eversite-reference
@@ -613,10 +613,10 @@ source:
 > Public research from 2026-10-05, before I started selling. Where it disagrees with a newer meeting or the internal price sheet, the newer source wins (see [[Services, Pricing & Terms]]). Use the Outline panel to jump between its 77 sections.
 
 ```
-- [ ] Open `Import - Eversite Textbook` (Command + O). Click at the start of the first line below `***`, scroll to the very end, **Shift + click** after the last word, copy, and paste at the bottom of `Eversite Textbook`. (Don't use Command + A: it would also copy the header above `***`.)
-- [ ] **Try the Outline panel.** Command + P → "Outline: Show outline". The right sidebar now lists every section; click one to jump. This is how you'll navigate long notes.
+- [x] Open `Import - Eversite Textbook` (Command + O). Click at the start of the first line below `***`, scroll to the very end, **Shift + click** after the last word, copy, and paste at the bottom of `Eversite Textbook`. (Don't use Command + A: it would also copy the header above `***`.)
+- [x] **Try the Outline panel.** Command + P → "Outline: Show outline". The right sidebar now lists every section; click one to jump. This is how you'll navigate long notes.
 - [ ] Skim it. Machine conversion means some lists are flat and a few lines became headings that shouldn't be. Fix the ones that bother you; it doesn't have to be perfect.
-- [ ] Delete `Import - Eversite Textbook`.
+- [x] Delete `Import - Eversite Textbook`.
 
 ### 4.7 Optional: link meetings back to topic notes
 In each meeting note named in a topic note's `source`, change `## Updated notes` from `- None` to, for example, `- [[Sales Playbook]] — coaching tactics`. Then open `Sales Playbook` and look at the **Backlinks** panel in the right sidebar (Command + P → "Backlinks: Show backlinks"): it lists every note pointing here. That's the web of links Claude follows.
