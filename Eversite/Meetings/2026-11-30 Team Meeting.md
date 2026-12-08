@@ -55,4 +55,4 @@ granola: https://notes.granola.ai/t/c194af96-a7db-49af-971a-e021211cc7e3
 - 
 
 ## Updated notes
-- None
+- [[Tools & Onboarding]] — 1Password breach warning

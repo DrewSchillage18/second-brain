@@ -159,4 +159,6 @@ granola: (none)
 - 
 
 ## Updated notes
-- None
+- [[Sales Playbook]] — free Google Ads audit tactic
+- [[People & Booking Links]] — Renan's role and booking link
+- [[Tools & Onboarding]] — the client portal

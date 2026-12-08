@@ -27,7 +27,6 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **Eversite pricing:** confirm with Rob or Joe the current setup fee ($2,500 or $399), whether the single $495/mo website replaced the tiers, the social ads Bronze rate (25% or 30%), and the approved discount, dashboard and migration language. Update [[Services, Pricing & Terms]]. (Added 2026-12-07.)
 - [ ] **Eversite sales materials:** get Patrick's tracker contents and the complete training library, and add what matters to [[Sales Playbook]]. (Added 2026-12-07.)
 - [ ] **Eversite contractor:** find my signed contractor terms and get the commission rules in writing; note where they're kept in [[Contractor Admin]]. (Added 2026-12-07.)
-- [ ] **Eversite takeaways:** write 1–3 takeaways under "My takeaways" in the Eversite meeting notes, recent ones first; one line is enough for older ones. The only setup step left unticked. (Added 2026-12-08.)
 
 ## Completed
 - [x] **Eversite setup:** built the Eversite folder by following [[Eversite Setup Walkthrough]] (now in Archive). (2026-12-08)

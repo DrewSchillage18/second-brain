@@ -87,4 +87,5 @@ granola: https://notes.granola.ai/t/49941242-3838-4b91-afa6-7b7f75e8ec38
 - 
 
 ## Updated notes
-- None
+- [[Sales Playbook]] — closing, handoff and objections
+- [[Services, Pricing & Terms]] — SEO and ads pricing, bundles, no shopping carts

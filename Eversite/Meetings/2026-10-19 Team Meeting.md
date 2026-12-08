@@ -46,4 +46,4 @@ granola: https://notes.granola.ai/t/b97c32e2-5ff6-467f-9bf7-97a752662259
 - 
 
 ## Updated notes
-- None
+- [[Services, Pricing & Terms]] — single $495/mo website (pricing conflict)

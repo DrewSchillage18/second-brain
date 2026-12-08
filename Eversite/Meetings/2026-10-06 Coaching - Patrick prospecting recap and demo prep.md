@@ -61,4 +61,4 @@ granola: https://notes.granola.ai/t/68ce7a7c-ff68-4500-94c6-902d472eb83e
 - 
 
 ## Updated notes
-- None
+- [[Sales Playbook]] — working an area, demo prep and outline

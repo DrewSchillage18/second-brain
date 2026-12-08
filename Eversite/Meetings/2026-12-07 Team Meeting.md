@@ -61,4 +61,4 @@ granola: https://notes.granola.ai/t/af2f3860-9efe-49ac-a959-20c96566768a
 - 
 
 ## Updated notes
-- None
+- [[Tools & Onboarding]] — Relay and the AI support agents

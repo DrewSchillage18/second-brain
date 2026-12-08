@@ -69,4 +69,4 @@ granola: https://notes.granola.ai/t/082fa01f-bd06-424c-a379-923bcfc2e419
 - 
 
 ## Updated notes
-- None
+- [[Tools & Onboarding]] — Vimeo to Gumlet, AI action-item policy

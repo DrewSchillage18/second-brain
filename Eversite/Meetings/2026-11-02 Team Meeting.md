@@ -43,4 +43,4 @@ granola: https://notes.granola.ai/t/c5b4bfae-ed96-4bb0-b3d7-a16ba7b75c78
 - 
 
 ## Updated notes
-- None
+- [[Sales Playbook]] — Eversite's ideal client profile

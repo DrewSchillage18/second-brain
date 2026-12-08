@@ -47,4 +47,4 @@ granola: https://notes.granola.ai/t/51d97c4e-4c94-4f5b-a610-a3f4ea0320cb
 - 
 
 ## Updated notes
-- None
+- [[People & Booking Links]] — who's who on the team

@@ -52,4 +52,4 @@ granola: https://notes.granola.ai/t/c66e7174-105a-4447-b4bc-8c4dabd89f5a
 - 
 
 ## Updated notes
-- None
+- [[Sales Playbook]] — price objections, why people buy, best-fit industries

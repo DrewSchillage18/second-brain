@@ -34,3 +34,5 @@
 
 ## Lessons
 <!-- When I correct how Eversite content was added, add the lesson here. -->
+- **Takeaways (2026-12-08):** I'll give my takeaways with each new meeting I send. Put them under "My takeaways" as bullets, in my words. The 15 meetings from the setup have empty takeaways on purpose: don't fill them in or ask about them.
+- **Link meetings back (2026-12-08):** whenever a meeting or other new content updates a topic note, link it both ways. Add the meeting (or source) to the topic note's `source` property, and in the meeting note replace `- None` under "Updated notes" with one line per topic note: `- [[Topic note]] — what this meeting added`. Leave `- None` only when nothing was updated.

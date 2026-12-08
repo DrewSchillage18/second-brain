@@ -71,4 +71,4 @@ granola: (none)
 - 
 
 ## Updated notes
-- None
+- [[Sales Playbook]] — activity targets, drop-in pitch, demo prep and flow
