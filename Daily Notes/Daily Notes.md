@@ -25,3 +25,4 @@ New daily notes start from [[Daily Note]] in [[Templates]].
 - [[2026-12-06]] — Evening wrap-up only: Taskflow ADHD helpers (v580) and fixes through v585, new Decision Log entries, ADHD Playbook feature list; 22:52: Ponytail plugin installed for all projects.
 - [[2026-12-07]] — Eversite setup checkpoint: walkthrough and paste-ready imports written; folder, index notes and templates built (Parts 0–2); all 15 meeting notes built (Part 3).
 - [[2026-12-08]] — Eversite checkpoint (work from the evening of 2026-12-07): all six topic notes built (Part 4); next is Part 5, the project notes; 02:13: setup finished (Parts 5–10), walkthrough archived; 03:01: final audit clean, meetings linked back to topic notes; 21:50: Sales Log and Lead Intelligence audit, 15 new tasks and the 41-card Execution Order.
+- [[2026-12-09]] — Eversite Execution Order redrawn in Taskflow's style (one chart per project, 40 open cards) and approved; links written into the Current Brief.

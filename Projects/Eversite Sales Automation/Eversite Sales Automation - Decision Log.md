@@ -18,3 +18,10 @@
 - **Why:** The Free plan allows 1,000 operations a month. Move to every 15 min on a paid plan if notes pass about 7 a day or usage passes about 250 operations a week.
 - **Source:** `LIVE_ROLLOUT_PLAN_VOICE_INBOX.md` in the workspace.
 - **Status:** Current
+
+## Execution Order for the 15 new tasks
+- **Date:** 2026-12-09
+- **Decision:** Use the links in the Current Brief's "Taskflow plan" section and the preview chart (40 open cards). The one-page weekly lead research routine replaces "Have Claude walk me through the lead generation process", and the routine does not wait on finalizing the Sales Log.
+- **Why:** I approved the chart Claude drew with Taskflow's own Execution Order. Links follow real dependencies, so tasks that can start now sit in Step 1.
+- **Source:** [[Eversite Sales Automation - Current Brief]]; preview at https://claude.ai/artifact/NVuHduYG3A8GQVEMmd4s2u.
+- **Status:** Current

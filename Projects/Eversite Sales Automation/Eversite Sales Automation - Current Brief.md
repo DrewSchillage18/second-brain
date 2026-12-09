@@ -4,16 +4,39 @@
 Run the Automated Sales Log and AI-Powered Lead Intelligence every day as part of my normal sales work.
 
 ## Last reviewed
-2026-12-08 (workspace files, Make and LIVE Airtable read on 12-05; Taskflow read on 12-08; nothing changed)
+2026-12-09 (Execution Order links approved; Taskflow itself not changed yet)
 
-## Taskflow plan (2026-12-08)
-Eight tasks are Done in Taskflow. These 15 new tasks still need to be created and placed in the Execution Order of Improve Eversite Prospecting Workflow and Automated Sales Log (26 existing + 15 new = 41 cards). Items in the order, top to bottom:
-1. Phase 1, lead intelligence: Finish the AI-powered lead intelligence system; **new** master prompt formats and files-vs-paste; **new** decide the lead flow; **new** Score Validation formula in Prospects; Add a way to transfer prospects; **new** redo the Nov 30 check and approve leads; **new** close out pilot data and make the first real batch; Have Claude walk me through lead generation; **new** one-page weekly lead-research routine.
-2. Phase 2, prove the live log: **new** first real note test; Link Google Calendar to Airtable; ChatGPT walk-through of Make; all activities linked to same prospect; **new** mark or remove test prospects; appointment link vs set date; **new** time zone check; Contact Attempt Number.
-3. Phase 3, finish the build: voice memo feature through Follow-Up field option question (17 cards), with **new** Appointment and Follow-Up record creation before Finish Make automations, and **new** build-or-drop decision before the deletion automation.
-4. Phase 4, safeguards and test: **new** failure alerts; **new** Needs Review routine; Test the Automated Sales Log; Incorporate reliability checks.
-5. Phase 5, sign-off: **new** first-week watch and Make plan decision; **new** end-to-end pass; Completely Finalize the Automated Sales Log.
-Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, due 12-09). Existing order already breaks some "waiting on" links; I kept it as is.
+## Taskflow plan (approved 2026-12-09)
+**Done 2026-12-09:** all of this is now in Taskflow through the cloud copy (synced to Mac and iPhone). 40 open cards; links match the approved chart.
+
+Eight tasks are Done in Taskflow. Create the 15 new tasks below, then set each one's **Waiting on** as listed. "Have Claude walk me through the lead generation process" is replaced by the weekly routine: take it out of the order (or cancel it). Result: 40 open cards. Preview drawn by Taskflow's own Execution Order: https://claude.ai/artifact/NVuHduYG3A8GQVEMmd4s2u (files in the workspace, `04-Working-State/execution-order-preview/`).
+
+**Improve Eversite Prospecting Workflow (#1–8)**
+- **New** Decide the lead flow: keep manual approval or build the import. Waits on nothing.
+- **New** Add the Score Validation formula to Prospects. Waits on nothing.
+- **New** Write the master prompt formats and decide paste vs attach. Waits on nothing.
+- Existing: Finish the AI-powered lead intelligence system. **Add** wait: master prompt formats.
+- Existing: Add a way to transfer prospects. **Add** wait: decide the lead flow (keeps Finish the AI-powered lead intelligence system).
+- **New** Redo the Nov 30 Baton Rouge check, then approve leads into Prospects. Waits on: Add a way to transfer prospects; Score Validation formula.
+- **New** Close out the pilot data and create the first real batch. Waits on: Nov 30 redo.
+- **New** Write the one-page weekly lead research routine. Waits on: close out pilot data.
+
+**Automated Sales Log (#9–40)**
+- **New** Dictate one real note from the Shortcut and confirm it lands on the right prospect. Waits on nothing.
+- **New** Check the time zone on follow-up and appointment times. Waits on nothing.
+- **New** Mark or remove the test prospects. Waits on nothing.
+- **New** Decide whether to build or drop the record deletion automation. Waits on nothing.
+- **New** Watch the first week against the stop rules and decide if the Free Make plan is enough. Waits on: first real note.
+- **New** Write the Needs Review routine and handle the Oct 27–Nov 1 entries. Waits on: first real note.
+- **New** Decide and build Appointment and Follow-Up record creation from notes. Waits on: time zone check; See if the appointment link goes with the appointment set date.
+- Existing: Finish Make automations. **Add** wait: Appointment and Follow-Up record creation.
+- **New** Set up failure alerts (decide whether to activate the Failure Monitor). Waits on: Finish Make automations.
+- Existing: Create corresponding record deletion automation. **Add** wait: build-or-drop decision.
+- Existing: Test the Automated Sales Log when completely finished. **Add** waits: failure alerts; Needs Review routine.
+- **New** Run one full end-to-end pass: research → approve → Prospects → call → dictate → logged. Waits on: close out pilot data (Prospecting); Incorporate reliability checks.
+- Existing: Completely Finalize the Automated Sales Log. **Add** waits: first-week watch; end-to-end pass.
+
+Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, due 12-09). New cards have no priority yet. All other existing links stay as they are.
 
 ## What works today
 - **Automated Sales Log (Make scenario "Voice Inbox Processor", LIVE `6785650`, TEST `6856413`):**
