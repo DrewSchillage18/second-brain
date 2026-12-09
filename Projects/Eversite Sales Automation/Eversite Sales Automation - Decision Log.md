@@ -32,3 +32,24 @@
 - **Why:** Manual approval already works and has no live-system risk. It also saves the Free Make plan's operations. Automate only after real batches show which leads convert.
 - **Source:** `LEAD_WORKFLOW_COMPARISON.md`, `AI_LEAD_INTELLIGENCE_CHECKLIST_SORT_2026-12-09.md` in the workspace.
 - **Status:** Current
+
+## Weekly lead research routine and walk-in rule
+- **Date:** 2026-12-09
+- **Decision:** Leads run weekly: research on Thursday, approval and adding to Airtable on Friday, calls Monday to Wednesday, a 15-minute check on Saturday. There's no fixed batch size; it depends on the prospecting method each week. Walk-in rule added to `READY_RULES.md`: an office or storefront with posted public hours counts as accepting walk-ins unless it says appointment-only.
+- **Why:** It's the same steps the first real batch went through. Trade businesses never say "walk-ins welcome", so without the rule none could be Ready to visit.
+- **Source:** `WEEKLY_LEAD_ROUTINE.md`, `READY_RULES.md` in the workspace.
+- **Status:** Current
+
+## Sales Log dates read as Central time
+- **Date:** 2026-12-09
+- **Decision:** Make step #33 reads a bare follow-up or appointment date as America/Chicago, using two formula mappings, in TEST and LIVE. The Make account's time zone stays America/New_York.
+- **Why:** Bare dates were saved as midnight New York, which shows as the day before in Central. Changing the account time zone would also have shifted the LIVE schedule and every runbook start time.
+- **Source:** `TIME_ZONE_CHECK_2026-12-09.md` in the workspace; backups in `03-Audit-Outputs/make-backups/`.
+- **Status:** Current
+
+## Claude checks Taskflow before naming a next step
+- **Date:** 2026-12-09
+- **Decision:** Before naming a next step, Claude reads Taskflow's Execution Order from the current cloud copy and names only unlocked cards. This is a temporary rule at the top of the Current Brief, removed when the Sales Log is complete.
+- **Why:** Claude twice named the wrong next step: once from the brief's old plan, and once from a stale Taskflow copy in its browser pane.
+- **Source:** [[Eversite Sales Automation - Current Brief]].
+- **Status:** Current
