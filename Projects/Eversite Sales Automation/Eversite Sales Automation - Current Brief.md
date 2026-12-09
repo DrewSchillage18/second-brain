@@ -4,7 +4,16 @@
 Run the Automated Sales Log and AI-Powered Lead Intelligence every day as part of my normal sales work.
 
 ## Last reviewed
-2026-12-05 (workspace files, Make, and LIVE Airtable all read; nothing changed)
+2026-12-08 (workspace files, Make and LIVE Airtable read on 12-05; Taskflow read on 12-08; nothing changed)
+
+## Taskflow plan (2026-12-08)
+Eight tasks are Done in Taskflow. These 15 new tasks still need to be created and placed in the Execution Order of Improve Eversite Prospecting Workflow and Automated Sales Log (26 existing + 15 new = 41 cards). Items in the order, top to bottom:
+1. Phase 1, lead intelligence: Finish the AI-powered lead intelligence system; **new** master prompt formats and files-vs-paste; **new** decide the lead flow; **new** Score Validation formula in Prospects; Add a way to transfer prospects; **new** redo the Nov 30 check and approve leads; **new** close out pilot data and make the first real batch; Have Claude walk me through lead generation; **new** one-page weekly lead-research routine.
+2. Phase 2, prove the live log: **new** first real note test; Link Google Calendar to Airtable; ChatGPT walk-through of Make; all activities linked to same prospect; **new** mark or remove test prospects; appointment link vs set date; **new** time zone check; Contact Attempt Number.
+3. Phase 3, finish the build: voice memo feature through Follow-Up field option question (17 cards), with **new** Appointment and Follow-Up record creation before Finish Make automations, and **new** build-or-drop decision before the deletion automation.
+4. Phase 4, safeguards and test: **new** failure alerts; **new** Needs Review routine; Test the Automated Sales Log; Incorporate reliability checks.
+5. Phase 5, sign-off: **new** first-week watch and Make plan decision; **new** end-to-end pass; Completely Finalize the Automated Sales Log.
+Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, due 12-09). Existing order already breaks some "waiting on" links; I kept it as is.
 
 ## What works today
 - **Automated Sales Log (Make scenario "Voice Inbox Processor", LIVE `6785650`, TEST `6856413`):**
