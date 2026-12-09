@@ -25,3 +25,10 @@
 - **Why:** I approved the chart Claude drew with Taskflow's own Execution Order. Links follow real dependencies, so tasks that can start now sit in Step 1.
 - **Source:** [[Eversite Sales Automation - Current Brief]]; preview at https://claude.ai/artifact/NVuHduYG3A8GQVEMmd4s2u.
 - **Status:** Current
+
+## Lead flow: keep manual approval
+- **Date:** 2026-12-09
+- **Decision:** Keep the Simplify route. Claude researches, I approve each lead, and I add approved leads to Prospects myself. No Make import. "Add a way to transfer prospects" becomes a written step-by-step for manual entry. The 10 old import and validator items on the lead-flow card aren't needed.
+- **Why:** Manual approval already works and has no live-system risk. It also saves the Free Make plan's operations. Automate only after real batches show which leads convert.
+- **Source:** `LEAD_WORKFLOW_COMPARISON.md`, `AI_LEAD_INTELLIGENCE_CHECKLIST_SORT_2026-12-09.md` in the workspace.
+- **Status:** Current
