@@ -13,7 +13,7 @@ Before you tell me the next step, or which tasks are open:
 4. If you can't open Taskflow, say so and ask me which task is next. Don't guess.
 
 ## Last reviewed
-2026-12-09, 14:11 CT (checkpoint: Prospecting project finished, Sales Log time zone fixed, appointment/follow-up link card researched). Handoff for a new chat: `HANDOFF_2026-12-09.md` in the workspace.
+2026-12-09, 23:12 CT (checkpoint: 44 Sales Log answers applied, card #14 appointment test failed in TEST). Handoff for a new chat: `HANDOFF_2026-12-09.md` in the workspace.
 
 ## Taskflow plan (approved 2026-12-09)
 **Done 2026-12-09:** all of this is now in Taskflow through the cloud copy (synced to Mac and iPhone). 40 open cards; links match the approved chart.
@@ -64,12 +64,19 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
 
 ## What still needs work
 - **Never confirmed:** my first real dictated note going through LIVE, and the first-week watch.
-- **Appointment/follow-up links (Taskflow card waiting on my decision):** follow-ups go with the set date (recommended) or the held date. Also approve changing "Appointment Set Count" to `IF({Appointments Booked}, 1, 0)`. See `APPOINTMENT_FOLLOWUP_LINKS_2026-12-09.md`.
-- **Follow-up cleanup:**
-  - Southeast Hair Design #2 says Needs Scheduling but has a Completed Date.
-  - Southeast Hair Design #1 and Southeast Hair Design Online Boutique #1 are Scheduled for 11/2, which has passed.
-  - Old School and Green Leaf Thai are still Needs Scheduling with 10/6 dates.
-  - Royale Oak has no record for its 10/27 follow-up.
+- **Status as of 2026-12-09, 23:12:** my 44 answers are applied. Full list in `ASL_PHASE2_STATUS_2026-12-09.md`; 13 cards are ready to mark Done (listed in [[2026-12-09]], 23:12 entry). The follow-up cleanup and the appointment/follow-up link decision are finished.
+- **Card #14 (appointment and follow-up creation), blocked:** test note 2 created no appointment in TEST, and the run ended with a warning. Send Claude the warning text from the TEST run at about 9:50 PM ET (Make History), then fix step #61, rerun note 2, and run notes 3 and 4. LIVE rollout after that (steps in `CARD14_APPT_FOLLOWUP_CREATION_2026-12-09.md`). Cards for Google Calendar, the first real note, and finishing the Make automations wait on it.
+- **My quick jobs:**
+  - Delete the 7 "(old – delete)" fields in LIVE and TEST.
+  - Set the date fields to Central time.
+  - Create the "Daily Entry" views.
+  - Add `SHORTCUT_REFERENCE_SHEET_PHONE.txt` as the Shortcut's first step.
+  - Lock the Shortcuts app with Face ID.
+  - Run the Shortcut cancel test.
+- **Make steps A and B** in `MAKE_PASTE_STEPS_2026-12-09.md` (error emails, Failure Monitor fixes). Step C (Google Calendar) comes after card #14.
+- **Reports:** review the "Sales Log Reports" dashboard in TEST's Interface, then Claude copies it to LIVE.
+- Check that Brownwood's 10/27 activity is real; it came from a test note.
+- Scope what "use Claude instead of upgrading Make" means, if I want it.
 - **Nov 30 batch leftovers:**
   - Cribbs, Burks and Anthony's need my check before approval.
   - Is Marcell an existing Eversite customer?
@@ -85,4 +92,4 @@ Both tools in everyday use:
 2. Dictate one real note and confirm the activity lands on the right prospect.
 3. Done 2026-12-09: leads run on the weekly routine with my approval step (`WEEKLY_LEAD_ROUTINE.md`).
 4. Stop rules for the Sales Log: turn LIVE off if Make creates a prospect, an activity goes on the wrong prospect, an entry is stuck 15+ minutes, or operations run out early.
-Upgrade to a paid Make plan (every 15 min) if notes pass about 7 a day.
+Staying on the Make Free plan for now (see [[Eversite Sales Automation - Decision Log]], 2026-12-09).

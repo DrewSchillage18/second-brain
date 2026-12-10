@@ -17,7 +17,7 @@
 - **Decision:** LIVE runs every 120 min, Mon–Sat, 09:00–21:00 ET, on the Make Free plan.
 - **Why:** The Free plan allows 1,000 operations a month. Move to every 15 min on a paid plan if notes pass about 7 a day or usage passes about 250 operations a week.
 - **Source:** `LIVE_ROLLOUT_PLAN_VOICE_INBOX.md` in the workspace.
-- **Status:** Current
+- **Status:** Current for the schedule. The upgrade trigger is replaced by "Stay on the Make Free plan" (2026-12-09).
 
 ## Execution Order for the 15 new tasks
 - **Date:** 2026-12-09
@@ -52,4 +52,33 @@
 - **Decision:** Before naming a next step, Claude reads Taskflow's Execution Order from the current cloud copy and names only unlocked cards. This is a temporary rule at the top of the Current Brief, removed when the Sales Log is complete.
 - **Why:** Claude twice named the wrong next step: once from the brief's old plan, and once from a stale Taskflow copy in its browser pane.
 - **Source:** [[Eversite Sales Automation - Current Brief]].
+- **Status:** Current
+
+## Follow-ups link to the activity where they were set
+- **Date:** 2026-12-09
+- **Decision:** A follow-up links to the activity where it was set (convention A), the same as appointments. Appointment Set Count is `IF({Appointments Booked}, 1, 0)` in LIVE and TEST. The 22 old follow-ups were linked to their prospect's First Interaction activity.
+- **Why:** Appointments already work this way, and it keeps the record of where each follow-up came from.
+- **Source:** `APPOINTMENT_FOLLOWUP_LINKS_2026-12-09.md`, `ASL_PHASE2_STATUS_2026-12-09.md` in the workspace.
+- **Status:** Current
+
+## Stay on the Make Free plan
+- **Date:** 2026-12-09
+- **Decision:** Stay on Free. My first answer was "until I log more than about 8 notes a week, then Core", but I'd rather not upgrade now and would use Claude instead. What "use Claude" covers (for example, Claude processing notes in place of Make) isn't scoped yet.
+- **Why:** Avoid spending money while volume is low. Free-plan limits: Claude can't read Make run errors, and the scenario runs every 120 minutes.
+- **Source:** `ASL_QUESTIONS_2026-12-09.md` (Q3) in the workspace.
+- **Status:** Current
+
+## Sales Log scope answers (44 questions)
+- **Date:** 2026-12-09
+- **Decision:**
+  - The record deletion automation is dropped; I delete records by hand.
+  - Test prospects stay flagged.
+  - Voice memos stay transcript only; saving audio waits for Sales Coaching.
+  - Follow-up fields stay separate.
+  - Google Calendar gets appointments only, on my Eversite calendar, with no attendees. TEST first.
+  - Reports live in an Airtable Interface, TEST first, then LIVE after I review.
+  - Enterprise products stay custom-quote.
+  - The 9 ad-management products are Monthly Recurring.
+- **Why:** These are my answers to Claude's questions; each was the simplest option that does the job.
+- **Source:** `ASL_QUESTIONS_2026-12-09.md`, `ASL_PHASE2_STATUS_2026-12-09.md` in the workspace.
 - **Status:** Current
