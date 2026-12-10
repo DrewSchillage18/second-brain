@@ -13,7 +13,7 @@ Before you tell me the next step, or which tasks are open:
 4. If you can't open Taskflow, say so and ask me which task is next. Don't guess.
 
 ## Last reviewed
-2026-12-09, 23:12 CT (checkpoint: 44 Sales Log answers applied, card #14 appointment test failed in TEST). Handoff for a new chat: `HANDOFF_2026-12-09.md` in the workspace.
+2026-12-10, 15:37 CT (checkpoint: #61 failure diagnosed, Taskflow order audited, 3 new cards and 4 links added at cloud rev 1765). Handoff for a new chat: `HANDOFF_2026-12-10.md` in the workspace.
 
 ## Taskflow plan (approved 2026-12-09)
 **Done 2026-12-09:** all of this is now in Taskflow through the cloud copy (synced to Mac and iPhone). 40 open cards; links match the approved chart.
@@ -65,17 +65,28 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
 ## What still needs work
 - **Never confirmed:** my first real dictated note going through LIVE, and the first-week watch.
 - **Status as of 2026-12-09, 23:12:** my 44 answers are applied. Full list in `ASL_PHASE2_STATUS_2026-12-09.md`; 13 cards are ready to mark Done (listed in [[2026-12-09]], 23:12 entry). The follow-up cleanup and the appointment/follow-up link decision are finished.
-- **Card #14 (appointment and follow-up creation), blocked:** test note 2 created no appointment in TEST, and the run ended with a warning. Send Claude the warning text from the TEST run at about 9:50 PM ET (Make History), then fix step #61, rerun note 2, and run notes 3 and 4. LIVE rollout after that (steps in `CARD14_APPT_FOLLOWUP_CREATION_2026-12-09.md`). Cards for Google Calendar, the first real note, and finishing the Make automations wait on it.
-- **My quick jobs:**
-  - Delete the 7 "(old – delete)" fields in LIVE and TEST.
-  - Set the date fields to Central time.
-  - Create the "Daily Entry" views.
-  - Add `SHORTCUT_REFERENCE_SHEET_PHONE.txt` as the Shortcut's first step.
-  - Lock the Shortcuts app with Face ID.
-  - Run the Shortcut cancel test.
+- **Status as of 2026-12-10, 15:37:** see `HANDOFF_2026-12-10.md` and `ASL_ORDER_AUDIT_2026-12-10.md` in the workspace.
+- **Card #14 (appointment and follow-up creation), blocked on my fix of Make TEST step #61:**
+  - Cause of the note 2 failure: #61 was saved without Airtable's field list. The field list is now in.
+  - Still to do: Start Time and Appointment Name must be copied from #60 (now a fixed date and typed text), then Save, then delete the stuck run under Incomplete executions.
+  - Then Claude reads it back, reruns note 2 with a fresh copy, and runs notes 3–4. LIVE rollout after that (`CARD14_APPT_FOLLOWUP_CREATION_2026-12-09.md`).
+- **Approve the Saturday close-out draft:** step 18 in `WEEKLY_LEAD_ROUTINE.md`. It's Taskflow card "Add the Saturday close-out for appointments and follow-ups".
+- **New Taskflow cards (2026-12-10, rev 1765):** "Decide how deals get into Sales / Deals" and "Finish Airtable cleanup leftovers". The cleanup card covers:
+  - "Contact Attempt Number (old – delete)" left in LIVE
+  - all 7 old fields in TEST
+  - the time zone check by hand (the API can't show it)
+  - Daily Entry views
+  - Brownwood
+- **Taskflow tidy-up (mine):**
+  - Replace "Finish Make automations"' old checklist (it says Core plan).
+  - Add the checklist items from audit section 4.
+  - Close "Have Claude walk me through the lead generation process…" and "Plan and prepare ASL and AIPLIS for tomorrow".
+- **Later:**
+  - Add `SHORTCUT_REFERENCE_SHEET_PHONE.txt` as the Shortcut's first step (card in the order).
+  - Face ID lock (Someday).
+  - Shortcut cancel test (on the reliability checks card).
 - **Make steps A and B** in `MAKE_PASTE_STEPS_2026-12-09.md` (error emails, Failure Monitor fixes). Step C (Google Calendar) comes after card #14.
 - **Reports:** review the "Sales Log Reports" dashboard in TEST's Interface, then Claude copies it to LIVE.
-- Check that Brownwood's 10/27 activity is real; it came from a test note.
 - Scope what "use Claude instead of upgrading Make" means, if I want it.
 - **Nov 30 batch leftovers:**
   - Cribbs, Burks and Anthony's need my check before approval.

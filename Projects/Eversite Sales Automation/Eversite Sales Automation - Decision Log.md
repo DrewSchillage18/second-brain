@@ -82,3 +82,17 @@
 - **Why:** These are my answers to Claude's questions; each was the simplest option that does the job.
 - **Source:** `ASL_QUESTIONS_2026-12-09.md`, `ASL_PHASE2_STATUS_2026-12-09.md` in the workspace.
 - **Status:** Current
+
+## Claude writes to Taskflow only when I ask
+- **Date:** 2026-12-10
+- **Decision:** Claude may add cards and links in Taskflow's cloud copy when I ask in so many words. It reads the newest revision first, then reads it back after saving. I still mark cards Done myself. First use: 3 new Sales Log cards and 4 links (rev 1764 → 1765).
+- **Why:** Faster than adding them by hand, and the cloud keeps the last 40 revisions, so a bad save can be undone.
+- **Source:** `ASL_ORDER_AUDIT_2026-12-10.md` in the workspace.
+- **Status:** Current
+
+## Make Airtable steps need their field list
+- **Date:** 2026-12-10
+- **Decision:** Every new Airtable step in Make must show its field list (pick Base, then Table, and wait) before values are mapped, in TEST and LIVE.
+- **Why:** #61 was saved without it, so Make sent link fields as text. Airtable refused them, and the failed run blocked every later run, because the scenario runs one at a time.
+- **Source:** `CARD14_APPT_FOLLOWUP_CREATION_2026-12-09.md` in the workspace.
+- **Status:** Current
