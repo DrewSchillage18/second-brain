@@ -96,3 +96,12 @@
 - **Why:** #61 was saved without it, so Make sent link fields as text. Airtable refused them, and the failed run blocked every later run, because the scenario runs one at a time.
 - **Source:** `CARD14_APPT_FOLLOWUP_CREATION_2026-12-09.md` in the workspace.
 - **Status:** Current
+
+## Booked appointments aren't follow-ups; undated follow-ups aren't errors
+- **Date:** 2026-12-10
+- **Decision:**
+  - The AI step (#7) treats a booked appointment alone as no follow-up. A follow-up is still created when the note also names one, or when the appointment was only requested.
+  - Step #10 no longer sends "follow-up needed, no date" to Needs Review. Those notes create a Needs Scheduling follow-up. In TEST and LIVE.
+- **Why:** The old #10 check made card #14's no-date follow-up branch impossible, and it sent a correct appointment note to Needs Review because the AI also flagged a follow-up.
+- **Source:** `CARD14_APPT_FOLLOWUP_CREATION_2026-12-09.md` (Step 6) in the workspace.
+- **Status:** Current

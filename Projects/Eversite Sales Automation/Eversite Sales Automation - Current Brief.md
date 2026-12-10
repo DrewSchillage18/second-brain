@@ -13,7 +13,7 @@ Before you tell me the next step, or which tasks are open:
 4. If you can't open Taskflow, say so and ask me which task is next. Don't guess.
 
 ## Last reviewed
-2026-12-10, 15:37 CT (checkpoint: #61 failure diagnosed, Taskflow order audited, 3 new cards and 4 links added at cloud rev 1765). Handoff for a new chat: `HANDOFF_2026-12-10.md` in the workspace.
+2026-12-10, 16:51 CT (checkpoint: card #14 passed in TEST and is LIVE; Saturday close-out approved; failure alerts next; Taskflow cloud rev 1785). Older handoff: `HANDOFF_2026-12-10.md` in the workspace (written before card #14 finished).
 
 ## Taskflow plan (approved 2026-12-09)
 **Done 2026-12-09:** all of this is now in Taskflow through the cloud copy (synced to Mac and iPhone). 40 open cards; links match the approved chart.
@@ -60,17 +60,23 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
   - **No working pipeline:** the Make import step was never built, so nothing has gone from research into Prospects or a batch. On 2026-11-20 I chose the Simplify route instead: Claude researches leads against `READY_RULES.md`, I approve each lead and add it to Prospects myself.
   - 3-lead test done 2026-11-22. Nov 30 draft list: 15 Ready, 5 Hold, 4 Reject (`BATCH_2026-11-30_CALL_LIST_DRAFT.md`).
   - **Working since 2026-12-09:** 12 approved Baton Rouge roofers are in LIVE Prospects (Prospects is now 57), all Cold-Call Ready, in the batch "Baton Rouge Roofers — Cold Call — Dec 2026" (`recSAORSdSrCKW7gw`, Ready for review). The weekly routine is `WEEKLY_LEAD_ROUTINE.md`.
+- **Appointments and follow-ups from notes (card #14), LIVE since 2026-12-10, 4:31 PM CT:**
+  - A booked appointment creates an Appointment (Scheduled, Needs Confirmation).
+  - A follow-up creates a Follow-Up: Scheduled if it has a date, Needs Scheduling if not.
+  - A repeat booking when one is already Scheduled creates nothing and adds a "Possible reschedule" note.
+  - Passed in TEST with notes 2–5. LIVE matched TEST step by step.
+  - LIVE has no run yet with the new steps (first due 6:31 PM CT, 12/10).
+  - Details: `CARD14_APPT_FOLLOWUP_CREATION_2026-12-09.md`.
 - **Sales Log dates:** since 2026-12-09, a bare follow-up or appointment date is saved as midnight Central (step #33 fix, `TIME_ZONE_CHECK_2026-12-09.md`). Not yet seen on a real LIVE note.
 
 ## What still needs work
 - **Never confirmed:** my first real dictated note going through LIVE, and the first-week watch.
 - **Status as of 2026-12-09, 23:12:** my 44 answers are applied. Full list in `ASL_PHASE2_STATUS_2026-12-09.md`; 13 cards are ready to mark Done (listed in [[2026-12-09]], 23:12 entry). The follow-up cleanup and the appointment/follow-up link decision are finished.
 - **Status as of 2026-12-10, 15:37:** see `HANDOFF_2026-12-10.md` and `ASL_ORDER_AUDIT_2026-12-10.md` in the workspace.
-- **Card #14 (appointment and follow-up creation), blocked on my fix of Make TEST step #61:**
-  - Cause of the note 2 failure: #61 was saved without Airtable's field list. The field list is now in.
-  - Still to do: Start Time and Appointment Name must be copied from #60 (now a fixed date and typed text), then Save, then delete the stuck run under Incomplete executions.
-  - Then Claude reads it back, reruns note 2 with a fresh copy, and runs notes 3–4. LIVE rollout after that (`CARD14_APPT_FOLLOWUP_CREATION_2026-12-09.md`).
-- **Approve the Saturday close-out draft:** step 18 in `WEEKLY_LEAD_ROUTINE.md`. It's Taskflow card "Add the Saturday close-out for appointments and follow-ups".
+- **Status as of 2026-12-10, 16:51:** card #14 and the Saturday close-out are Done (step 18 in `WEEKLY_LEAD_ROUTINE.md` approved).
+- **Set up failure alerts (in progress, mine):** Make step A (error emails in my Make profile) and step B (Failure Monitor 6855229: Review Notes fix, "Send an Email to a Team Member" step, every 120 min Mon–Sat 09:00–21:00, then ON). Steps are in `MAKE_PASTE_STEPS_2026-12-09.md`. Claude reads B back when I say "Monitor saved". The Monitor was unchanged since 11/1 when checked 12/10.
+- **Check LIVE's first run with card #14** (due 6:31 PM CT, 12/10), then the first real dictated note.
+- **TEST leftovers to delete by hand:** Voice Inbox recCVg4Eo3uYp08P0 (Needs Review), old note 2 recdIURdUvYZxxj8q and its activity reclRPmbwaFMcI4U1.
 - **New Taskflow cards (2026-12-10, rev 1765):** "Decide how deals get into Sales / Deals" and "Finish Airtable cleanup leftovers". The cleanup card covers:
   - "Contact Attempt Number (old – delete)" left in LIVE
   - all 7 old fields in TEST
@@ -85,7 +91,7 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
   - Add `SHORTCUT_REFERENCE_SHEET_PHONE.txt` as the Shortcut's first step (card in the order).
   - Face ID lock (Someday).
   - Shortcut cancel test (on the reliability checks card).
-- **Make steps A and B** in `MAKE_PASTE_STEPS_2026-12-09.md` (error emails, Failure Monitor fixes). Step C (Google Calendar) comes after card #14.
+- **Make step C** (Google Calendar) in `MAKE_PASTE_STEPS_2026-12-09.md` is now unlocked: card #14 is LIVE.
 - **Reports:** review the "Sales Log Reports" dashboard in TEST's Interface, then Claude copies it to LIVE.
 - Scope what "use Claude instead of upgrading Make" means, if I want it.
 - **Nov 30 batch leftovers:**
