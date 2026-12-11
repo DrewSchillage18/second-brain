@@ -9,4 +9,5 @@
 - When Claude files a note, it also updates that folder's index note.
 
 ## Contents
+- [[Eversite Import]] — Empty note created 2026-12-10 at 14:30; nothing in it yet.
 - [[Weekly Review 2026-12-06]] — Weekly tidy-up: indexes and links all fine; a stray Untitled.canvas is back, and the oldest open item is two weeks old.
