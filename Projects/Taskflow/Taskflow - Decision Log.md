@@ -377,3 +377,17 @@
 - **Why:** I asked for Open and Download to work on both the Mac and the phone; before this, files existed only on the Mac, so the phone could never open them.
 - **Source:** Claude Code chat, 2026-12-06 (version 583).
 - **Status:** Current
+
+## Dashboard Projects card lists every open project with tasks
+- **Date:** 2026-12-12
+- **Decision:** The Dashboard's Projects card lists every open project that has tasks (top 5, "All" for the rest). The order is active (not paused) first, then Execution Order, then the Projects view. It no longer skips projects with no finished task yet.
+- **Why:** I said the order never changed. With only started projects shown, paused ones with a finished task jumped ahead of projects that come next in Execution Order.
+- **Source:** Claude Code chat, 2026-12-12 (version 590).
+- **Status:** Current
+
+## Repeated fixes start with questions and a reproduction
+- **Date:** 2026-12-12
+- **Decision:** When a fix comes back as not working, Claude asks me targeted questions and reproduces the problem before changing code. Desktop bugs are checked against Safari first, because my Mac runs Safari 17 (no page transitions, and it measures CSS zoom differently).
+- **Why:** Several v589 fixes were built from code alone and missed the real cause (the title height, the Planner glide-to-now, the Library card toggle, Safari's page copy).
+- **Source:** Claude Code chat, 2026-12-12 (version 590).
+- **Status:** Current

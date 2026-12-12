@@ -13,7 +13,7 @@ Before you tell me the next step, or which tasks are open:
 4. If you can't open Taskflow, say so and ask me which task is next. Don't guess.
 
 ## Last reviewed
-2026-12-11, 21:32 CT (checkpoint: failure alerts and Deals cards Done; deal formulas and the Deal entry view are in LIVE and TEST; Google Calendar is next; Taskflow cloud rev 1992). Latest handoff: `HANDOFF_2026-12-11_2.md` in the workspace. Typing **/handoff** writes a new one and runs a checkpoint.
+2026-12-12, 00:10 CT (checkpoint: Claude's solo prep across the 11 Sales Log cards; nothing changed in Airtable, Make or Taskflow; Taskflow cloud rev 1992). Previous: 2026-12-11, 21:32 (failure alerts and Deals cards Done). Latest handoff: `HANDOFF_2026-12-11_2.md` in the workspace. Typing **/handoff** writes a new one and runs a checkpoint.
 
 ## Taskflow plan (approved 2026-12-09)
 **Done 2026-12-09:** all of this is now in Taskflow through the cloud copy (synced to Mac and iPhone). 40 open cards; links match the approved chart.
@@ -102,7 +102,14 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
   - Add `SHORTCUT_REFERENCE_SHEET_PHONE.txt` as the Shortcut's first step (card in the order).
   - Face ID lock (Someday).
   - Shortcut cancel test (on the reliability checks card).
-- **Next card: "Link Google Calendar to Airtable"** (Make step C in `MAKE_PASTE_STEPS_2026-12-09.md`). It and "Incorporate reliability checks" are unlocked as of Taskflow rev 1992. Since my 12/11 re-linking, "Dictate one real note" waits on reliability checks, and "Finish Airtable cleanup leftovers" waits on "Watch the first week". Re-read Taskflow before naming a step.
+- **Prep done 2026-12-12, 00:10 (see [[2026-12-12]]):**
+  - TEST is backed up for Google Calendar.
+  - **Make has no Google connection yet**; I add it.
+  - Section C2 in `MAKE_PASTE_STEPS_2026-12-09.md` adds a "Calendar Event ID" field and an Airtable Update step: +2 operations per appointment. **Waiting on my OK** for Claude to create the field in TEST.
+  - Close Result and Objection: nothing in Airtable or Make uses them (Interface pages not checked).
+  - Reference sheet and test script now say a vague follow-up date becomes Needs Scheduling.
+  - Reliability checks: only my Shortcut cancel test and the calendar check (inside #2) are left.
+- **Next card: "Link Google Calendar to Airtable"** (Make steps C and C2 in `MAKE_PASTE_STEPS_2026-12-09.md`). It and "Incorporate reliability checks" are unlocked as of Taskflow rev 1992. Since my 12/11 re-linking, "Dictate one real note" waits on reliability checks, and "Finish Airtable cleanup leftovers" waits on "Watch the first week". Re-read Taskflow before naming a step.
 - **Reports:** review the "Sales Log Reports" dashboard in TEST's Interface, then Claude copies it to LIVE.
 - Scope what "use Claude instead of upgrading Make" means, if I want it.
 - **Nov 30 batch leftovers:**
