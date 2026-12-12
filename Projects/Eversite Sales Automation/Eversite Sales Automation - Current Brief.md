@@ -13,7 +13,7 @@ Before you tell me the next step, or which tasks are open:
 4. If you can't open Taskflow, say so and ask me which task is next. Don't guess.
 
 ## Last reviewed
-2026-12-10, 16:51 CT (checkpoint: card #14 passed in TEST and is LIVE; Saturday close-out approved; failure alerts next; Taskflow cloud rev 1785). Older handoff: `HANDOFF_2026-12-10.md` in the workspace (written before card #14 finished).
+2026-12-11, 21:32 CT (checkpoint: failure alerts and Deals cards Done; deal formulas and the Deal entry view are in LIVE and TEST; Google Calendar is next; Taskflow cloud rev 1992). Latest handoff: `HANDOFF_2026-12-11_2.md` in the workspace. Typing **/handoff** writes a new one and runs a checkpoint.
 
 ## Taskflow plan (approved 2026-12-09)
 **Done 2026-12-09:** all of this is now in Taskflow through the cloud copy (synced to Mac and iPhone). 40 open cards; links match the approved chart.
@@ -65,8 +65,12 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
   - A follow-up creates a Follow-Up: Scheduled if it has a date, Needs Scheduling if not.
   - A repeat booking when one is already Scheduled creates nothing and adds a "Possible reschedule" note.
   - Passed in TEST with notes 2–5. LIVE matched TEST step by step.
-  - LIVE has no run yet with the new steps (first due 6:31 PM CT, 12/10).
+  - LIVE has run with the new steps since 12/10, but run results can't be read on the Free plan.
   - Details: `CARD14_APPT_FOLLOWUP_CREATION_2026-12-09.md`.
+- **Failure alerts, ON since 2026-12-11:**
+  - Make emails me when a run fails (step A).
+  - Failure Monitor 6855229 checks every 2 hours, Mon–Sat 9–9 ET (step B). A note stuck in Processing for 60+ minutes goes to Needs Review, with an alert at the top of Review Notes, and I get the email "Sales Log: a voice note got stuck".
+  - Details: `FAILURE_ALERTS.md`.
 - **Sales Log dates:** since 2026-12-09, a bare follow-up or appointment date is saved as midnight Central (step #33 fix, `TIME_ZONE_CHECK_2026-12-09.md`). Not yet seen on a real LIVE note.
 
 ## What still needs work
@@ -74,10 +78,17 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
 - **Status as of 2026-12-09, 23:12:** my 44 answers are applied. Full list in `ASL_PHASE2_STATUS_2026-12-09.md`; 13 cards are ready to mark Done (listed in [[2026-12-09]], 23:12 entry). The follow-up cleanup and the appointment/follow-up link decision are finished.
 - **Status as of 2026-12-10, 15:37:** see `HANDOFF_2026-12-10.md` and `ASL_ORDER_AUDIT_2026-12-10.md` in the workspace.
 - **Status as of 2026-12-10, 16:51:** card #14 and the Saturday close-out are Done (step 18 in `WEEKLY_LEAD_ROUTINE.md` approved).
-- **Set up failure alerts (in progress, mine):** Make step A (error emails in my Make profile) and step B (Failure Monitor 6855229: Review Notes fix, "Send an Email to a Team Member" step, every 120 min Mon–Sat 09:00–21:00, then ON). Steps are in `MAKE_PASTE_STEPS_2026-12-09.md`. Claude reads B back when I say "Monitor saved". The Monitor was unchanged since 11/1 when checked 12/10.
-- **Check LIVE's first run with card #14** (due 6:31 PM CT, 12/10), then the first real dictated note.
-- **TEST leftovers to delete by hand:** Voice Inbox recCVg4Eo3uYp08P0 (Needs Review), old note 2 recdIURdUvYZxxj8q and its activity reclRPmbwaFMcI4U1.
-- **New Taskflow cards (2026-12-10, rev 1765):** "Decide how deals get into Sales / Deals" and "Finish Airtable cleanup leftovers". The cleanup card covers:
+- **Status as of 2026-12-11, 16:50:** failure alerts are done and ready to mark Done in Taskflow. Step A was confirmed by me. Step B (Failure Monitor 6855229) is ON, every 2 hours Mon–Sat 9–9 ET, with an email step, and was read back twice with a PASS.
+- **Deals card (decided 2026-12-11, `DEALS_OPTIONS_2026-12-11.md`):**
+  - The 3 deal formulas passed in TEST: Won Sale Amount and Won Eversite Revenue now come from the first-year value, and Estimated Commission is 50% of one-time fees.
+  - **LIVE done 2026-12-11** with my OK. It was backed up first, and the read-back matches TEST.
+  - Claude deleted the 2 TEST test records and hid Close Result and Objection in LIVE and TEST (2026-12-11).
+  - The "Deal entry" view is built in LIVE and TEST. **The Deals card is Done** (Taskflow rev 1987).
+  - On every line item, type Unit One-Time Price, Unit MRR and Billing Frequency; the product defaults don't fill in by themselves.
+  - The Lost-deal case isn't tested yet.
+- **LIVE has run since 12/10 with card #14,** but run results can't be read on the Free plan. Check Make History for red (failed) runs, then dictate the first real note.
+- **TEST leftovers to delete by hand** (checked 2026-12-11 21:30; recCVg4Eo3uYp08P0 is gone): old note 2 recdIURdUvYZxxj8q and its activity reclRPmbwaFMcI4U1.
+- **New Taskflow card (2026-12-10, rev 1765): "Finish Airtable cleanup leftovers".** It covers:
   - "Contact Attempt Number (old – delete)" left in LIVE
   - all 7 old fields in TEST
   - the time zone check by hand (the API can't show it)
@@ -91,7 +102,7 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
   - Add `SHORTCUT_REFERENCE_SHEET_PHONE.txt` as the Shortcut's first step (card in the order).
   - Face ID lock (Someday).
   - Shortcut cancel test (on the reliability checks card).
-- **Make step C** (Google Calendar) in `MAKE_PASTE_STEPS_2026-12-09.md` is now unlocked: card #14 is LIVE.
+- **Next card: "Link Google Calendar to Airtable"** (Make step C in `MAKE_PASTE_STEPS_2026-12-09.md`). It and "Incorporate reliability checks" are unlocked as of Taskflow rev 1992. Since my 12/11 re-linking, "Dictate one real note" waits on reliability checks, and "Finish Airtable cleanup leftovers" waits on "Watch the first week". Re-read Taskflow before naming a step.
 - **Reports:** review the "Sales Log Reports" dashboard in TEST's Interface, then Claude copies it to LIVE.
 - Scope what "use Claude instead of upgrading Make" means, if I want it.
 - **Nov 30 batch leftovers:**

@@ -105,3 +105,22 @@
 - **Why:** The old #10 check made card #14's no-date follow-up branch impossible, and it sent a correct appointment note to Needs Review because the AI also flagged a follow-up.
 - **Source:** `CARD14_APPT_FOLLOWUP_CREATION_2026-12-09.md` (Step 6) in the workspace.
 - **Status:** Current
+
+## Deals are entered by hand, from line items, with 50% commission on one-time fees
+- **Date:** 2026-12-11
+- **Decision:**
+  - I enter deals by hand in Sales / Deals when I give a quote. Make doesn't create deals.
+  - Deal Status is the only status field, with these stages: Proposal Sent, Negotiation, Won, Lost, On Hold. Close Result and Objection get hidden, then deleted.
+  - Won = signed or first payment. Lost = said no, or no reply for 30 days after my last follow-up. Both set Date Closed, and Lost also needs a Lost Reason. On Hold needs a Follow-Up Date.
+  - The money comes from Deal Line Items. Won revenue = first-year value (one-time + 12 months recurring).
+  - Estimated Commission = 50% of one-time fees, unless Commission Rate is filled in. Monthly fees don't count.
+- **Why:** Prices and services are too important to leave to a voice note. Before this change, the reports read line items while the Won totals read typed amounts, so one or the other would have shown $0. The commission rule is my answer; it matches the "50% setup-fee commission" in [[Eversite Textbook]], but it isn't in writing yet (see [[Active Priorities]]).
+- **Source:** `DEALS_OPTIONS_2026-12-11.md` in the workspace.
+- **Status:** Current. Formulas changed in TEST (passed) and LIVE (2026-12-11, read back).
+
+## /handoff skill writes handoffs and runs a checkpoint
+- **Date:** 2026-12-11
+- **Decision:** Typing /handoff writes `HANDOFF_<date>.md` in the layout of `HANDOFF_2026-12-11.md`, then runs a checkpoint automatically. The skill is saved at `~/.claude/skills/handoff/SKILL.md`.
+- **Why:** So I don't have to re-explain what a handoff needs every time.
+- **Source:** this chat, 2026-12-11.
+- **Status:** Current
