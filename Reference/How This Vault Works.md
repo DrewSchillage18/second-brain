@@ -3,7 +3,7 @@
 The manual for this vault: what each part does, where it lives, and how to change it. Written from the guided walkthrough on 2026-11-22. Update it when the setup changes.
 
 ## The short version
-- The vault is a plain folder of text notes at `~/Second Brain`. Obsidian is how I look at it; Claude reads and edits the same files directly.
+- The vault is a plain folder of text notes in iCloud Drive at `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Second Brain` (moved from `~/Second Brain` on 2026-12-13 so it syncs to my phone). Obsidian is how I look at it; Claude reads and edits the same files directly.
 - Claude starts every session by reading two notes, [[Vault Index]] and [[Active Priorities]], and opens other notes only when a task needs them.
 - Every folder has an index note with the same name, listing what's inside. That's how Claude finds things without reading everything.
 - Say **"checkpoint"** at the end of a work session to log it in today's daily note.
@@ -38,7 +38,7 @@ The manual for this vault: what each part does, where it lives, and how to chang
 **To change how Claude behaves here, edit this note.** Keep it short; Claude reads all of it every session.
 
 ### The personal CLAUDE.md (outside the vault)
-`~/.claude/CLAUDE.md` is read in **every** Claude session, in any folder. Obsidian doesn't show it, because it's outside the vault. It tells every session that my notes are in `~/Second Brain`, to read the Vault Index when it needs past context, and that "checkpoint" works anywhere.
+`~/.claude/CLAUDE.md` is read in **every** Claude session, in any folder. Obsidian doesn't show it, because it's outside the vault. It tells every session that my notes are in the iCloud vault (`~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Second Brain`), to read the Vault Index when it needs past context, and that "checkpoint" works anywhere.
 
 ### Vault Index (the map)
 [[Vault Index]] has three parts:
@@ -196,7 +196,7 @@ The iPhone has a **read-only copy** of the vault in the Obsidian app, with Files
 | Teach Claude a new recurring task                 | Explain it, then say "make this a job"                                 |
 | Start a new project                               | Ask Claude to "set up a project folder for X"                          |
 | See what's open                                   | Open [[Active Priorities]] (bookmarked)                                |
-| Back up right now                                 | Run `~/"Second Brain"/.automation/backup.sh`                           |
+| Back up right now                                 | Run `~/"Library/Mobile Documents/iCloud~md~obsidian/Documents/Second Brain"/.automation/backup.sh`                           |
 | Check backups are working                         | Read `/tmp/vault-backup.log`, or look at the newest commit on GitHub   |
 | Test the wrap-up or tidy-up                       | Claude app → Scheduled → the task → Run now                            |
 | Get back an old version of a note                 | Command + P → "Open local history", or ask Claude to find it on GitHub |

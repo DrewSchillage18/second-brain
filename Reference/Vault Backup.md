@@ -6,7 +6,9 @@ The vault is backed up to the private GitHub repository `DrewSchillage18/second-
 
 **Check it's working:** open `/tmp/vault-backup.log` (macOS clears it on restart). Each run adds a dated line ending in "GitHub is up to date."
 
-**Back up right now:** `~/"Second Brain"/.automation/backup.sh`
+**Back up right now:** `~/"Library/Mobile Documents/iCloud~md~obsidian/Documents/Second Brain"/.automation/backup.sh`
+
+**Turn it back on (or reload after editing the plist):** `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.secondbrain.backup.plist`
 
 **Turn it off:** `launchctl bootout gui/$(id -u)/com.secondbrain.backup`
 
