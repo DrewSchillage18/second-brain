@@ -10,4 +10,4 @@
 
 ## Contents
 - [[Eversite Import]] — Empty note created 2026-12-10 at 14:30; nothing in it yet.
-- [[Weekly Review 2026-12-06]] — Weekly tidy-up: indexes and links all fine; a stray Untitled.canvas is back, and the oldest open item is two weeks old.
+- [[Weekly Review 2026-12-14]] — Weekly tidy-up: all indexes and links fine; the 12/13 run was missed, the backup was down about 34 hours but works again, and one open item is three weeks old.
