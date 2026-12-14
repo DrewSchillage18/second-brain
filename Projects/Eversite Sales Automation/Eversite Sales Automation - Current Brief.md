@@ -128,7 +128,7 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
 - **Mine:** delete the 12/18 "Test Plumbing – Appointment" calendar event.
 - **Old Google connection 12827025** in Make › Credentials: its sign-in is dead and no test needs it. Delete it.
 - **Not yet added (12/10 audit ideas):** empty-note and Airplane Mode Shortcut tests, and a one-time access review. Decide whether they get a card.
-- **Old vault path:** `~/.claude/CLAUDE.md` says `Documents/Second Brain`, but the folder is `Second Brain iCloud (main)`. The /handoff skill also still points at `~/Second Brain`. I fix these.
+- **Vault path: fixed 2026-12-14.** The vault folder is `Second Brain` again, so `~/.claude/CLAUDE.md` is right as is. The /handoff skill now points to the vault instead of the retired `~/Second Brain`.
 - Scope what "use Claude instead of upgrading Make" means, if I want it.
 - **Nov 30 batch leftovers:**
   - Cribbs, Burks and Anthony's need my check before approval.
