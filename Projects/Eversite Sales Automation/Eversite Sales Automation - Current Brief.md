@@ -13,7 +13,7 @@ Before you tell me the next step, or which tasks are open:
 4. If you can't open Taskflow, say so and ask me which task is next. Don't guess.
 
 ## Last reviewed
-2026-12-12, 00:10 CT (checkpoint: Claude's solo prep across the 11 Sales Log cards; nothing changed in Airtable, Make or Taskflow; Taskflow cloud rev 1992). Previous: 2026-12-11, 21:32 (failure alerts and Deals cards Done). Latest handoff: `HANDOFF_2026-12-11_2.md` in the workspace. Typing **/handoff** writes a new one and runs a checkpoint.
+2026-12-14, 01:31 CT (checkpoint: reports done and published in LIVE, TEST "Sales Log Reports" retired, first-week watch baseline set; Taskflow rev 2803). Previous: 2026-12-13, 20:58 (date fields Central, HVAC leads batched, reports fixed in TEST). Latest handoff: `HANDOFF_2026-12-13_3.md` in the workspace. Typing **/handoff** writes a new one and runs a checkpoint.
 
 ## Taskflow plan (approved 2026-12-09)
 **Done 2026-12-09:** all of this is now in Taskflow through the cloud copy (synced to Mac and iPhone). 40 open cards; links match the approved chart.
@@ -71,10 +71,24 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
   - Make emails me when a run fails (step A).
   - Failure Monitor 6855229 checks every 2 hours, Mon–Sat 9–9 ET (step B). A note stuck in Processing for 60+ minutes goes to Needs Review, with an alert at the top of Review Notes, and I get the email "Sales Log: a voice note got stuck".
   - Details: `FAILURE_ALERTS.md`.
+- **Google Calendar events, LIVE since 2026-12-13 (11:03 AM CT):**
+  - A booked appointment from a note also creates an event on my Eversite calendar: 1 hour (all day if there's no time), no attendees, no invites. The event ID is saved in the appointment's new Calendar Event ID field.
+  - Passed in TEST after a start-date fix. LIVE was backed up and read back: only the 2 new steps were added.
+  - Proven 2026-12-13: a wrong date is caught (TEST); a dead Google sign-in stops every run until I reconnect it, and Make emails me (TEST); a LIVE test appointment put the event on my calendar and saved its ID. Card Done. Details: section C2 of `MAKE_PASTE_STEPS_2026-12-09.md`, `FAILURE_ALERTS.md`.
+- **Dictated notes in LIVE, proven 2026-12-13:** a scripted call on test prospect Sentinel Reliability Test Services became a Phone Call activity and a 12/17 follow-up, linked correctly, with nothing extra (`ASL_REMAINING.md`).
+- **Reliability checks, Done 2026-12-13:** every Level 1–2 check is built or tested, including my Shortcut cancel test (`ASL_RELIABILITY_CHECKS.md`).
 - **Sales Log dates:** since 2026-12-09, a bare follow-up or appointment date is saved as midnight Central (step #33 fix, `TIME_ZONE_CHECK_2026-12-09.md`). Not yet seen on a real LIVE note.
 
 ## What still needs work
-- **Never confirmed:** my first real dictated note going through LIVE, and the first-week watch.
+- **First-week watch (Mon 12/14 to Sat 12/19):** starts with the first scheduled LIVE run, Mon 2026-12-14 at 8 AM Central. Baseline and daily checklist: `FIRST_WEEK_WATCH.md`.
+  - 709 of 1,000 Make operations left until 2027-01-07 (about 200 a week); a note uses about 16–18.
+  - I OK'd Claude reading LIVE records each evening this week, read only.
+  - To confirm Monday: Make history shows no scheduled runs since 12/10, probably because empty checks aren't logged.
+  - Also mine: check the OpenAI usage page for what the notes cost.
+- **Status as of 2026-12-14, 01:31 (see [[2026-12-14]]):**
+  - **Reports: done in LIVE.** The fields and page fixes are in, plus "Won MRR" and "Won one-time revenue", and the booking box is renamed "Avg booking % per activity". Published and read back. TEST "Sales Log Reports" is retired. **The reports card can be marked Done** (I'm marking it).
+  - Not checked yet: the numbers on screen, and whether the LIVE "Test Record?" values match the records (Monday check).
+  - **Next:** I call the 4 HVAC leads Monday. In the evening I say "Monday check" and Claude checks the run, notes, records and Test Record? values, then fills in the watch log.
 - **Status as of 2026-12-09, 23:12:** my 44 answers are applied. Full list in `ASL_PHASE2_STATUS_2026-12-09.md`; 13 cards are ready to mark Done (listed in [[2026-12-09]], 23:12 entry). The follow-up cleanup and the appointment/follow-up link decision are finished.
 - **Status as of 2026-12-10, 15:37:** see `HANDOFF_2026-12-10.md` and `ASL_ORDER_AUDIT_2026-12-10.md` in the workspace.
 - **Status as of 2026-12-10, 16:51:** card #14 and the Saturday close-out are Done (step 18 in `WEEKLY_LEAD_ROUTINE.md` approved).
@@ -103,14 +117,18 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
   - Face ID lock (Someday).
   - Shortcut cancel test (on the reliability checks card).
 - **Prep done 2026-12-12, 00:10 (see [[2026-12-12]]):**
-  - TEST is backed up for Google Calendar.
-  - **Make has no Google connection yet**; I add it.
-  - Section C2 in `MAKE_PASTE_STEPS_2026-12-09.md` adds a "Calendar Event ID" field and an Airtable Update step: +2 operations per appointment. **Waiting on my OK** for Claude to create the field in TEST.
   - Close Result and Objection: nothing in Airtable or Make uses them (Interface pages not checked).
   - Reference sheet and test script now say a vague follow-up date becomes Needs Scheduling.
   - Reliability checks: only my Shortcut cancel test and the calendar check (inside #2) are left.
-- **Next card: "Link Google Calendar to Airtable"** (Make steps C and C2 in `MAKE_PASTE_STEPS_2026-12-09.md`). It and "Incorporate reliability checks" are unlocked as of Taskflow rev 1992. Since my 12/11 re-linking, "Dictate one real note" waits on reliability checks, and "Finish Airtable cleanup leftovers" waits on "Watch the first week". Re-read Taskflow before naming a step.
-- **Reports:** review the "Sales Log Reports" dashboard in TEST's Interface, then Claude copies it to LIVE.
+- **Status as of 2026-12-13, 13:40 (see [[2026-12-13]]):** Google Calendar, reliability checks, Finish Make and Dictate one real note are all Done (Taskflow rev 2425; paired again). Next card: "Run one full end-to-end pass" (unblocked). "Build reports" is also unblocked but shows Waiting.
+- **Status as of 2026-12-13, 20:58 (see [[2026-12-13]]):**
+  - **Time zones: done.** Claude set every date field's display to America/Chicago (LIVE 40 of 40, TEST 40 of 41; the one left is an "(old – delete)" field). `TIMEZONE_FIX_2026-12-13.md`.
+  - **End-to-end pass (In Progress):** 4 Baton Rouge HVAC leads are in LIVE Prospects (now 61), Cold-Call Ready, in batch "Baton Rouge HVAC — Cold Call — Dec 14 2026" (`receWU1nxI5vRwcqU`). I call them Monday 12/14 and dictate; then Claude checks the LIVE records (read only, with OK).
+  - **Reports:** done in LIVE 2026-12-14 (see the 01:31 status above). Plan and log: `ANALYTICS_REPORTS_PLAN_2026-12-13.md`.
+- **Mine:** delete the 12/18 "Test Plumbing – Appointment" calendar event.
+- **Old Google connection 12827025** in Make › Credentials: its sign-in is dead and no test needs it. Delete it.
+- **Not yet added (12/10 audit ideas):** empty-note and Airplane Mode Shortcut tests, and a one-time access review. Decide whether they get a card.
+- **Old vault path:** `~/.claude/CLAUDE.md` says `Documents/Second Brain`, but the folder is `Second Brain iCloud (main)`. The /handoff skill also still points at `~/Second Brain`. I fix these.
 - Scope what "use Claude instead of upgrading Make" means, if I want it.
 - **Nov 30 batch leftovers:**
   - Cribbs, Burks and Anthony's need my check before approval.
@@ -124,7 +142,7 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
 ## Next milestone
 Both tools in everyday use:
 1. Done 2026-12-05: Voice Inbox has nothing New or Failed, and Prospects is still 45.
-2. Dictate one real note and confirm the activity lands on the right prospect.
+2. Done 2026-12-13: a dictated note landed on the right prospect, with its activity and follow-up.
 3. Done 2026-12-09: leads run on the weekly routine with my approval step (`WEEKLY_LEAD_ROUTINE.md`).
 4. Stop rules for the Sales Log: turn LIVE off if Make creates a prospect, an activity goes on the wrong prospect, an entry is stuck 15+ minutes, or operations run out early.
 Staying on the Make Free plan for now (see [[Eversite Sales Automation - Decision Log]], 2026-12-09).

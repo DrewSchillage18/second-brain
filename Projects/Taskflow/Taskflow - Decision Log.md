@@ -391,3 +391,17 @@
 - **Why:** Several v589 fixes were built from code alone and missed the real cause (the title height, the Planner glide-to-now, the Library card toggle, Safari's page copy).
 - **Source:** Claude Code chat, 2026-12-12 (version 590).
 - **Status:** Current
+
+## No "✓ Saved" pop-up
+- **Date:** 2026-12-14
+- **Decision:** The "✓ Saved" pop-up next to the bell is removed. Every change still saves automatically within a moment, and the milestone check and tab icon update that ran with it still run after each save.
+- **Why:** I asked to drop it if saving didn't depend on it. It was only a display.
+- **Source:** Claude Code chat, 2026-12-13/14 (version 593).
+- **Status:** Current
+
+## Execution Order keeps my place
+- **Date:** 2026-12-14
+- **Decision:** In Execution Order the screen moves, not the card: after ↑/↓ or a drag, a project card stays at the same spot on screen (unless that would put it out of view). Dropping on a card's top half places above it, the bottom half below, with a blue line showing which. Add task, linking, opening a task and coming back, and zoom all keep the exact same view.
+- **Why:** I kept losing my place while reordering and zooming.
+- **Source:** Claude Code chat, 2026-12-13/14 (version 593). Tested in Chrome; not yet in my Safari desktop app.
+- **Status:** Current

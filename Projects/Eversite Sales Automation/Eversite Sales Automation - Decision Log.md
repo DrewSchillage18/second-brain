@@ -124,3 +124,40 @@
 - **Why:** So I don't have to re-explain what a handoff needs every time.
 - **Source:** this chat, 2026-12-11.
 - **Status:** Current
+
+## Google Calendar events for booked appointments
+- **Date:** 2026-12-13
+- **Decision:**
+  - A booked appointment also creates an event on my Eversite calendar: 1 hour, or all day when there's no time.
+  - The event has no attendees, sends no invites, and its description is the voice note.
+  - The event ID is saved in the appointment's Calendar Event ID field.
+  - If Google fails, the appointment is still saved and Make's error email alerts me.
+  - For this card, I had Claude make the Make edits in TEST and LIVE (Import blueprint in the editor, then a read-back). The standing rule is still that I make LIVE edits unless I ask.
+- **Why:** Appointments should be on my calendar without retyping them. The saved ID makes later checks and changes possible.
+- **Source:** section C2 of `MAKE_PASTE_STEPS_2026-12-09.md`; `HANDOFF_2026-12-13.md`.
+- **Status:** Current. LIVE since 2026-12-13; all 3 checks passed and the card is Done (2026-12-13, 13:40). **Correction:** a dead Google sign-in doesn't just skip the event. Make won't start the run at all, so no note gets processed until I reconnect it. Make's error email is still the alert (tested; it arrived).
+
+## Reliability checks finished; errors-only alerts; scripted tests on the test prospect
+- **Date:** 2026-12-13
+- **Decision:**
+  - Notifications are errors only. I don't get an email when a note processes fine.
+  - "Reports agree with records" is checked in the final test card. The Level 3 safeguards wait on a Someday card until the log has run live for a month.
+  - Scripted test notes use the flagged test prospect Sentinel Reliability Test Services, never a real prospect.
+  - The two Airtable formulas that show times (Voice Inbox Entry Name, Appointments Appointment Date) use Central time. I set the date fields' display to Central by hand.
+- **Why:** An email for every note is noise and costs Make operations. A made-up call on a real prospect would land in reports and follow-up reminders. The times were showing in UTC, 6 hours ahead.
+- **Source:** `ASL_RELIABILITY_CHECKS.md`, `TIMEZONE_FIX_2026-12-13.md` and `HANDOFF_2026-12-13_2.md` in the workspace.
+- **Status:** Current. **Update 2026-12-13, 20:58:** I had Claude set the date fields' display to Central itself (LIVE and TEST) instead of by hand.
+
+## Reports: fix the existing period pages, leave test records out
+- **Date:** 2026-12-13
+- **Decision:**
+  - The Daily, Weekly, Monthly and Annual reports are the existing LIVE interface "Period Performance Reports". We fix it rather than build a new set, and retire TEST "Sales Log Reports" afterwards.
+  - Test records are left out with a "Test Record?" rollup (1 or 0, from the prospect's test checkbox) on Activities, Appointments, Deals and Follow-Ups.
+  - Daily and Weekly get "Pipeline health": open, due today, due tomorrow and overdue follow-ups, plus Voice Inbox Needs Review, Failed and stuck counts. The Voice Inbox counts keep test notes, because they still need clearing.
+  - TEST first, then LIVE, with a backup before each change.
+- **Why:** The period pages already cover the right ground. Test notes were inflating every number. The daily and Saturday routines need follow-ups and stuck notes in one place.
+- **Source:** `ANALYTICS_REPORTS_PLAN_2026-12-13.md` and `HANDOFF_2026-12-13_3.md` in the workspace.
+- **Status:** Current. Done and published in TEST 2026-12-13. **Update 2026-12-14, 01:31:** done and published in LIVE; TEST "Sales Log Reports" retired.
+  - The booking box stays an average of each activity's booking %, renamed "Avg booking % per activity". An Airtable dashboard number can't divide one total by another, so for the true rate, divide Attributed bookings by Conversations.
+  - Each Deals section adds "Won MRR" and "Won one-time revenue" (Deals rollups, filtered to Won). These replace the revenue numbers on the retired page.
+  - The Sessions section stays (step G not chosen).

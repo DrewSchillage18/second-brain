@@ -1,13 +1,14 @@
 ---
 type: eversite-reference
 status: verify
-last_verified: 2026-12-07
+last_verified: 2026-12-14
 source:
   - https://goeversite.slack.com/archives/C0C5393B0J2/p1790899673644709
   - "[[2026-10-01 Onboarding - Renan on the ads offer]]"
   - "[[2026-11-16 Team Meeting]]"
   - "[[2026-11-30 Team Meeting]]"
   - "[[2026-12-07 Team Meeting]]"
+  - "[[2026-12-14 Team Meeting]]"
 ---
 # Tools & Onboarding
 
@@ -31,7 +32,8 @@ The tools Eversite runs on and where to find them. Status is `verify` because th
 
 ## Delivery platform
 - **Mosaic** — Eversite's website platform. Version 6 (V6) since fall 2026, with built-in A/B testing. A V5-to-V6 proxy moves old sites without DNS changes.
-- [Relay](https://relay.eversite.com/) — where per-client context for the new AI support agents is set (with Mosaic). The agent drafts changes; a person reviews before anything goes live (2026-12-07).
+- [Relay](https://relay.eversite.com/) — where per-client context for the new AI support agents is set (with Mosaic). The agent drafts changes; a person reviews before anything goes live (2026-12-07). Updates shipped by Jason (2026-12-14): tickets can be assigned to multiple teams, activity filters by team, team leads see a badge with their open ticket count, and search and filters are better.
+- REN dashboard — lead and reporting dashboard from the ads side (separate from Mosaic). It pulls leads for about 20 marketing clients; a basic one is planned for Knight Outdoor Products (2026-12-14).
 - Gumlet — video hosting; replaced Vimeo on 2026-11-16.
 - Looker Studio — the reporting link SEO and ads clients get.
 
