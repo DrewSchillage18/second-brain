@@ -12,4 +12,9 @@ The vault is backed up to the private GitHub repository `DrewSchillage18/second-
 
 **Turn it off:** `launchctl bootout gui/$(id -u)/com.secondbrain.backup`
 
+**What it needs (since the move to iCloud on 2026-12-13):**
+- `/bin/bash` turned on under System Settings → Privacy & Security → Full Disk Access. Without it, the log shows "Operation not permitted".
+- The vault folder must stay named `Second Brain`. When it was renamed on 2026-12-14, every run failed with "No such file or directory" for about 34 hours, and both Claude tasks were skipped.
+- The vault's files on disk. Set the folder to "Keep Downloaded" in Finder so iCloud doesn't offload them.
+
 **Sign-in:** a GitHub personal access token saved in the Mac Keychain (entry for github.com). When it expires, pushes fail; make a new token and push once by hand to save it.
