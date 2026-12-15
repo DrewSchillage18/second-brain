@@ -8,4 +8,5 @@
 - [[Lead Research Rules]] — How a business becomes a Ready lead: READY_RULES, duplicate status, Hold and Reject, guardrails.
 - [[Lead Research Examples]] — The 3-lead sample (Nov 22) and the Baton Rouge roofers batch (Nov 30).
 - [[Automated Sales Log]] — How the voice-to-Airtable workflow works, where everything lives, and its known limits.
+- [[Lead Intelligence System - Which Files to Use]] — Which files run the lead system (workspace) and which are history only (Downloads folder).
 - [[Earlier Prompts & Infrastructure]] — Old prompts, schemas, audits, the validator and Make import (historical).
