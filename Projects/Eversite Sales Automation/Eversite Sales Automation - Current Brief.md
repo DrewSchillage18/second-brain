@@ -13,7 +13,7 @@ Before you tell me the next step, or which tasks are open:
 4. If you can't open Taskflow, say so and ask me which task is next. Don't guess.
 
 ## Last reviewed
-2026-12-14, 01:31 CT (checkpoint: reports done and published in LIVE, TEST "Sales Log Reports" retired, first-week watch baseline set; Taskflow rev 2803). Previous: 2026-12-13, 20:58 (date fields Central, HVAC leads batched, reports fixed in TEST). Latest handoff: `HANDOFF_2026-12-13_3.md` in the workspace. Typing **/handoff** writes a new one and runs a checkpoint.
+2026-12-15, 00:23 CT (checkpoint: Lead Intelligence intent tiers added, Baton Rouge intent trial, handoff vault paths fixed). Previous: 2026-12-14, 01:31 CT (checkpoint: reports done and published in LIVE, TEST "Sales Log Reports" retired, first-week watch baseline set; Taskflow rev 2803). Previous: 2026-12-13, 20:58 (date fields Central, HVAC leads batched, reports fixed in TEST). Latest handoff: `HANDOFF_2026-12-13_3.md` in the workspace. Typing **/handoff** writes a new one and runs a checkpoint.
 
 ## Taskflow plan (approved 2026-12-09)
 **Done 2026-12-09:** all of this is now in Taskflow through the cloud copy (synced to Mac and iPhone). 40 open cards; links match the approved chart.
@@ -89,6 +89,13 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
   - **Reports: done in LIVE.** The fields and page fixes are in, plus "Won MRR" and "Won one-time revenue", and the booking box is renamed "Avg booking % per activity". Published and read back. TEST "Sales Log Reports" is retired. **The reports card can be marked Done** (I'm marking it).
   - Not checked yet: the numbers on screen, and whether the LIVE "Test Record?" values match the records (Monday check).
   - **Next:** I call the 4 HVAC leads Monday. In the evening I say "Monday check" and Claude checks the run, notes, records and Test Record? values, then fills in the watch log.
+  - **Update 2026-12-15, 00:24:** the Monday check hasn't run (Monday's watch row is empty). Do it Tuesday: first say whether the calls happened.
+- **Lead Intelligence, as of 2026-12-15, 00:23 (see [[2026-12-15]]):**
+  - Intent tiers are in `READY_RULES.md`, `MASTER_PROMPTS.md` (new prompt 3 "Intent search") and `WEEKLY_LEAD_ROUTINE.md`. Which files count: [[Lead Intelligence System - Which Files to Use]].
+  - **Mine, every week:** save "need a website / marketing help" posts from Facebook groups, Nextdoor and Reddit and paste them into Thursday's prompt. Claude's searches found none on their own in Baton Rouge (`INTENT_2026-12-14_DRAFT.md`).
+  - **Hymel Davis & Petersen** (Tier 2, Ready to call): needs the duplicate check (my OK to read LIVE Prospects), then my approval. Unconfirmed: whether the site's address is the new building.
+  - `MASTER_PROMPTS.md` still says DRAFT; change it to approved if that's right.
+  - Not reviewed: `AI-Powered Lead Intelligence System.pages` in Downloads (export a PDF if it's worth checking).
 - **Status as of 2026-12-09, 23:12:** my 44 answers are applied. Full list in `ASL_PHASE2_STATUS_2026-12-09.md`; 13 cards are ready to mark Done (listed in [[2026-12-09]], 23:12 entry). The follow-up cleanup and the appointment/follow-up link decision are finished.
 - **Status as of 2026-12-10, 15:37:** see `HANDOFF_2026-12-10.md` and `ASL_ORDER_AUDIT_2026-12-10.md` in the workspace.
 - **Status as of 2026-12-10, 16:51:** card #14 and the Saturday close-out are Done (step 18 in `WEEKLY_LEAD_ROUTINE.md` approved).
