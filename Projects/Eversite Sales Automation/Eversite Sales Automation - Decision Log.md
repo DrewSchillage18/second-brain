@@ -161,3 +161,14 @@
   - The booking box stays an average of each activity's booking %, renamed "Avg booking % per activity". An Airtable dashboard number can't divide one total by another, so for the true rate, divide Attributed bookings by Conversations.
   - Each Deals section adds "Won MRR" and "Won one-time revenue" (Deals rollups, filtered to Won). These replace the revenue numbers on the retired page.
   - The Sessions section stays (step G not chosen).
+
+## Leads who asked for help come first
+- **Date:** 2026-12-14
+- **Decision:**
+  - Every lead gets an intent tier: 1 = publicly asked for website or marketing help in the last 90 days; 2 = a clear recent trigger (new business, new location, rebrand, marketing hire, site down); 3 = good fit with an observed problem. Batches list Tier 1 first.
+  - Tier 1 still has to pass every Ready rule. The opener says where I saw the request.
+  - Posts I see in Facebook groups, Nextdoor and similar get pasted into the prompt. Claude never logs in to read them.
+  - Marketplace requests (Upwork, Thumbtack, Bark) are Hold: platform-only, and nothing gets paid for without asking.
+- **Why:** I want to call people who want Eversite's services, so the reason for the call is welcome. A web search test on 2026-12-14 for Baton Rouge and Louisiana found only agencies selling web design, not owners asking for it, so much of Tier 1 has to come from places only I can see.
+- **Source:** `READY_RULES.md` ("Intent tiers"), `MASTER_PROMPTS.md` (prompt 3, "Intent search"), `WEEKLY_LEAD_ROUTINE.md` in the workspace.
+- **Status:** Current. Not yet tried on a real batch.

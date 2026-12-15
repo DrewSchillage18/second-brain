@@ -1,7 +1,7 @@
 ---
 type: eversite-reference
 status: current
-last_verified: 2026-12-07
+last_verified: 2026-12-14
 source:
   - READY_RULES.md (approved 2026-11-20)
   - GUARDRAILS.md
@@ -21,6 +21,14 @@ A lead is Ready only with all three:
 Calling and visiting are judged separately:
 - **Call:** needs a verified public business number. A main office number counts.
 - **Visit:** Hammond only at first; needs a confirmed street address, walk-ins, and a verified stop-by window.
+
+## Intent tiers (added 2026-12-14)
+Leads who asked for help come first. Every lead gets a tier, and batches list them in this order:
+1. **Asked for help:** the business publicly asked for a website or marketing help in the last 90 days, and the request still looks open. Needs a link to the post. Posts I paste in from Facebook groups or Nextdoor count; Claude never logs in to read them. Marketplace requests (Upwork, Thumbtack, Bark) are Hold: platform-only.
+2. **Clear trigger:** a recent event that makes the need current, such as a new business, new location, rebrand, marketing hire, or a site that's down.
+3. **Good fit:** the original standard, an observed problem with no sign they're looking.
+
+A Tier 1 lead still has to pass every Ready rule. The opener says where I saw the request. New prompt: "Intent search" in `MASTER_PROMPTS.md`.
 
 ## Duplicate status (separate from Ready)
 - Clear, Existing record, or Pending. Only Clear goes on a new outreach list.
