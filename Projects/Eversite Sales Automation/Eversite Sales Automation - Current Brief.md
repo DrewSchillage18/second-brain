@@ -13,7 +13,7 @@ Before you tell me the next step, or which tasks are open:
 4. If you can't open Taskflow, say so and ask me which task is next. Don't guess.
 
 ## Last reviewed
-2026-12-15, 00:23 CT (checkpoint: Lead Intelligence intent tiers added, Baton Rouge intent trial, handoff vault paths fixed). Previous: 2026-12-14, 01:31 CT (checkpoint: reports done and published in LIVE, TEST "Sales Log Reports" retired, first-week watch baseline set; Taskflow rev 2803). Previous: 2026-12-13, 20:58 (date fields Central, HVAC leads batched, reports fixed in TEST). Latest handoff: `HANDOFF_2026-12-13_3.md` in the workspace. Typing **/handoff** writes a new one and runs a checkpoint.
+2026-12-15, 20:05 CT (checkpoint: Wednesday's Hammond–Ponchatoula walk-in route; 21 leads in LIVE Prospects and batched). Latest handoff: `HANDOFF_2026-12-15.md`. Previous: 2026-12-15, 00:23 CT (checkpoint: Lead Intelligence intent tiers added, Baton Rouge intent trial, handoff vault paths fixed). Previous: 2026-12-14, 01:31 CT (checkpoint: reports done and published in LIVE, TEST "Sales Log Reports" retired, first-week watch baseline set; Taskflow rev 2803). Previous: 2026-12-13, 20:58 (date fields Central, HVAC leads batched, reports fixed in TEST). Earlier handoff: `HANDOFF_2026-12-13_3.md` in the workspace. Typing **/handoff** writes a new one and runs a checkpoint.
 
 ## Taskflow plan (approved 2026-12-09)
 **Done 2026-12-09:** all of this is now in Taskflow through the cloud copy (synced to Mac and iPhone). 40 open cards; links match the approved chart.
@@ -90,6 +90,12 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
   - Not checked yet: the numbers on screen, and whether the LIVE "Test Record?" values match the records (Monday check).
   - **Next:** I call the 4 HVAC leads Monday. In the evening I say "Monday check" and Claude checks the run, notes, records and Test Record? values, then fills in the watch log.
   - **Update 2026-12-15, 00:24:** the Monday check hasn't run (Monday's watch row is empty). Do it Tuesday: first say whether the calls happened.
+- **Wednesday 12/16 walk-in route, as of 2026-12-15, 20:05 (see [[2026-12-15]]):**
+  - 21 Hammond and Ponchatoula stops are in LIVE Prospects (now about 82), all In-Person Ready, in batch "Hammond–Ponchatoula — In-Person — Dec 16 2026" (`recOxoBlyg4rqMJ0S`, Ready for review). Plus Royale Oak as a follow-up stop. Files: `ROUTE_2026-12-16_DRAFT.md`, `PROSPECTS_FIELDS_2026-12-16.md`, `HANDOFF_2026-12-15.md`.
+  - **Mine Wednesday:** walk the batch in order, dictate a note after each stop with the exact Prospects name, then set the batch to Completed.
+  - **Then Claude (read only):** check the notes and records and fill in `FIRST_WEEK_WATCH.md`.
+  - Check: Area "Other" on DePaula, Dileo and Signature Home Lending; 12 records without a decision-maker name; John Davis & Associates may be closed.
+  - **Taskflow mismatch (rev 3347):** reliability checks, Finish Make automations and Dictate one real note show Ready again, and reports Waiting, though marked Done 12/13–12/14. I need to say whether I reopened them.
 - **Lead Intelligence, as of 2026-12-15, 00:23 (see [[2026-12-15]]):**
   - Intent tiers are in `READY_RULES.md`, `MASTER_PROMPTS.md` (new prompt 3 "Intent search") and `WEEKLY_LEAD_ROUTINE.md`. Which files count: [[Lead Intelligence System - Which Files to Use]].
   - **Mine, every week:** save "need a website / marketing help" posts from Facebook groups, Nextdoor and Reddit and paste them into Thursday's prompt. Claude's searches found none on their own in Baton Rouge (`INTENT_2026-12-14_DRAFT.md`).

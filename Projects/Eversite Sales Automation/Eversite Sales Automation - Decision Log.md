@@ -172,3 +172,14 @@
 - **Why:** I want to call people who want Eversite's services, so the reason for the call is welcome. A web search test on 2026-12-14 for Baton Rouge and Louisiana found only agencies selling web design, not owners asking for it, so much of Tier 1 has to come from places only I can see.
 - **Source:** `READY_RULES.md` ("Intent tiers"), `MASTER_PROMPTS.md` (prompt 3, "Intent search"), `WEEKLY_LEAD_ROUTINE.md` in the workspace.
 - **Status:** Current. Not yet tried on a real batch.
+
+## Claude added the Dec 16 walk-in leads to Prospects (one-time exception)
+- **Date:** 2026-12-15
+- **Decision:**
+  - I approved all 21 Hammond–Ponchatoula route stops and asked Claude to add them to LIVE Prospects and build the batch. Claude quoted the guardrail ("only I add leads to Prospects") and I confirmed.
+  - The guardrail in `GUARDRAILS.md` stays as written. Each future exception needs my explicit yes.
+  - The batch is queued in walking order, not strongest reason first, because it's a route.
+  - Gas stations and low-ticket retail are off walk-in routes (I turned down Johnny's Conoco and Land of Sports).
+- **Why:** the leads were for a face-to-face day the next morning, and I wanted them in Prospects and batched that night.
+- **Source:** `ROUTE_2026-12-16_DRAFT.md`, `PROSPECTS_FIELDS_2026-12-16.md`, `HANDOFF_2026-12-15.md` in the workspace.
+- **Status:** Current. Earlier exceptions: 12/9 (11 Baton Rouge roofers), 12/13 (Test Plumbing and 4 Baton Rouge HVAC leads).
