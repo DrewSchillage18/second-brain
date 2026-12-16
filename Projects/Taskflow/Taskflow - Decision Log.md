@@ -405,3 +405,10 @@
 - **Why:** I kept losing my place while reordering and zooming.
 - **Source:** Claude Code chat, 2026-12-13/14 (version 593). Tested in Chrome; not yet in my Safari desktop app.
 - **Status:** Current
+
+## The phone opens on the cloud's latest copy
+- **Date:** 2026-12-15
+- **Decision:** Every time Taskflow opens (or comes back to the front), it pulls the cloud's newest copy by itself. If the phone has no unsent changes, the cloud's copy is used as is. If it does, they are merged item by item, and with no agreed copy to compare against, the cloud wins a clash. Small empty fields the phone adds on load no longer count as edits.
+- **Why:** I had to press Settings › "Get the cloud's full copy" every time I opened the phone app. The real cause was a crash in the sync code whenever there was nothing to send (present since about version 582).
+- **Source:** Claude Code chat, 2026-12-15 (version 594). Tested with a simulated Mac, phone and cloud; deployed by me 2026-12-15; not yet tried on my real iPhone.
+- **Status:** Current
