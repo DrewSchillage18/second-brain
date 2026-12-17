@@ -412,3 +412,17 @@
 - **Why:** I had to press Settings › "Get the cloud's full copy" every time I opened the phone app. The real cause was a crash in the sync code whenever there was nothing to send (present since about version 582).
 - **Source:** Claude Code chat, 2026-12-15 (version 594). Tested with a simulated Mac, phone and cloud; deployed by me 2026-12-15; not yet tried on my real iPhone.
 - **Status:** Current
+
+## Templates are edited as a full task page
+- **Date:** 2026-12-16
+- **Decision:** A template is made and edited on a task page in "template mode": every task field is shown, in the same order as task menus. Leaving the page any way without saving throws the changes away. Templates also keep Waiting On, Done means and Unlocks.
+- **Why:** I wanted to see and edit every field when making a template, and to edit existing templates. The old small Save template dialog showed only some fields.
+- **Source:** Claude Code chat, 2026-12-16 (version 595). Tested in the test copy.
+- **Status:** Current
+
+## Recently Deleted keeps sync copies for 7 days, newest only, and stays small enough for Safari
+- **Date:** 2026-12-16
+- **Decision:** Older copies that a sync replaces ("(older copy from a sync)") stay in Recently Deleted for 7 days, and only the newest one per item is kept. When a device takes the cloud's copy, it clears old sync copies before saving. If the cloud refuses a smaller copy, the app sends it anyway when no real tasks, pages or projects are missing.
+- **Why:** Safari stores only about 2.5 million characters per site. 300 sync copies pushed my data over that, so saves failed silently, and every open on the Mac and iPhone paused sync until I pressed Cancel.
+- **Source:** Claude Code chat, 2026-12-16 (versions 595 to 597). Tested with a simulated cloud and Safari's storage limit; deployed by me and confirmed on my real Mac and iPhone the same day.
+- **Status:** Current

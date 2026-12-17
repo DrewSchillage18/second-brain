@@ -2,7 +2,7 @@
 Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, which I no longer use.
 
 ## Last reviewed
-2026-12-15
+2026-12-16
 
 ## What works today
 - Dragging a task card between columns on the Status board updates its status (tested).
@@ -128,6 +128,19 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - Phone: the Dashboard Quick add gives the text the whole first line and puts its chips on a second line. One tap works in task and note bodies, checkboxes included: the editor's hover-only handles made the iPhone keep the first tap for itself.
 
 ## What still needs work
+- **Versions 595 to 597 (built and deployed 2026-12-16, both sites checked serving 597):**
+  - **Sync on open, confirmed on my real Mac and iPhone:** both now open on the cloud's latest copy with no orange "Not synced" button and no Cancel.
+    - The real cause: Safari allows about 2.5 million characters of storage per site. My data was just over that, mostly 300 old "(older copy from a sync)" entries in Recently Deleted, so saves failed silently. Each open then loaded an older copy, and sync paused so it wouldn't delete items from the cloud.
+    - 595 keeps sync copies only 7 days, and only the newest per item.
+    - 596 sends that cleaned copy even though the cloud's size check counted Recently Deleted copies as lost tasks.
+    - 597 cleans a cloud copy before saving it, so it fits.
+    - The cloud's Recently Deleted went from 496 to 286 entries.
+  - **Templates (595), tested in the test copy only:**
+    - A template is made and edited as a full task page, with every field, in the same order as task menus.
+    - There's a Template button on New task menus too, and existing templates can be edited.
+    - A ← arrow goes from Manage templates back to the template picker.
+  - **Other 595 changes:** pinned tasks in the side menu show their project's icon, and table grid lines are always visible, including in dark mode.
+  - **To do:** try the templates in the Safari desktop app, and check the table lines in a real note.
 - **Version 594 (built and deployed 2026-12-15, both sites checked serving 594):** the phone opens on the cloud's latest copy by itself; no more Settings › "Get the cloud's full copy" each time. Cause: a crash in the sync code whenever the device had nothing to send, so an open-time sync never pulled (present since about version 582). Also: unsent phone changes made before closing are merged, not replaced, on the next open, and the phone's added empty fields no longer count as edits. Tested with a simulated Mac, phone and cloud (clean open, open with unsent edits, live update while open). To do: on my real iPhone, close and reopen Taskflow once or twice to load 594 (press "Get the cloud's full copy" one last time if the first open is still old), then change a task on the Mac and reopen the phone to see it arrive. If it falls behind again, send Claude what Settings › Sync shows. Known limit: an offline phone edit that clashes with a Mac edit, when the phone has lost its agreed copy, loses to the Mac (it goes to Recently Deleted).
 - **Versions 591 to 593 (built 2026-12-13/14, deployed 2026-12-15 with 594; tested in Chrome only):** 591: Library one click opens the side panel and a double-click the full page (confirmed working by me); Execution Order zoom, moved cards, view-block scroll, dot size and band text. 592: Places › Manage places has all icons, a search box, all colors and an icon menu that opens, closes and scrolls (desktop and phone). 593: Execution Order no longer jumps after Add task, linking, or opening a task and coming back; project ↑/↓ and drag keep the card at the same spot on screen; drop on a card's top half goes above, bottom half below, with a blue line; zoom stays on what I was looking at (0 px off in Chrome); chips wrap so Priority is never cut off; the "Ready now" glow is a cheap fade (likely cause of choppy scrolling in Safari after reopening); the "✓ Saved" pop-up is removed. To do: (1) quit and reopen the desktop app (Safari) and check zoom drift, smooth scrolling after reopening, project ↑/↓ and drag, Add task, task return, chips and linking; (2) the same on the phone.
 - **Version 590 (built 2026-12-12, deployed 2026-12-15 with 594):** real fixes for the 11 "New Changes" items that came back. Checked in the test copy: Dashboard › Projects now lists every open project with tasks in the agreed order; the Library side-by-side pair always comes back; a note or list title is no longer cut in half after scrolling up; "Ready now" fits when zoomed out; the link line stays under the cursor at any zoom; the Execution Order view block packs cards tight, and a ticked card's links pass through; long list fields fold with ▾. Still to do: (1) on the Mac (Safari 17), check that Dark/Light is one clean transition and that the folding fields work on the Wishlist; (2) on the phone, check that a Planner move or stretch no longer jumps the screen; (3) decide whether an Execution Order block step whose tasks are all ticked should disappear (it stays as an empty column now) (the "✓ Saved" question is settled: the pop-up was removed in 593).
