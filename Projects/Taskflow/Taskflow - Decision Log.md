@@ -433,3 +433,31 @@
 - **Why:** my pick from six options (Horizon, Aurora, Three-colour mesh, Corner light, Edge frame, Focus breath) in the catalog https://claude.ai/artifact/MVgPVLTQePTD97WSPG3LbA, keeping the current colours.
 - **Source:** Claude Code chat, 2026-12-17 (version 603). Tested in the test copy (Chrome); deployed to both sites.
 - **Status:** Current
+
+## Places: fixed colours by kind
+- **Date:** 2026-12-18
+- **Decision:** Locations are always green and Contexts always blue, everywhere a place icon shows. There is no colour picker, and any colour saved earlier is ignored.
+- **Why:** when I said "remove the colors" (v604), I meant the option to change them, not the colours themselves.
+- **Source:** Claude Code chat, 2026-12-18 (version 605). Tested in the test copy (Chrome); deployed to both sites.
+- **Status:** Current
+
+## Execution Order zoom stays; arrows glide into place after it
+- **Date:** 2026-12-18
+- **Decision:** The v604 zoom (real CSS zoom, everything scaling together) is how zoom works. After a zoom ends, the arrows are redrawn once the zoom has settled and glide into place over about a quarter of a second.
+- **Why:** the zoom felt right, but the arrows were left up to 25 px off and had to be readjusted by hand.
+- **Source:** Claude Code chat, 2026-12-18 (versions 604 and 605). Tested in the test copy (Chrome); deployed to both sites.
+- **Status:** Current
+
+## Insights charts show one light peek
+- **Date:** 2026-12-18
+- **Decision:** Hovering a chart mark in Insights shows only Insights' own instant light grey peek. The app-wide dark tooltip skips Insights charts.
+- **Why:** both used to show, the light one first and then the dark one, which was distracting.
+- **Source:** Claude Code chat, 2026-12-18 (version 605). Tested in the test copy (Chrome); deployed to both sites.
+- **Status:** Current
+
+## Timed repeating tasks preview in their time slot
+- **Date:** 2026-12-18
+- **Decision:** The upcoming repeats of a repeating task with a set time sit in their time slot in the Planner, not in All day. On the Timeline, which has day columns, they show as faint diamonds on the task's own row.
+- **Why:** a task that happens at the same time every day belongs in that slot.
+- **Source:** Claude Code chat, 2026-12-18 (version 605). Tested in the test copy (Chrome, desktop and phone width); deployed to both sites.
+- **Status:** Current
