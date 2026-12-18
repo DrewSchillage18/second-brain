@@ -426,3 +426,10 @@
 - **Why:** Safari stores only about 2.5 million characters per site. 300 sync copies pushed my data over that, so saves failed silently, and every open on the Mac and iPhone paused sync until I pressed Cancel.
 - **Source:** Claude Code chat, 2026-12-16 (versions 595 to 597). Tested with a simulated cloud and Safari's storage limit; deployed by me and confirmed on my real Mac and iPhone the same day.
 - **Status:** Current
+
+## Distraction-free gradient: three-colour mesh
+- **Date:** 2026-12-17
+- **Decision:** Distraction-free uses option C from the gradient catalog: the blue (#2F7DE1) and green (#14A38B) glows plus the blend colour (#2290B6) as a third, all slowly orbiting so the screen gets an even, gentle tint. They stay still when Motion is Reduced or Off.
+- **Why:** my pick from six options (Horizon, Aurora, Three-colour mesh, Corner light, Edge frame, Focus breath) in the catalog https://claude.ai/artifact/MVgPVLTQePTD97WSPG3LbA, keeping the current colours.
+- **Source:** Claude Code chat, 2026-12-17 (version 603). Tested in the test copy (Chrome); deployed to both sites.
+- **Status:** Current

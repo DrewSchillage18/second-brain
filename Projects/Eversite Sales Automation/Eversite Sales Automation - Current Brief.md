@@ -13,7 +13,7 @@ Before you tell me the next step, or which tasks are open:
 4. If you can't open Taskflow, say so and ask me which task is next. Don't guess.
 
 ## Last reviewed
-2026-12-15, 20:05 CT (checkpoint: Wednesday's Hammond–Ponchatoula walk-in route; 21 leads in LIVE Prospects and batched). Latest handoff: `HANDOFF_2026-12-15.md`. Previous: 2026-12-15, 00:23 CT (checkpoint: Lead Intelligence intent tiers added, Baton Rouge intent trial, handoff vault paths fixed). Previous: 2026-12-14, 01:31 CT (checkpoint: reports done and published in LIVE, TEST "Sales Log Reports" retired, first-week watch baseline set; Taskflow rev 2803). Previous: 2026-12-13, 20:58 (date fields Central, HVAC leads batched, reports fixed in TEST). Earlier handoff: `HANDOFF_2026-12-13_3.md` in the workspace. Typing **/handoff** writes a new one and runs a checkpoint.
+2026-12-17, 23:50 CT (checkpoint: first real Lead Deck batch NO Dec 18 sent to LIVE and checked; Batch Lead id bug fixed). Previous: 2026-12-15, 20:05 CT (checkpoint: Wednesday's Hammond–Ponchatoula walk-in route; 21 leads in LIVE Prospects and batched). Latest handoff: `HANDOFF_2026-12-15.md`. Previous: 2026-12-15, 00:23 CT (checkpoint: Lead Intelligence intent tiers added, Baton Rouge intent trial, handoff vault paths fixed). Previous: 2026-12-14, 01:31 CT (checkpoint: reports done and published in LIVE, TEST "Sales Log Reports" retired, first-week watch baseline set; Taskflow rev 2803). Previous: 2026-12-13, 20:58 (date fields Central, HVAC leads batched, reports fixed in TEST). Earlier handoff: `HANDOFF_2026-12-13_3.md` in the workspace. Typing **/handoff** writes a new one and runs a checkpoint.
 
 ## Taskflow plan (approved 2026-12-09)
 **Done 2026-12-09:** all of this is now in Taskflow through the cloud copy (synced to Mac and iPhone). 40 open cards; links match the approved chart.
@@ -96,6 +96,12 @@ Not in the order: "Plan and prepare ASL and AIPLIS for tomorrow" (in progress, d
   - **Then Claude (read only):** check the notes and records and fill in `FIRST_WEEK_WATCH.md`.
   - Check: Area "Other" on DePaula, Dileo and Signature Home Lending; 12 records without a decision-maker name; John Davis & Associates may be closed.
   - **Taskflow mismatch (rev 3347):** reliability checks, Finish Make automations and Dictate one real note show Ready again, and reports Waiting, though marked Done 12/13–12/14. I need to say whether I reopened them.
+- **Lead Deck, as of 2026-12-17, 23:50 (see [[2026-12-17]]):** the lead-card app (https://claude.ai/artifact/FxETkEw5ghLq2X7twv6kxz; source `lead-deck/index.html`, run steps `LEAD_DECK_RUN.md`).
+  - First real batch `no1218` (New Orleans fitness & retail, Fri Dec 18) is in LIVE: Needles & Pins and Atelier Dauphine In-Person Ready; Lovell Up Pilates (Marrero, grade B) is blocked by Airtable's grade-A rule, so the batch preflight reads "Blocked — preflight incomplete".
+  - **Mine:** keep Lovell Up on the Dec 18 route or drop it; does Marrero count as New Orleans; should a request's lead count be split across its business types.
+  - Lovell Up's confidence is 100 in Airtable but 85 in Lead Deck (not changed).
+  - Batch Lead id bug fixed 12/17 but not yet run on claude.ai; check the ids after the next Send.
+  - Waiting for my OK: trim redundant plugins and stale memories, add a project CLAUDE.md and archive old handoffs, make a `/lead-batch` skill.
 - **Lead Intelligence, as of 2026-12-15, 00:23 (see [[2026-12-15]]):**
   - Intent tiers are in `READY_RULES.md`, `MASTER_PROMPTS.md` (new prompt 3 "Intent search") and `WEEKLY_LEAD_ROUTINE.md`. Which files count: [[Lead Intelligence System - Which Files to Use]].
   - **Mine, every week:** save "need a website / marketing help" posts from Facebook groups, Nextdoor and Reddit and paste them into Thursday's prompt. Claude's searches found none on their own in Baton Rouge (`INTENT_2026-12-14_DRAFT.md`).

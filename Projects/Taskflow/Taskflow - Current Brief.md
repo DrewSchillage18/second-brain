@@ -2,7 +2,7 @@
 Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, which I no longer use.
 
 ## Last reviewed
-2026-12-16
+2026-12-17
 
 ## What works today
 - Dragging a task card between columns on the Status board updates its status (tested).
@@ -128,6 +128,14 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - Phone: the Dashboard Quick add gives the text the whole first line and puts its chips on a second line. One tap works in task and note bodies, checkboxes included: the editor's hover-only handles made the iPhone keep the first tap for itself.
 
 ## What still needs work
+- **Versions 598 to 603 (built 2026-12-17; 601, 602 and 603 deployed the same day, both sites checked serving 603):**
+  - 598–601: phone fixes (eight in 601).
+  - 602: a project's page shows all its tasks again (sync let a task's project and the project's task list drift apart; 9 of my projects had drifted, and the task's side now wins); the section navigator jumps to the heading at the top and shows "…" plus a peek on long headings; folded headings stay folded (search opens them, then closes them again); small icons on pinned tasks fixed; task fields fit on the phone; Idea cards get "Make it a note" and fold; dragging a note or list near the edge auto-scrolls into a folder; "+ New"; the ▾ menu asks about unsaved task changes; Distraction-free has Mark Done, Exit and a clock pinned at the top; Execution Order zoom is smooth, Done always starts folded, a long "Waiting on" folds, and the selection box stays put while scrolling.
+  - 603: Distraction-free gradient C, Three-colour mesh.
+  - To do: restart the Mac app and reopen the phone, then check in Safari what was only tested in Chrome: table lines on hover, note title cut off after scrolling up, Planner start/end without a double click, the phone Planner not jumping after a move, Execution Order zoom feel, the moving gradient.
+  - Questions for me: (1) where does Undo fail after a checkbox item accidentally becomes a task, and on the Mac or the phone? (2) does the phone still re-sync from the cloud on every open? (3) should Places show only icons, no colours?
+  - Not started: the "if credits left" items (more icons; re-check Estimator, Phone-away nudge, Never miss twice, Shutdown card). Move them back to For the Future.
+  - The Weekly Review template can be deleted; nothing uses it (the weekly review is Insights › Review).
 - **Versions 595 to 597 (built and deployed 2026-12-16, both sites checked serving 597):**
   - **Sync on open, confirmed on my real Mac and iPhone:** both now open on the cloud's latest copy with no orange "Not synced" button and no Cancel.
     - The real cause: Safari allows about 2.5 million characters of storage per site. My data was just over that, mostly 300 old "(older copy from a sync)" entries in Recently Deleted, so saves failed silently. Each open then loaded an older copy, and sync paused so it wouldn't delete items from the cloud.
