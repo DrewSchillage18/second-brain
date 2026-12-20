@@ -35,3 +35,4 @@ New daily notes start from [[Daily Note]] in [[Templates]].
 - [[2026-12-16]] — 17:24: Sonnet set as the subagent model, token-saving mods checked (nine mods, `model-router` still to decide), Ponytail review and audit run.
 - [[2026-12-17]] — 15:37: Handoff docs checked (no clear-and-send), find-skills reviewed and printed; install blocked by the sandbox; 23:50: first real Lead Deck batch (NO Dec 18) sent to LIVE and checked, Batch Lead id bug fixed. 23:51: Taskflow v602 and v603 (mesh gradient) deployed.
 - [[2026-12-18]] — 17:00: Taskflow v604 and v605 (the last changes: Places colours, navigator, Execution Order arrows, one Insights peek, timed repeats in slots) deployed to both sites.
+- [[2026-12-20]] — 15:13: Taskflow server down; now a macOS login item that starts at login and restarts itself (Python.app given Full Disk Access).

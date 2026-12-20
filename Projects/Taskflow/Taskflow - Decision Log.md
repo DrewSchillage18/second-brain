@@ -461,3 +461,10 @@
 - **Why:** a task that happens at the same time every day belongs in that slot.
 - **Source:** Claude Code chat, 2026-12-18 (version 605). Tested in the test copy (Chrome, desktop and phone width); deployed to both sites.
 - **Status:** Current
+
+## The Taskflow server runs as a login item
+- **Date:** 2026-12-20
+- **Decision:** A macOS login item (`com.drew.taskflow-server`) runs `taskflow_server.py`, starting at login and restarting it if it stops. Python.app from Apple's command line tools has Full Disk Access so it can read the Taskflow folder in Documents.
+- **Why:** started from a Claude Terminal tab, the server stopped whenever the Claude app closed or the Mac restarted, and Taskflow showed "Can't Connect to the Server". This replaces my earlier choice not to grant Python Full Disk Access.
+- **Source:** Claude Code chat, 2026-12-20. Checked serving v605 through the login item; a real restart not yet tested.
+- **Status:** Current
