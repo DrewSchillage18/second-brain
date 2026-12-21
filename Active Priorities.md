@@ -12,6 +12,7 @@ The starting point for all open work. Each open item is written down in exactly 
 ## Projects
 - **[[Taskflow]]:** open items are in [[Taskflow - Current Brief]] under "What still needs work" and "Next milestone".
 - **[[Eversite Sales Automation]]:** open items are in [[Eversite Sales Automation - Current Brief]] under "What still needs work" and "Next milestone".
+- **[[AI Agent Ecosystem]]:** open items are in [[AI Agent Ecosystem - Current Brief]] under "What still needs work" and "Next milestone".
 
 ## Open
 - [ ] **Vault, iPhone:** open the phone-only "Second Brain" vault (the one without "(iCloud)"), copy any notes that exist only there into Second Brain (iCloud), then delete it. (Added 2026-12-14.)
