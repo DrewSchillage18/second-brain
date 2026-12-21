@@ -9,4 +9,4 @@
 - When Claude files a note, it also updates that folder's index note.
 
 ## Contents
-- [[Weekly Review 2026-12-14]] — Weekly tidy-up: all indexes and links fine; the 12/13 run was missed, the backup was down about 34 hours but works again, and one open item is three weeks old.
+- [[Weekly Review 2026-12-20]] — Weekly tidy-up: indexes fine and backup healthy; old links to the deleted Eversite Import note, and the 12/7 Eversite follow-ups look stale.
