@@ -10,4 +10,5 @@
 - [[Research Agent Plan]] — The first agent (Business Intelligence Researcher): duties, research process, draft scoring weights.
 - [[Costs & Usage Controls]] — Draft spending limits, phase cost estimates, cost formula. Estimates only; nothing approved.
 - [[AI Business Research 2026-12-20]] — YouTube videos reviewed and the illustrative business-opportunity shortlist (not decisions).
+- [[AI Business Methods Master Reference]] — ChatGPT's 119 business methods, ranked and graded from the three research reports (2026-12-21). Grades and money figures are unverified planning estimates; nothing chosen.
 - [[ChatGPT Handoff 2026-12-20]] — Full copy of ChatGPT's handoff, the source for this folder.

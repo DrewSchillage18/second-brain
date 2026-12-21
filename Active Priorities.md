@@ -25,6 +25,7 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **Eversite:** Follow up with friend's mom on shopping cart project. End of this week or next week; company is open to discussing the new shopping cart workflow with her. (from [[2026-12-07 Team Meeting]])
 - [ ] **Eversite:** Follow up with Beezy this week. Planned once vehicle is in hand. (from [[2026-12-07 Team Meeting]])
 - [ ] **Eversite:** Send photo of new vehicle to the team. (from [[2026-12-07 Team Meeting]])
+- [ ] **Eversite newsletter:** Dan is sending me the finished design; once I have it, send the newsletter out. (from [[2026-12-21 Team Meeting]])
 - [ ] **Eversite pricing:** confirm with Rob or Joe the current setup fee ($2,500 or $399), whether the single $495/mo website replaced the tiers, the social ads Bronze rate (25% or 30%), and the approved discount, dashboard and migration language. Update [[Services, Pricing & Terms]]. (Added 2026-12-07.)
 - [ ] **Eversite sales materials:** get Patrick's tracker contents and the complete training library, and add what matters to [[Sales Playbook]]. (Added 2026-12-07.)
 - [ ] **Token-saving mods:** decide whether to keep `model-router` (it picks subagent models and may override the Sonnet setting in `~/.claude/settings.json`). Check each mod's code before installing more. (Added 2026-12-16.)

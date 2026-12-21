@@ -10,6 +10,7 @@
 
 ## Contents
 ### December 2026
+- [[2026-12-21 Team Meeting]] — Short holiday-week check-in, nothing pressing; Dan finishing the newsletter design for me to send out.
 - [[2026-12-14 Team Meeting]] — Knight Outdoor Products launched and wants a lead dashboard, Relay multi-team tickets, GCOP and Beasley Tire ad wins, holiday schedule, new web team wins segment.
 - [[2026-12-07 Team Meeting]] — AI support-agent workflow, shopping-cart early adopters wanted, Next Level Pest cost per lead $104 to $42, my vehicle and sales-tools update.
 ### November 2026
