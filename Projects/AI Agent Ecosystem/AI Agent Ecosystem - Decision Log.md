@@ -50,4 +50,33 @@
   - The research agent's scoring weights.
 - **Why:** They're ChatGPT's recommendations; its grades and estimates are not tested. Treat them as a starting point to challenge.
 - **Source:** [[ChatGPT Handoff 2026-12-20]].
-- **Status:** Open — waiting on me
+- **Status:** Partly settled 2026-12-20: Paperclip and the $25 cap were chosen (see below). Hosting, mobile access and scoring weights are still open.
+
+## Paperclip is the engine, with a custom UI later
+- **Date:** 2026-12-20
+- **Decision:** Use Paperclip as the operating engine (agents, tasks, hierarchy, scheduling, approvals, budgets) and build my own visual HQ on top of it later. StarNet is a design reference only. OpenClaw is dropped.
+- **Why:** It's what I want long term. The desk assessment recommended a single agent first and Paperclip later; I chose to go straight to Paperclip, but kept a single-agent control run as the bar it must meet.
+- **Source:** Desk assessment https://claude.ai/artifact/LZcPYR8ksvhzQoVvnEPVoA; my decision in the Agentic OS project chat.
+- **Status:** Current
+
+## $25 total cap, and the control-run rule
+- **Date:** 2026-12-20
+- **Decision:** Testing has a hard cap of $25 total. A $5 single-agent control run comes first. Paperclip must match its result at no more than 1.5× its cost.
+- **Why:** I want proof the system works before paying more, and the control run shows what Paperclip's overhead costs.
+- **Source:** The approved install plan, Agentic OS project.
+- **Status:** Current
+
+## Accounts and hardware for testing
+- **Date:** 2026-12-20
+- **Decision:** I use my existing Claude and ChatGPT subscriptions plus a new prepaid Anthropic API key with $10 credit and auto-reload off. Everything runs in a separate `hq` user on my M2 MacBook (8 GB). No local models.
+- **Why:** The prepaid key with auto-reload off is the hard stop: Paperclip's budgets count subscription usage as $0. 8 GB of RAM is too little for useful local models. The separate user keeps agents away from my personal files and accounts.
+- **Source:** Agentic OS project; Phase 0 setup.
+- **Status:** Current
+
+## Taskflow tracks the roadmap; remind me to tick cards
+- **Date:** 2026-12-20
+- **Decision:** The 13-step roadmap is in Taskflow's Solopreneur Execution Order. Claude reminds me when a card is ready to tick; I tick it myself.
+- **Why:** Keeps one live order of work, the same way as my other projects.
+- **Source:** My request in the Agentic OS project chat.
+- **Status:** Current
+

@@ -14,6 +14,38 @@ What I want the AI Agent Ecosystem to be, and what must be true before it grows.
 - The whole system should work on mobile and desktop in every way possible.
 - Especially at first, there should be a token / usage limit for agents and the ecosystem.
 
+## North star (my diagram, 2026-12-20)
+Where the system could eventually go. Not a build plan; the order of work is in [[AI Agent Ecosystem - Current Brief]].
+```
+Your Custom AI Headquarters
+├── Custom Visual Interface
+│   ├── Interactive office
+│   ├── Agent activity and status
+│   ├── Meeting rooms
+│   ├── Desktop and mobile dashboards
+│   └── Financial and performance monitoring
+├── Paperclip — Operational Engine
+│   ├── Agent management
+│   ├── Task delegation
+│   ├── Organizational hierarchy
+│   ├── Scheduling
+│   ├── Approvals
+│   └── Budget management
+├── AI Intelligence
+│   ├── Claude
+│   ├── OpenAI / Codex
+│   ├── Gemini
+│   └── Local models
+└── Business Operations
+    ├── Research
+    ├── Product development
+    ├── Marketing
+    ├── Sales
+    ├── Automated storefronts
+    └── Financial analysis
+```
+Note: local models aren't practical on my current M2 MacBook with 8 GB of RAM.
+
 ## The HQ idea (ChatGPT's proposal)
 ```
                 DREW — OWNER

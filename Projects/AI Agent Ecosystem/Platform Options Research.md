@@ -1,5 +1,7 @@
 # Platform Options Research
 
+> **Update 2026-12-20 evening:** a fresh desk assessment (https://claude.ai/artifact/LZcPYR8ksvhzQoVvnEPVoA) recommended a single agent first and Paperclip later. It found that Paperclip's budgets count subscription usage as $0 and that Paperclip has had 6 critical advisories. It recommended StarNet as a design reference only and dropping OpenClaw. **I chose Paperclip** (see [[AI Agent Ecosystem - Decision Log]]). The table below is the earlier ChatGPT snapshot.
+
 Snapshot from ChatGPT's research on 2026-12-20 (official repos and docs). Part of [[AI Agent Ecosystem]]. **Grades and timelines are ChatGPT's estimates, not test results. No platform is chosen.** Issue reports are other users' reports, not reproduced here; recheck current releases, issues and advisories before any test.
 
 ## The options
