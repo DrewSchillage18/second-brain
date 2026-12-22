@@ -517,3 +517,17 @@
 - **Why:** more useful than edits only (it can test); I chose it over the "edit files only" recommendation.
 - **Source:** Claude Code chat, 2026-12-22 (v627).
 - **Status:** Current
+
+## Flo: the side task nudge is a robot in the Claude app
+- **Date:** 2026-12-22
+- **Decision:** the side task nudge is "Flo", a little robot (antenna light) in a band above the Claude app's prompt. It speaks calmly ("While you wait: …") but moves a lot (waves, cheers on Done, shrugs on Skip). It shows once Claude has worked 20 seconds and leaves when Claude finishes. It picks quick tasks (Estimate 15 min or less, most urgent first), then pinned ones, never ✦ Claude, Waiting or Someday. All four extras: Skip remembers for the day, Done counts normally, soft sound, Snooze 1 hour. It's installed for every session.
+- **Why:** my picks in the Side task nudge catalog. The Claude app is the only place that reliably knows when Claude is working; short replies shouldn't make it flash.
+- **Source:** Claude Code chat, 2026-12-22 (catalog [Side task nudge](https://claude.ai/artifact/KiC5JpvyFBMV3N87DzLL3b)).
+- **Status:** Current
+
+## Claude can add Library notes through the inbox
+- **Date:** 2026-12-22
+- **Decision:** the cloud inbox gained a fourth kind of change, a new Library note (v628), used first for the audit checklist.
+- **Why:** I asked for the audit checklist as a note in Taskflow; the inbox could only touch tasks.
+- **Source:** Claude Code chat, 2026-12-22 (v628).
+- **Status:** Current
