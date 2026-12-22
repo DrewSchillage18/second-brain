@@ -2,7 +2,7 @@
 Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, which I no longer use.
 
 ## Last reviewed
-2026-12-21
+2026-12-22
 
 ## What works today
 - Dragging a task card between columns on the Status board updates its status (tested).
@@ -128,6 +128,12 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - Phone: the Dashboard Quick add gives the text the whole first line and puts its chips on a second line. One tap works in task and note bodies, checkboxes included: the editor's hover-only handles made the iPhone keep the first tap for itself.
 
 ## What still needs work
+- **Someday review (2026-12-22):** the 20 Someday tasks in the Taskflow project are in the catalog [Taskflow Someday tasks](https://claude.ai/artifact/5JwYVGPgXqCEbw3XDsuPNH). Next: fill it in, Copy my answers, paste into a Claude chat to build from. Nothing changed in Taskflow yet.
+- **Versions 614 to 616 (built and deployed 2026-12-21/22, both sites checked serving 616; v616 confirmed "All working"):**
+  - 614: Status chip on task pages never wraps; long chips grow instead of being cut off.
+  - 615: "Make it a task" on idea cards; Drop on the date line; equal-width "Make it a …" buttons.
+  - 616: Dashboard Today and Insights mini charts with a zero line and the 7 day numbers; today's point matches the big number; i buttons explain them.
+  - Not yet checked in Safari or on the iPhone for 614–615. Code backups: `backups/code/*-613-pre614.*` through `*-615-pre616.*`.
 - **Versions 606 to 613 (built and deployed 2026-12-21, both sites checked serving 613; I confirmed "All working" in Safari and on the iPhone):**
   - 606–609: Plan the day All day strip, instant sounds, Month "+N more", Execution Order lines move with the cards while zooming, project page bar full width and pinned, Schedule tile box, side menu slides in one movement, side panels come back exactly where they were.
   - 610–613: switching a note or list between side panel and full page keeps the exact spot both ways (one or two open); a scrolled one keeps its small title; nothing moves or flickers on the switch; every hover peek waits exactly 1 second.

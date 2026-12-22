@@ -468,3 +468,10 @@
 - **Why:** started from a Claude Terminal tab, the server stopped whenever the Claude app closed or the Mac restarted, and Taskflow showed "Can't Connect to the Server". This replaces my earlier choice not to grant Python Full Disk Access.
 - **Source:** Claude Code chat, 2026-12-20. Checked serving v605 through the login item; a real restart not yet tested.
 - **Status:** Current
+
+## Changes deploy automatically
+- **Date:** 2026-12-21
+- **Decision:** once Claude has built and tested a Taskflow change on the test copy, it deploys both sites (cloud and share) and checks they serve the new version, without asking "Deploy both?" first.
+- **Why:** I didn't want to click a button after every change. This also makes the "Make a deploy command button" Someday task unnecessary. Note: the shared copy (taskflow-app) gets every change too, on its users' next open.
+- **Source:** Claude Code chat, 2026-12-21 (first used for v615).
+- **Status:** Current
