@@ -2,7 +2,7 @@
 Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, which I no longer use.
 
 ## Last reviewed
-2026-12-18
+2026-12-21
 
 ## What works today
 - Dragging a task card between columns on the Status board updates its status (tested).
@@ -128,6 +128,11 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - Phone: the Dashboard Quick add gives the text the whole first line and puts its chips on a second line. One tap works in task and note bodies, checkboxes included: the editor's hover-only handles made the iPhone keep the first tap for itself.
 
 ## What still needs work
+- **Versions 606 to 613 (built and deployed 2026-12-21, both sites checked serving 613; I confirmed "All working" in Safari and on the iPhone):**
+  - 606–609: Plan the day All day strip, instant sounds, Month "+N more", Execution Order lines move with the cards while zooming, project page bar full width and pinned, Schedule tile box, side menu slides in one movement, side panels come back exactly where they were.
+  - 610–613: switching a note or list between side panel and full page keeps the exact spot both ways (one or two open); a scrolled one keeps its small title; nothing moves or flickers on the switch; every hover peek waits exactly 1 second.
+  - Also confirmed working 2026-12-21: Undo after an accidental "Make task", the phone no longer re-syncs on every open, the Shutdown card, and the server starting by itself after a Mac restart.
+  - Backups of the code before each version: `backups/code/*-605-pre606.*` through `*-612-pre613.*`.
 - **Versions 604 and 605 (built and deployed 2026-12-18, both sites checked serving 605):**
   - 604: 280 icons; Estimator, Phone-away nudge and Never miss twice checked working (Estimator needs 3 finished tasks with an Estimate and In Progress time inside working hours); idea card fixes and "New idea" in + New ▾; Places icons only (colour picker removed); navigator heading no longer half hidden; no black box behind the Distraction-free toolbar; Execution Order zoom rewritten; phone Planner glitch after lifting a finger fixed; phone view blocks work on the first tap, top row split in two; best-guess fix for the phone typing cursor.
   - 605 (the last changes I asked for): Locations always green and Contexts always blue, not changeable; full heading visible after a navigator jump; Execution Order arrows glide into place after a zoom; one light grey peek on Insights "Time in each status" bars; repeating tasks with a set time show their upcoming days in Planner time slots (not All day) and as faint diamonds on their Timeline row.
@@ -138,8 +143,8 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - 602: a project's page shows all its tasks again (sync let a task's project and the project's task list drift apart; 9 of my projects had drifted, and the task's side now wins); the section navigator jumps to the heading at the top and shows "…" plus a peek on long headings; folded headings stay folded (search opens them, then closes them again); small icons on pinned tasks fixed; task fields fit on the phone; Idea cards get "Make it a note" and fold; dragging a note or list near the edge auto-scrolls into a folder; "+ New"; the ▾ menu asks about unsaved task changes; Distraction-free has Mark Done, Exit and a clock pinned at the top; Execution Order zoom is smooth, Done always starts folded, a long "Waiting on" folds, and the selection box stays put while scrolling.
   - 603: Distraction-free gradient C, Three-colour mesh.
   - To do: restart the Mac app and reopen the phone, then check in Safari what was only tested in Chrome: table lines on hover, note title cut off after scrolling up, Planner start/end without a double click, the phone Planner not jumping after a move, Execution Order zoom feel, the moving gradient.
-  - Questions for me: (1) where does Undo fail after a checkbox item accidentally becomes a task, and on the Mac or the phone? (2) does the phone still re-sync from the cloud on every open? (3) answered: Places keep fixed colours (green Locations, blue Contexts) with no picker, built in 605.
-  - Done in 604: more icons, and the Estimator, Phone-away nudge and Never miss twice re-checked. The Shutdown card was not re-checked.
+  - Questions for me: all answered (Undo after Make task, phone re-sync and the Shutdown card confirmed working 2026-12-21; Places keep fixed colours, built in 605).
+  - Done in 604: more icons, and the Estimator, Phone-away nudge and Never miss twice re-checked.
   - The Weekly Review template can be deleted; nothing uses it (the weekly review is Insights › Review).
 - **Versions 595 to 597 (built and deployed 2026-12-16, both sites checked serving 597):**
   - **Sync on open, confirmed on my real Mac and iPhone:** both now open on the cloud's latest copy with no orange "Not synced" button and no Cancel.
