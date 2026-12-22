@@ -1,0 +1,43 @@
+# Design Studio - Decision Log
+
+Full details are in `~/Claude Code/Design Studio/PLAN.md`.
+
+## Artifact first, installable as a Mac app
+- **Date:** 2026-12-21
+- **Decision:** Build Design Studio as a private Claude artifact that can be installed as a Mac app. If something can't be done that way, Claude stops and asks me.
+- **Source:** Claude Code interview, `PLAN.md`.
+- **Status:** Current
+
+## Build order: editor and handoff, then capture, then motion
+- **Date:** 2026-12-21
+- **Decision:** The first version is the 2D editor and handoff, in three parts: A (canvas), B (precision), C (handoff). The capture button and motion come after.
+- **Why:** Each part can be used and tested before the next starts.
+- **Source:** `PLAN.md`.
+- **Status:** Current. A and B are built.
+
+## The look
+- **Date:** 2026-12-21
+- **Decision:** Graphite, dark by default with a light switch, blue `#2F7DE1`, Inter, layers left, settings right, tools at the bottom center, dots by default (grid and plain also available).
+- **Source:** My visual catalog picks.
+- **Status:** Current
+
+## Real web elements, no canvas library
+- **Date:** 2026-12-21
+- **Decision:** Objects are real web elements, not a painted picture. Add a canvas library only if smoothness fails.
+- **Why:** Measurements and styles come straight from the design, and auto layout and motion can use what browsers already do.
+- **Source:** `PLAN.md`.
+- **Status:** Current. On a local copy, 300 objects cost about 1 ms of work per drag movement; how it feels on screen is unconfirmed.
+
+## Saved styles belong to a project; component copies keep their own content
+- **Date:** 2026-12-21
+- **Decision:** Each project has its own colors, text styles and components. Updating a component changes every copy, but each copy keeps its own words, pictures, colors and hidden parts.
+- **Why:** Per-project styles are in the plan. Claude chose the rule for copies while building Part B.
+- **Source:** `PLAN.md` and the Part B build.
+- **Status:** Current
+
+## Either slash hides the panels
+- **Date:** 2026-12-21
+- **Decision:** Both `/` and `\` hide or show all panels, except while typing text or a name.
+- **Why:** I pressed `/` and nothing happened; only `\` was set.
+- **Source:** Claude Code chat, 2026-12-21.
+- **Status:** Current
