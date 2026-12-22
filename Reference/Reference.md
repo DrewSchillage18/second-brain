@@ -9,3 +9,4 @@
 - [[Ponytail Plugin]] — The Ponytail plugin for Claude Code: smallest-change coding mode, its levels and commands, where it's installed and its settings.
 - [[Watched Videos]] — Notes and frames from videos Claude watched.
 - [[Watch Video Setup]] — How Claude watches videos free and on the Mac, what's installed, and known problems.
+- [[Claude Code Mod Changes]] — My changes to the handoff and Mods mods, where their source is, and what an update would undo.

@@ -14,6 +14,7 @@ The starting point for all open work. Each open item is written down in exactly 
 - **[[Eversite Sales Automation]]:** open items are in [[Eversite Sales Automation - Current Brief]] under "What still needs work" and "Next milestone".
 - **[[AI Agent Ecosystem]]:** open items are in [[AI Agent Ecosystem - Current Brief]] under "What still needs work" and "Next milestone".
 - **[[Design Studio]]:** open items are in [[Design Studio - Current Brief]] under "What still needs work" and "Next milestone".
+- **[[Bible App]]:** open items are in [[Bible App - Current Brief]] under "What still needs work" and "Next milestone".
 
 ## Open
 - [ ] **Vault, iPhone:** open the phone-only "Second Brain" vault (the one without "(iCloud)"), copy any notes that exist only there into Second Brain (iCloud), then delete it. (Added 2026-12-14.)
@@ -31,9 +32,10 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **Eversite sales materials:** get Patrick's tracker contents and the complete training library, and add what matters to [[Sales Playbook]]. (Added 2026-12-07.)
 - [ ] **Token-saving mods:** decide whether to keep `model-router` (it picks subagent models and may override the Sonnet setting in `~/.claude/settings.json`). Check each mod's code before installing more. (Added 2026-12-16.)
 - [ ] **Eversite contractor:** find my signed contractor terms and get the commission rules in writing; note where they're kept in [[Contractor Admin]]. (Added 2026-12-07.)
-- [ ] **Plugins, skills and mods:** decide whether to remove the `watch` plugin now that `watch-video` works (see [[Watch Video Setup]]), then say what other changes I want. (Added 2026-12-22.)
+- [ ] **Plugins, skills and mods:** say what other changes I want (see [[Claude Code Mod Changes]]). (Added 2026-12-22.)
 
 ## Completed
+- [x] **Plugins:** removed the `watch` plugin; `watch-video` is the one I use. (2026-12-22)
 - [x] **Vault:** Quit and reopen Obsidian, then confirm today's daily note opens automatically. (2026-12-14)
 - [x] **Notion:** delete the empty free workspace or account when I'm ready. Nothing needs to move and nothing is being billed. (2026-12-04.)
 - [x] **Eversite setup:** built the Eversite folder by following [[Eversite Setup Walkthrough]] (now in Archive). (2026-12-08)

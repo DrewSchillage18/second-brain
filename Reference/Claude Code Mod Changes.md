@@ -1,0 +1,19 @@
+# Claude Code Mod Changes
+
+My own changes to the mods from Ben AI, made 2026-12-22. Back to [[Reference]].
+
+Source folder: `~/Downloads/token-saving-mods`. **An update from Ben AI that replaces this folder would undo these changes.** After editing, the mod's version number is raised, then `claude plugin marketplace update token-saving-mods` and `claude plugin update <mod>@token-saving-mods` install it.
+
+## Handoff (mod 0.3.0 and skill)
+- Both use the section list in `~/.claude/skills/handoff/SKILL.md`, so editing it changes both. Both run "checkpoint".
+- `/handoff` runs the mod (progress bars, buttons, saves to `~/.claude/handoffs/`). Asking in plain words runs the skill, which also re-checks the current state.
+- New button **Clear chat and send it**: copies, runs `/clear`, sends the handoff. Tested in a real chat.
+- Do not hide the skill from the slash menu (`user-invocable: false`): `/handoff` then showed as "isn't a command" in a new session.
+
+## Mods menu (mod 0.4.0)
+- **Open Mods** in the chat's right-click menu works while Claude is busy; typed `/mods` waits until the task ends.
+- The Mods row in the pane says so.
+
+## Flo (mod 0.1.1)
+- My own mod, not Ben AI's. Source: `~/Documents/Claude/Taskflow/mods/flo`. Install with `claude plugin marketplace update taskflow-mods` and `claude plugin update flo@taskflow-mods`.
+- Has a `/mods` switch: `"flo": false` in `~/.claude/mods/switches.json` stops the robot, chime and task lookup. If Flo is already showing, it hides at the next button press or when Claude finishes.
