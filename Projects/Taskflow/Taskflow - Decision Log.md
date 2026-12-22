@@ -503,3 +503,17 @@
 - **Why:** any page or view works on either side with no new drawing code; one side doing sync, reminders and push means nothing happens twice.
 - **Source:** Claude Code chat, 2026-12-22 (v623).
 - **Status:** Current
+
+## Claude writes into Taskflow through a cloud inbox
+- **Date:** 2026-12-22
+- **Decision:** Claude never edits the synced data. It leaves small changes (add tasks, add to a task's notes, change a status) in an inbox on the cloud, and the next device that syncs makes them as ordinary edits. Changes can't delete anything, each runs once, and they expire after 7 days.
+- **Why:** devices send whole copies, so a direct edit could be undone by the next sync or undo mine; this way the normal sync and merge do the work.
+- **Source:** Claude Code chat, 2026-12-22 (v625–626).
+- **Status:** Current
+
+## Delegated Sessions may edit files and run commands
+- **Date:** 2026-12-22
+- **Decision:** a delegated "Session" runs unattended on my Mac and may edit files and run commands. Its instructions still say no deploying, publishing, pushing or messaging; those are left for me.
+- **Why:** more useful than edits only (it can test); I chose it over the "edit files only" recommendation.
+- **Source:** Claude Code chat, 2026-12-22 (v627).
+- **Status:** Current

@@ -12,5 +12,5 @@ I wanted no payment and no keys. The other plugin, `watch` (by Taoufik), has far
 
 ## Gotchas
 - Python 3.15 is too new for `faster-whisper`; `av` 19 crashes it.
-- Claude's sandbox blocks copying frames into the vault, so I run a copy command in Terminal that Claude gives me. Allowing sandboxed writes to the vault would avoid that but widens what Claude can change (not decided).
+- Claude's sandbox is allowed to write to the Watched Videos folder only (added 2026-12-22), so saving needs no Terminal step.
 - On-Mac transcription is less accurate than captions.
