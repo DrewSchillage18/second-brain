@@ -13,7 +13,7 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Decision:** The first version is the 2D editor and handoff, in three parts: A (canvas), B (precision), C (handoff). The capture button and motion come after.
 - **Why:** Each part can be used and tested before the next starts.
 - **Source:** `PLAN.md`.
-- **Status:** Current. A, B and C are done. On 2026-12-22 I accepted one detailed screen, "Taskflow test", in place of C's three-design test. Capture is being tested.
+- **Status:** Current. A, B and C are done. On 2026-12-22 I accepted one detailed screen, "Taskflow test", in place of C's three-design test. Capture part 1 is live but not yet tried in the installed app.
 
 ## The look
 - **Date:** 2026-12-21
@@ -54,4 +54,11 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Decision:** Test a capture button that opens Apple's capture bar and picks up the picture it saves. A separate helper app is the fallback. Don't add `zsh` to Screen Recording. Testing happens in the separate Capture test app; Design Studio gets full access only if I approve it after the test works.
 - **Why:** Running the Mac's `screencapture` command from an installed artifact app is refused, because macOS checks `zsh` instead of Claude or the app. Allowing `zsh` could let other commands record my screen. Apple's tool costs one extra click per capture but avoids building a second app.
 - **Source:** Capture test runs and the Mac's permission log, 2026-12-22; `PLAN.md`.
-- **Status:** Being tested. Not yet run on my Mac.
+- **Status:** Current. Confirmed on my Mac in Capture test on 2026-12-22.
+
+## Capture lives in Design Studio, started by a shortcut or menu bar icon
+- **Date:** 2026-12-22
+- **Decision:** Build capture into Design Studio and give it full access, instead of a separate small app. Start a capture with ⌥⇧C, the menu bar icon or a button in the app. No floating button.
+- **Why:** A capture can open straight onto a canvas, ready to mark up. Claude's documentation describes only one window per app, so Design Studio can't show its editor and a floating button together. A floating button could be added later as a small companion app. Full access lets the app read and change files and run commands, so its code only opens the capture bar and reads new screenshots.
+- **Source:** My choices in Claude Code, 2026-12-22; `PLAN.md`.
+- **Status:** Current. Part 1 is live; not yet tried in the installed app.
