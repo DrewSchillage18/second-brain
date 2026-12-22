@@ -4,4 +4,4 @@
 
 ## Contents
 - [[Design Studio - Current Brief]] — Goal, what works today, what still needs work, next milestone.
-- [[Design Studio - Decision Log]] — Dated decisions: artifact first, three build parts, the look, own canvas, saved styles per project (2026-12-21).
+- [[Design Studio - Decision Log]] — Dated decisions: artifact first, three build parts, the look, own canvas, saved styles per project, what a handoff contains (2026-12-21).

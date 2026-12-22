@@ -13,7 +13,7 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Decision:** The first version is the 2D editor and handoff, in three parts: A (canvas), B (precision), C (handoff). The capture button and motion come after.
 - **Why:** Each part can be used and tested before the next starts.
 - **Source:** `PLAN.md`.
-- **Status:** Current. A and B are built.
+- **Status:** Current. A, B and C are built; C still has to pass its three-design test.
 
 ## The look
 - **Date:** 2026-12-21
@@ -41,3 +41,10 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Why:** I pressed `/` and nothing happened; only `\` was set.
 - **Source:** Claude Code chat, 2026-12-21.
 - **Status:** Current
+
+## A handoff is written measurements plus pictures
+- **Date:** 2026-12-21
+- **Decision:** Each send has a text file with exact measurements, plus a picture of each screen. "Have Claude open it" uploads these to the artifact and copies a short message that tells Claude where to find them. A repeat send can include only what changed. Changing a project's default strictness doesn't count as a change.
+- **Why:** Exact numbers leave less to guess than a picture alone. When a default change counted, 102 untouched objects were marked as changed. Claude made these choices while building Part C.
+- **Source:** Part C build, `PLAN.md`.
+- **Status:** Current. "Have Claude open it" is confirmed in the live app (2026-12-21); sending only changes is untested there.
