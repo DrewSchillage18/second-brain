@@ -17,3 +17,7 @@ Source folder: `~/Downloads/token-saving-mods`. **An update from Ben AI that rep
 ## Flo (mod 0.1.1)
 - My own mod, not Ben AI's. Source: `~/Documents/Claude/Taskflow/mods/flo`. Install with `claude plugin marketplace update taskflow-mods` and `claude plugin update flo@taskflow-mods`.
 - Has a `/mods` switch: `"flo": false` in `~/.claude/mods/switches.json` stops the robot, chime and task lookup. If Flo is already showing, it hides at the next button press or when Claude finishes.
+
+## find-skills (skill from Vercel)
+- Only copy: `~/.claude/skills/find-skills`. Added a sandbox section so the search uses the network proxy (`NODE_USE_ENV_PROXY=1`).
+- `npx skills update` could overwrite that section or bring back the `~/.agents` copy.

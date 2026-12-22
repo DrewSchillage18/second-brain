@@ -26,4 +26,22 @@
 - **Decision:** the catalog offers original designs with the qualities I like. It doesn't copy Scroll The Bible's or Bible Gateway's screens.
 - **Why:** Claude can rebuild the features but can't clone their exact designs. I expect to choose something close to Scroll The Bible's feel.
 - **Source:** Claude Code chat, 2026-12-22.
-- **Status:** Current. My picks are still to come.
+- **Status:** Current. My picks are in the next entry.
+
+## Look and layout picks
+- **Date:** 2026-12-22
+- **Decision:**
+  - **Look:** Clean page by default, with a Light/Dark switch that keeps the same colors in lighter or darker tones.
+  - **Verses:** classic book lettering, centered. Words fade in line by line, firm snap to each verse, double-tap to like, text size slider.
+  - **Home:** a verse on top, four tiles, then three boxes for what is left today. Bottom tab bar.
+  - **Streak:** build both the beads on a cord and the small flame, with a setting to switch.
+  - **Bible:** flowing page, "Read around this verse" on every verse, and a way to compare versions. Two stacked versions is not a reading view.
+  - **Discover:** both mood buttons and shelves.
+  - **Saved:** both collection covers and one list with labels. Star for Best, flame for Hits hard.
+  - **Devotional:** both tonight's page and the year calendar. Favorite days come back each year. No page photos.
+  - **Name:** the app says "Devotional" everywhere, not "Jesus Calling".
+  - **On/off settings:** new background for each verse, background changes with the time of day, match the background to the topic, dark reader at night, mix Discover into the feed.
+- **Claude's proposals, not confirmed by me:** beads are the default streak; background settings start off and use soft tints; Compare opens as a panel; covers sit above the list and filter it; the calendar opens from a button on tonight's page.
+- **Not picked:** a weekly grace day, turning a verse into a picture.
+- **Source:** my catalog answers, Claude Code chat, 2026-12-22.
+- **Status:** Current. Replaces the page photos in "Free, permitted sources only".

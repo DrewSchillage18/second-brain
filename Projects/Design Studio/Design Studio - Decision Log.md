@@ -13,7 +13,7 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Decision:** The first version is the 2D editor and handoff, in three parts: A (canvas), B (precision), C (handoff). The capture button and motion come after.
 - **Why:** Each part can be used and tested before the next starts.
 - **Source:** `PLAN.md`.
-- **Status:** Current. A, B and C are done. On 2026-12-22 I accepted one detailed screen, "Taskflow test", in place of C's three-design test. Capture part 1 is live but not yet tried in the installed app.
+- **Status:** Current. A, B and C are done. On 2026-12-22 I accepted one detailed screen, "Taskflow test", in place of C's three-design test. Capture and motion are done too (2026-12-22).
 
 ## The look
 - **Date:** 2026-12-21
@@ -61,4 +61,11 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Decision:** Build capture into Design Studio and give it full access, instead of a separate small app. Start a capture with ⌥⇧C, the menu bar icon or a button in the app. No floating button.
 - **Why:** A capture can open straight onto a canvas, ready to mark up. Claude's documentation describes only one window per app, so Design Studio can't show its editor and a floating button together. A floating button could be added later as a small companion app. Full access lets the app read and change files and run commands, so its code only opens the capture bar and reads new screenshots.
 - **Source:** My choices in Claude Code, 2026-12-22; `PLAN.md`.
-- **Status:** Current. Part 1 is live; not yet tried in the installed app.
+- **Status:** Current. Confirmed in the installed app on 2026-12-22.
+
+## Motion: ready-made movements, a timeline, then acting it out
+- **Date:** 2026-12-22
+- **Decision:** Every appear and react movement, with Crisp as the default feel. Before and after has a switch above the canvas. Acting it out records my path, smoothed: grab to start, let go to finish, then Keep or Try again. I can perform slowly and play it faster, and the path shows on the canvas. It covers moving, turning and resizing, and several things one at a time. Reduced motion gets a plain fade.
+- **Why:** I picked these after trying live previews of each option.
+- **Source:** My picks from the two motion catalogs; `PLAN.md`.
+- **Status:** Current. Live and confirmed. Claude added the "Play the rest" button so something can still be acted out by itself.
