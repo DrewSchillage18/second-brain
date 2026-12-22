@@ -31,6 +31,7 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **Eversite sales materials:** get Patrick's tracker contents and the complete training library, and add what matters to [[Sales Playbook]]. (Added 2026-12-07.)
 - [ ] **Token-saving mods:** decide whether to keep `model-router` (it picks subagent models and may override the Sonnet setting in `~/.claude/settings.json`). Check each mod's code before installing more. (Added 2026-12-16.)
 - [ ] **Eversite contractor:** find my signed contractor terms and get the commission rules in writing; note where they're kept in [[Contractor Admin]]. (Added 2026-12-07.)
+- [ ] **Plugins, skills and mods:** decide whether to remove the `watch` plugin now that `watch-video` works (see [[Watch Video Setup]]), then say what other changes I want. (Added 2026-12-22.)
 
 ## Completed
 - [x] **Vault:** Quit and reopen Obsidian, then confirm today's daily note opens automatically. (2026-12-14)

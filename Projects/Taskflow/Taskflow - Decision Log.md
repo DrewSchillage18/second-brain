@@ -475,3 +475,31 @@
 - **Why:** I didn't want to click a button after every change. This also makes the "Make a deploy command button" Someday task unnecessary. Note: the shared copy (taskflow-app) gets every change too, on its users' next open.
 - **Source:** Claude Code chat, 2026-12-21 (first used for v615).
 - **Status:** Current
+
+## Someday review picks
+- **Date:** 2026-12-22
+- **Decision:** build now: project band soft blend, Wide/Normal setting, Default category (new tasks only), Timeline Day with red overlaps, Execution Order List (arcs on the left) and Projects (same chart, project cards), Timer (floating pill, all four modes, sound + notice + push), Split screen (desktop only, all three ways in, draggable divider), Voice quick add (one Shortcut for Control Center, Siri, Action button and widget; check first; no mic in the app), /taskflow-project skill, Delegate to Claude (Claude column + Send to Claude button; Research, Session or Plan; review column + push + result in notes). Side task nudge later, after a character interview.
+- **Why:** my answers in the Someday catalog.
+- **Source:** Claude Code chat, 2026-12-22. Built so far: v617–v622.
+- **Status:** Current
+
+## Delegated Claude work runs on my Mac
+- **Date:** 2026-12-22
+- **Decision:** Delegate to Claude does Research, Plan and Claude Code sessions on my Mac with my Claude plan, not in the cloud with an API key.
+- **Why:** no extra account or cost, one path for all three, and the data stays private. Tasks sent while the Mac is off wait until it's on; cloud research can be added later.
+- **Source:** Claude Code chat, 2026-12-22.
+- **Status:** Current
+
+## Project links in the Projects subview come from tasks
+- **Date:** 2026-12-22
+- **Decision:** in Execution Order › Projects, a project waits on another when one of its open tasks waits on an open task in that project; projects that wait on each other show "(loop)" instead of a backwards arrow.
+- **Why:** projects have no Waiting On field of their own; this needs no new data.
+- **Source:** Claude Code chat, 2026-12-22 (v621).
+- **Status:** Current
+
+## Split screen's right side is a second copy of Taskflow
+- **Date:** 2026-12-22
+- **Decision:** the right side of Split screen is a second copy of Taskflow in a frame. It shows no side menu, startup animation, Timer pill or reminders, and does no syncing. Its edits reach the left side the way another tab's do, and the left side syncs them.
+- **Why:** any page or view works on either side with no new drawing code; one side doing sync, reminders and push means nothing happens twice.
+- **Source:** Claude Code chat, 2026-12-22 (v623).
+- **Status:** Current

@@ -13,7 +13,7 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Decision:** The first version is the 2D editor and handoff, in three parts: A (canvas), B (precision), C (handoff). The capture button and motion come after.
 - **Why:** Each part can be used and tested before the next starts.
 - **Source:** `PLAN.md`.
-- **Status:** Current. A, B and C are built; C still has to pass its three-design test.
+- **Status:** Current. A, B and C are done. On 2026-12-22 I accepted one detailed screen, "Taskflow test", in place of C's three-design test. Capture is being tested.
 
 ## The look
 - **Date:** 2026-12-21
@@ -48,3 +48,10 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Why:** Exact numbers leave less to guess than a picture alone. When a default change counted, 102 untouched objects were marked as changed. Claude made these choices while building Part C.
 - **Source:** Part C build, `PLAN.md`.
 - **Status:** Current. "Have Claude open it" is confirmed in the live app (2026-12-21); sending only changes is untested there.
+
+## Capture through the Mac's own screenshot tool
+- **Date:** 2026-12-22
+- **Decision:** Test a capture button that opens Apple's capture bar and picks up the picture it saves. A separate helper app is the fallback. Don't add `zsh` to Screen Recording. Testing happens in the separate Capture test app; Design Studio gets full access only if I approve it after the test works.
+- **Why:** Running the Mac's `screencapture` command from an installed artifact app is refused, because macOS checks `zsh` instead of Claude or the app. Allowing `zsh` could let other commands record my screen. Apple's tool costs one extra click per capture but avoids building a second app.
+- **Source:** Capture test runs and the Mac's permission log, 2026-12-22; `PLAN.md`.
+- **Status:** Being tested. Not yet run on my Mac.

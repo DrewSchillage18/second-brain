@@ -128,7 +128,13 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
   - Phone: the Dashboard Quick add gives the text the whole first line and puts its chips on a second line. One tap works in task and note bodies, checkboxes included: the editor's hover-only handles made the iPhone keep the first tap for itself.
 
 ## What still needs work
-- **Someday review (2026-12-22):** the 20 Someday tasks in the Taskflow project are in the catalog [Taskflow Someday tasks](https://claude.ai/artifact/5JwYVGPgXqCEbw3XDsuPNH). Next: fill it in, Copy my answers, paste into a Claude chat to build from. Nothing changed in Taskflow yet.
+- **Someday review builds (answers pasted 2026-12-22; catalog [Taskflow Someday tasks](https://claude.ai/artifact/5JwYVGPgXqCEbw3XDsuPNH)):**
+  - Done and deployed, both sites checked: v617 multi-colour project band (soft blend, task page top bar), v618 Wide / Normal width setting (Settings › Appearance), v619 Default category on projects (new tasks only; Category now below Project), v620 Timeline Day (hour rows, overlaps red), v621 Execution Order List (arcs) and Projects subviews, v622 Timer (floating pill; Countdown, Stopwatch, Timebox, Switch nudge; sound + notice + push; time added to task as "Timed"), v623 Split screen (desktop only: Split button in the top bar, "Open beside" in right-click menus, Shift-click a link, drag a card or side-menu item to the right edge; draggable divider; Swap / open on left / close).
+  - "Paused stops the clock" needed no change: a Paused task always has the Waiting status, which In Progress time already ignores.
+  - Still to build, in order: Voice quick add (v624) (Apple Shortcut + "check first" screen), /taskflow-project skill, Delegate to Claude (runs on my Mac).
+  - Later: Side task nudge — interview me about the little character, then a new catalog with better previews.
+  - For me to do in my own Taskflow: mark Canceled "Deploy command button" and "New Paused status"; merge the 3 split-screen tasks into one and the 3 voice tasks into one.
+  - Not checked in Safari or on the iPhone: 617–623; a real background Timer push not yet tested; Split screen drag-to-edge tested only with simulated drags. Code backups: `backups/code/*-616-pre617.*` through `*-622-pre623.*`.
 - **Versions 614 to 616 (built and deployed 2026-12-21/22, both sites checked serving 616; v616 confirmed "All working"):**
   - 614: Status chip on task pages never wraps; long chips grow instead of being cut off.
   - 615: "Make it a task" on idea cards; Drop on the date line; equal-width "Make it a …" buttons.

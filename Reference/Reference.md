@@ -8,3 +8,4 @@
 - [[Decision Catalog Skill]] — The /decision-catalog skill: interactive pages for choosing designs, features and priorities, where it is installed and how to update it.
 - [[Ponytail Plugin]] — The Ponytail plugin for Claude Code: smallest-change coding mode, its levels and commands, where it's installed and its settings.
 - [[Watched Videos]] — Notes and frames from videos Claude watched.
+- [[Watch Video Setup]] — How Claude watches videos free and on the Mac, what's installed, and known problems.
