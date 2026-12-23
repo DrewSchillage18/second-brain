@@ -95,4 +95,25 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Decision:** "Take a capture" never opens by itself. Capture problems show as a short message or inside the menu.
 - **Why:** It opened every time the app opened or reloaded.
 - **Source:** Claude Code chat, 2026-12-22.
-- **Status:** Current. Live; not yet checked in the installed app.
+- **Status:** Current. Live; confirmed 2026-12-22.
+
+## What to build next, ranked
+- **Date:** 2026-12-23
+- **Decision:** Now: Copy in two clear steps, soft sounds. Next: clickable previews, editable captures, 3D scenes. Later: comparing a build with its design, Claude inside the app, iPad, iPhone for looking and notes (no editing). Features with open design choices get their own catalog before Claude builds them.
+- **Why:** I ranked them in the "What to build next" catalog.
+- **Source:** My pasted picks; `PLAN.md`.
+- **Status:** Current. Both Now features are live and confirmed. The rest are linked tasks in Taskflow.
+
+## Copy is two clear steps
+- **Date:** 2026-12-23
+- **Decision:** Copy takes only the words, then **2. Copy the picture** takes the picture. A send is recorded once the words are copied.
+- **Why:** Claude Code and ChatGPT keep only the words when both are copied together, but the panel said both were copied.
+- **Source:** My picks; `PLAN.md`.
+- **Status:** Current. Live; confirmed in Claude and ChatGPT 2026-12-23.
+
+## The soft sounds
+- **Date:** 2026-12-23
+- **Decision:** Snap is Soft tick, saved is Small bell, sent is Rising sweep, undo is Two falling notes, at 70% volume. The bell plays only if it hasn't played in the last minute. An off switch is in App options on the home screen.
+- **Why:** I chose them by ear. The app saves by itself after most changes, so a bell on every save would play too often.
+- **Source:** My picks from the "Choose the soft sounds" catalog; `PLAN.md`.
+- **Status:** Current. Live; confirmed 2026-12-23.
