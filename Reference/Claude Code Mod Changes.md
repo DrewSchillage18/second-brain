@@ -19,13 +19,18 @@ Source folder: `~/Downloads/token-saving-mods`. **An update from Ben AI that rep
 - My own mod, not Ben AI's. Source: `~/Documents/Claude/Taskflow/mods/flo`. Install with `claude plugin marketplace update taskflow-mods` and `claude plugin update flo@taskflow-mods`.
 - Has a `/mods` switch: `"flo": false` in `~/.claude/mods/switches.json` stops the robot, chime and task lookup. If Flo is already showing, it hides at the next button press or when Claude finishes.
 
-## Status colors (mod 0.1.0)
+## Status colors (mod 0.1.1)
 - My own mod, not Ben AI's. Source: `~/Documents/Claude/Taskflow/mods/status-colors`, installed as `status-colors@status-colors-mods`. Switch in `/mods`.
 - After `/taskflow-project` runs in a chat, status names in Claude's replies show in Taskflow's colors. It runs on screen only, so it adds no tokens.
-- Passed its 2 tests; not yet seen in the desktop app.
+- 0.1.1 added the `/mods` switch. Passed its 3 tests; neither colors nor switch seen in the desktop app yet.
 
 ## taskflow-project (skill)
 - My own skill: `~/.claude/skills/taskflow-project/SKILL.md`. It now adds a status reminder line to each new task and lists in chat when to change each status. Not tried on a real project yet.
+
+## Next steps (mod 0.1.0)
+- My own mod, not Ben AI's. Source: `~/Documents/Claude/Taskflow/mods/next-steps`, installed as `next-steps@next-steps-mods`. Switch in `/mods`.
+- Boxes commands, questions and action sentences at the end of a reply. It finds them by wording, so it can miss some. No tokens per reply.
+- Passed its 2 tests. I confirmed it works in the desktop app on 2026-12-23, on one plain chat reply (a cake recipe).
 
 ## Cache Clock (mod 0.4.0)
 - Keep warm stays on per chat until `/keepwarm off` or **Stop keeping warm**: my messages no longer stop it, and the 2-hour and 30-ping limits are gone, so it keeps using plan limits.

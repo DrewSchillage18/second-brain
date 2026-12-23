@@ -3,14 +3,15 @@
 ## Goal
 One app, for only me, that lets me scroll the Bible one verse at a time like social media, read the whole Bible in the versions I use, and keep my Jesus Calling reading in the same place. I may share it later, like [[Taskflow]]. It may become a mobile app later.
 
-**Status:** the real app is live on its private site with NLT Catholic Edition (the default), NIV, KJV, World English Bible, my Verses note, a backup, and highlights with a Journal (see [[Bible App - Decision Log]]). I confirmed the first version, backup and highlights on my iPhone. NLT, NIV, the loaded note and the feed fix aren't checked there yet.
+**Status:** the app is named **My Cross**. It opens with Luke 9:23 and has a dark Bookmark icon. The real app is live on its private site with NLT Catholic Edition (the default), NIV, KJV, World English Bible, my Verses note, a backup, and highlights with a Journal (see [[Bible App - Decision Log]]). I confirmed the first version, backup and highlights on my iPhone. NLT, NIV, the loaded note, the feed fix and the opening aren't confirmed there yet.
 
 ## Last reviewed
-2026-12-22, 21:53
+2026-12-23, 00:00
 
 ## Where things are
 - Look catalog: [Bible App look and layout](https://claude.ai/artifact/7pXEQMZWkwQ1WDevnAuzSR). The page is only there; its working file was temporary.
 - Clickable design of every screen: [Bible App design](https://claude.ai/artifact/W8uBcFggg7e3zdDn6pL5ZW). I approved it on 2026-12-22 with four changes, listed in the Decision Log. It uses 23 sample chapters in KJV and World English Bible only.
+- Icon catalog: [My Cross icons](https://claude.ai/artifact/7MxuczkKc5WBH8H5EWc4uc), 25 options. Its file is `design/icon-catalog.html` in the code folder.
 - The app: https://bible-app-6d41c7e2.drew-tasks-2026.workers.dev, behind a passcode only I know. Changing it (steps in `DEPLOY.md`) locks every device until the new one is entered.
 - Code folder: `~/Documents/Claude/Bible App`, separate from Taskflow. `DEPLOY.md` there has the test and deploy steps; `design/` holds the approved design.
 - Backup: the `bible-app-data` database in my Cloudflare account. It also keeps the NLT and NIV chapters I've opened.
@@ -51,13 +52,17 @@ The note itself is on my phone, called "Verses".
 | Jesus Calling | No free source an app can use. Called "Devotional" in the app. My hard copy, my takeaways, linked verses, and a link to the official edition. |
 
 ## What still needs work
-- [ ] Me: test on my iPhone: NLT and NIV in the Feed, Bible, Saved and Compare, my loaded note, scrolling back in the feed, then a chapter I've already opened in Airplane Mode.
+- [ ] Me: test on my iPhone (next, Taskflow step 35): the Luke 9:23 opening, NLT and NIV in the Feed, Bible, Saved and Compare, my loaded note, scrolling back in the feed, then a chapter I've already opened in Airplane Mode.
 - [ ] Me: send the permission messages (drafts are in the chat from 2026-12-22): Friendship Press (NRSV Catholic), then HarperCollins Christian Publishing (Jesus Calling). None sent yet. The API.Bible question is answered: the free plan opens both NLT Catholic Edition and NIV.
 - [x] Me: create the free API.Bible account (2026-12-22). YouVersion isn't needed.
-- [ ] Me: in Taskflow (the 14 build tasks arrived on 2026-12-22), set "Build V1 of the app" to wait on "Test everything on my iPhone, including offline", remove its link to "Find PDFs on my own", and mark the two design tasks done.
-- [ ] Me: pick an app name.
+- [ ] Me: if my icon is the white version, add the app to my Home Screen again, check my saves are there, then delete the old icon.
+- [ ] Me: finish "Transfer content": the Bible & Faith windows in Safari are left. "Delete all former bible resources" and "Create a phone widget" wait on it.
+- [ ] Me: decide whether the passcode page should get a new look (the "Password" task in Taskflow).
+- [x] "Build V1 of the app" and the two design tasks are Done in Taskflow, so their links no longer need changing (2026-12-22).
+- [x] Me: pick an app name (My Cross, 2026-12-22).
+- [x] Me: pick an app icon (dark Bookmark, 2026-12-22).
 - [x] Me: paste my full Verses note (2026-12-22).
-- [ ] Claude: with my approval, update the finished Bible App tasks in Taskflow.
+- [x] Me: mark the 12 finished Bible App tasks Done in Taskflow (2026-12-22). Seven are left open, steps 31 to 37.
 - [x] Claude: make a separate code folder and put the private site online (2026-12-22).
 - [x] Claude: check that World English Bible's Psalm numbers match mine (2026-12-22; the well-known psalms checked match).
 - [x] Claude: load my Verses note after showing me the plan (2026-12-22).
@@ -65,7 +70,7 @@ The note itself is on my phone, called "Verses".
 - [x] Claude: let the feed scroll back past where I left off (2026-12-22; up to 2,000 verses each time the app opens).
 
 ## Next milestone
-Pass the full iPhone test, offline included, and pick an app name. Then check the first version against its finish line above.
+Pass the full iPhone test, offline included. Then check the first version against its finish line above.
 
 ## Known limits
 - A Claude artifact can't load Bible text from outside services, so the real app has to be its own private site.
@@ -74,4 +79,5 @@ Pass the full iPhone test, offline included, and pick an app name. Then check th
 - Esther and Daniel 3 are numbered differently across versions, so Compare doesn't line up there.
 - Douay-Rheims numbers most Psalms differently from my note, so it isn't the fallback.
 - World English Bible leaves out a few verses KJV has (such as Acts 8:37), and KJV's Esther has 16 chapters instead of 10.
+- The app icon can't follow light and dark mode, because the iPhone keeps the picture it copied when the app was added.
 - The catalog was checked at desktop and phone sizes in a browser, not on my iPhone.

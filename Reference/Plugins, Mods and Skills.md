@@ -33,10 +33,11 @@ My guide to everything I can use in Claude. Last updated 2026-12-22. Back to [[R
 ## Mods
 
 ### Mine
-| Name | What it does | How to use | Notes |
-|---|---|---|---|
-| `flo` | A little robot that shows one quick Taskflow side task while Claude works | Appears by itself | Version 0.1.1. Switch in `/mods`. Source: `~/Documents/Claude/Taskflow/mods/flo` |
-| `status-colors` | Colors Taskflow status names in Claude's replies to match the app | Appears after `/taskflow-project` | Version 0.1.0. Switch in `/mods`. Source: `~/Documents/Claude/Taskflow/mods/status-colors` |
+| Name            | What it does                                                               | How to use                        | Notes                                                                                      |
+| --------------- | -------------------------------------------------------------------------- | --------------------------------- | ------------------------------------------------------------------------------------------ |
+| `flo`           | A little robot that shows one quick Taskflow side task while Claude works  | Appears by itself                 | Version 0.1.1. Switch in `/mods`. Source: `~/Documents/Claude/Taskflow/mods/flo`           |
+| `status-colors` | Colors Taskflow status names in Claude's replies to match the app          | Appears after `/taskflow-project` | Version 0.1.1. Switch in `/mods`. Source: `~/Documents/Claude/Taskflow/mods/status-colors` |
+| `next-steps`    | Boxes what I need to do next at the end of Claude's reply, using no tokens | Appears by itself                 | Version 0.1.0. Switch in `/mods`. Source: `~/Documents/Claude/Taskflow/mods/next-steps`    |
 
 ### Installed: token-saving mods (Ben AI)
 Source folder: `~/Downloads/token-saving-mods`

@@ -85,3 +85,18 @@
   - API.Bible requires a report of which chapters are viewed. The app sends it with random numbers, not my name or notes.
 - **Source:** Claude Code chat, 2026-12-22.
 - **Status:** Current. Replaces YouVersion as the plan for NIV.
+
+## The app is named My Cross and opens with Luke 9:23
+- **Date:** 2026-12-22
+- **Decision:** the app is called My Cross. I wanted its verse in the app permanently, perhaps as a startup animation.
+- **Why:** the name comes from Luke 9:23: "let him deny himself, and take up his cross daily, and follow me."
+- **How Claude built it (not confirmed one by one):** each fresh start draws a white cross on dark red, shows the name, then brings the verse in line by line. It lasts about 4.5 seconds, and a tap skips it. The web address, folders and database keep the old name.
+- **Source:** Claude Code chat, 2026-12-22.
+- **Status:** Current. Live.
+
+## App icon: red Bookmark on a dark background
+- **Date:** 2026-12-22
+- **Decision:** the icon is a ribbon in the app's crimson (`#7A1C2C`) with a white cross, always on near-black (`#171213`). I picked it (C3, Bookmark) from a [catalog of 25 icons](https://claude.ai/artifact/7MxuczkKc5WBH8H5EWc4uc).
+- **Why:** I first wanted the background to follow light and dark mode. On my iPhone it didn't switch, and Claude found no way for a web app to do that: the iPhone keeps the picture it copied when the app was added. So I chose always dark.
+- **Source:** my catalog answers and Claude Code chat, 2026-12-22.
+- **Status:** Current. Live. Replaces the white book icon, kept as `design/icon-old-book.png`.
