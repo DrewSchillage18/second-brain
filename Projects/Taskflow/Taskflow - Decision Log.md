@@ -503,6 +503,7 @@
 - **Decision:** the right side of Split screen is a second copy of Taskflow in a frame. It shows no side menu, startup animation, Timer pill or reminders, and does no syncing. Its edits reach the left side the way another tab's do, and the left side syncs them.
 - **Why:** any page or view works on either side with no new drawing code; one side doing sync, reminders and push means nothing happens twice.
 - **Source:** Claude Code chat, 2026-12-22 (v623).
+- **Update 2026-12-23:** split screen stays desktop only (off on touch devices at any width, v635), and its menu matches the side menu's icons, colors and order (v635–v638).
 - **Status:** Current
 
 ## Claude writes into Taskflow through a cloud inbox
