@@ -12,7 +12,7 @@
 - **Decision:** the app opens in the New Living Translation, inside the app and not as a link.
 - **Why:** it's the version I find easy to understand.
 - **Source:** Claude Code chat, 2026-12-22.
-- **Status:** Current. Depends on the free API.Bible plan including it.
+- **Status:** Current. The free API.Bible plan includes it; live since 2026-12-22.
 
 ## Free, permitted sources only
 - **Date:** 2026-12-22
@@ -66,3 +66,22 @@
   - The backup runs by itself, joins changes from two devices, and keeps the last copy of each of the last 30 days of use.
 - **Source:** Claude Code chat, 2026-12-22.
 - **Status:** Current.
+
+## My Verses note is loaded word for word
+- **Date:** 2026-12-22
+- **Decision:** I approved Claude's list. My exact words replace the shortened ones, once. My own edits in the app stay on top with the note's words below, and anything I removed stays removed. December 21 is one day with both notes. Jeremiah 29:11 keeps its own save beside 29:10-14. Home gets a fourth box, Today's Psalm, because the note says one or two psalms a day.
+- **Left out:** the verse text I had copied, because the app shows the verse itself.
+- **Source:** Claude Code chat, 2026-12-22.
+- **Status:** Current.
+
+## NLT and NIV both come from API.Bible
+- **Date:** 2026-12-22
+- **Decision:** one free API.Bible key gives both the NLT Catholic Edition and the 2011 NIV. No YouVersion account is needed.
+- **How Claude built it (not confirmed one by one):**
+  - The key stays on the site's server. A chapter is fetched only when I open it, and saved copies are used for 30 days at most, which is API.Bible's rule.
+  - King James stands in, and is marked, when a chapter can't be loaded or a version doesn't have it.
+  - Word search looks in the World English Bible while I'm in NLT or NIV.
+  - Saves from my note switched to NLT, except Proverbs 23:7 and Matthew 7:22-23, which I wrote in King James.
+  - API.Bible requires a report of which chapters are viewed. The app sends it with random numbers, not my name or notes.
+- **Source:** Claude Code chat, 2026-12-22.
+- **Status:** Current. Replaces YouVersion as the plan for NIV.

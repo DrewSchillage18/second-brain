@@ -72,7 +72,20 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 
 ## Startup animation: my name typed over, under an outline that fills in
 - **Date:** 2026-12-22
-- **Decision:** "Drew Schillage" is typed over with "Design Studio" while the D and S stay visible. Above it, at the same time, a small screen goes from outline to finished, with the canvas dots rippling behind. Then the app assembles. It lasts 1.4 seconds plus about half a second for the ending, and plays every time the app opens. A click or any key skips it, there's an off switch, and it can be played again. Nothing goes into the app until I've seen the preview.
-- **Why:** My name and Design Studio share the same initials.
-- **Source:** My picks from the startup animation catalog; `PLAN.md`.
-- **Status:** Current. Built as a preview, waiting for my OK. Not in the app.
+- **Decision:** A small screen goes from outline to finished, with the canvas dots rippling behind. As the last outline closes, "Drew Schillage" is typed over with "Design Studio" while the D and S stay visible. Then the app assembles. The whole thing lasts 4.2 seconds and plays every time the app opens. A click or any key skips it, there's an off switch in App options, and it can be played again.
+- **Why:** My name and Design Studio share the same initials. The first version ran both parts at the same time in 1.4 seconds. After trying previews, I wanted one part after the other, and slower: 2.6, then 3.5, then 4.2 seconds, which I set with a speed slider.
+- **Source:** My picks from the startup animation catalog and the previews; `PLAN.md`.
+- **Status:** Current. Approved and live (2026-12-22).
+
+## Logo: S splits the D (K1)
+- **Date:** 2026-12-22
+- **Decision:** K1 is the app icon in the Dock. The same logo sits beside the Design Studio name on the home screen, and clicking it replays the startup animation.
+- **Source:** My pick from the 53-logo catalog; `PLAN.md`.
+- **Status:** Current. Live, and I confirmed the Dock icon. How the logo animates is still open.
+
+## The capture menu opens only from its button
+- **Date:** 2026-12-22
+- **Decision:** "Take a capture" never opens by itself. Capture problems show as a short message or inside the menu.
+- **Why:** It opened every time the app opened or reloaded.
+- **Source:** Claude Code chat, 2026-12-22.
+- **Status:** Current. Live; not yet checked in the installed app.
