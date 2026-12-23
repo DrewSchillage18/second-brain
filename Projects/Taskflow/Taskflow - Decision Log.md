@@ -517,6 +517,7 @@
 - **Decision:** a delegated "Session" runs unattended on my Mac and may edit files and run commands. Its instructions still say no deploying, publishing, pushing or messaging; those are left for me.
 - **Why:** more useful than edits only (it can test); I chose it over the "edit files only" recommendation.
 - **Source:** Claude Code chat, 2026-12-22 (v627).
+- **Update 2026-12-23:** Taskflow changes are now the exception to "no deploying". When a delegated Session changes the app, the Mac raises the version, rebuilds both upload folders, runs the checks, deploys both sites and confirms they're live, with no click from me. If a check fails, the session doesn't finish, or Claude holds it back, nothing goes live and the task's notes say why. Publishing, pushing and messaging are still left for me.
 - **Status:** Current
 
 ## Flo: the side task nudge is a robot in the Claude app
