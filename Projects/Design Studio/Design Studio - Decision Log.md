@@ -69,3 +69,10 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Why:** I picked these after trying live previews of each option.
 - **Source:** My picks from the two motion catalogs; `PLAN.md`.
 - **Status:** Current. Live and confirmed. Claude added the "Play the rest" button so something can still be acted out by itself.
+
+## Startup animation: my name typed over, under an outline that fills in
+- **Date:** 2026-12-22
+- **Decision:** "Drew Schillage" is typed over with "Design Studio" while the D and S stay visible. Above it, at the same time, a small screen goes from outline to finished, with the canvas dots rippling behind. Then the app assembles. It lasts 1.4 seconds plus about half a second for the ending, and plays every time the app opens. A click or any key skips it, there's an off switch, and it can be played again. Nothing goes into the app until I've seen the preview.
+- **Why:** My name and Design Studio share the same initials.
+- **Source:** My picks from the startup animation catalog; `PLAN.md`.
+- **Status:** Current. Built as a preview, waiting for my OK. Not in the app.

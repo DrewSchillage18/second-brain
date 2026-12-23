@@ -4,7 +4,8 @@ My own changes to the mods from Ben AI, made 2026-12-22. Back to [[Reference]].
 
 Source folder: `~/Downloads/token-saving-mods`. **An update from Ben AI that replaces this folder would undo these changes.** After editing, the mod's version number is raised, then `claude plugin marketplace update token-saving-mods` and `claude plugin update <mod>@token-saving-mods` install it.
 
-## Handoff (mod 0.3.0 and skill)
+## Handoff (mod 0.3.1 and skill)
+- 0.3.1: fixed rows that kept spinning after a handoff finished. In a chat with no reply yet, it now says to send a message first. Test: `plugins/handoff/hooks/register.test.tsx`.
 - Both use the section list in `~/.claude/skills/handoff/SKILL.md`, so editing it changes both. Both run "checkpoint".
 - `/handoff` runs the mod (progress bars, buttons, saves to `~/.claude/handoffs/`). Asking in plain words runs the skill, which also re-checks the current state.
 - New button **Clear chat and send it**: copies, runs `/clear`, sends the handoff. Tested in a real chat.

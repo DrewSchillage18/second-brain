@@ -32,7 +32,7 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **Eversite sales materials:** get Patrick's tracker contents and the complete training library, and add what matters to [[Sales Playbook]]. (Added 2026-12-07.)
 - [ ] **Token-saving mods:** decide whether to keep `model-router` (it picks subagent models and may override the Sonnet setting in `~/.claude/settings.json`). Check each mod's code before installing more. (Added 2026-12-16.)
 - [ ] **Eversite contractor:** find my signed contractor terms and get the commission rules in writing; note where they're kept in [[Contractor Admin]]. (Added 2026-12-07.)
-- [ ] **Plugins, skills and mods:** say what other changes I want (see [[Claude Code Mod Changes]]). (Added 2026-12-22.)
+- [x] **Plugins, skills and mods:** my changes are wrapped up (see [[Claude Code Mod Changes]] and [[Plugins, Mods and Skills]]). (2026-12-22)
 
 ## Completed
 - [x] **Plugins:** removed the `watch` plugin; `watch-video` is the one I use. (2026-12-22)
