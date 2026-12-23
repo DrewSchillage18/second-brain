@@ -3,20 +3,20 @@
 ## Goal
 Remove the guesswork between what I picture and what Claude builds. I design precisely, and Claude (or another AI tool) matches it.
 
-**Status: the editor, handoff (Parts A, B and C), capture, motion, the startup animation and the app icon are done and live. I'm choosing a logo animation; nothing from that catalog is in the app yet.**
+**Status: the editor, handoff (Parts A, B and C), capture, motion, the app icon and the startup animation with my logo are done and live. Next are the checks below, then choosing what to build.**
 
 ## Last reviewed
-2026-12-22, 21:50 CT
+2026-12-22, 22:38 CT
 
 ## Where things are
 - **App (private):** https://claude.ai/artifact/6N5aEWAUkghm1e3ThwgJt3
-- **Code and full plan:** `~/Claude Code/Design Studio` (`PLAN.md`, `app/`, `tests/`). Not a git repository, so there is no version history of the code. `backups/` has a copy of the app from before each big change; the newest is `app-before-header-logo-2026-12-22`.
+- **Code and full plan:** `~/Claude Code/Design Studio` (`PLAN.md`, `app/`, `tests/`). Not a git repository, so there is no version history of the code. `backups/` has a copy of the app from before each big change; the newest is `app-before-logo-startup-2026-12-22`.
 - **Capture test (private, separate app):** https://claude.ai/artifact/SMJpJqUytL7R2zdBGtaRZg, code in `tests/capture/`. Installed on my Mac.
 - **Visual catalog my picks came from:** https://claude.ai/artifact/KUG2bvGeEQC4wU6ttJRUSQ
 - **Motion catalogs:** movements https://claude.ai/artifact/DfD8zPUnyZQ6BrNPT1NEGB and acting it out https://claude.ai/artifact/H6aSfng5ryAe39Zxypq29c
-- **Startup animation:** in the app as `app/startup.js`. Preview https://claude.ai/artifact/QhYc6Y6GJJpoP76aBGss9p (`previews/startup/`), speed slider https://claude.ai/artifact/ReKHXp865HzzVrye8xupr2 (`previews/startup-speed/`) and the catalog it came from https://claude.ai/artifact/1Y2NxSmEgE8CdBsWy1g96M (`catalogs/startup/`)
+- **Startup animation:** in the app as `app/startup.js`. The current version, with the logo, came from the speed page https://claude.ai/artifact/PjHxPDH3BvZZW2qAAR6zQA (`previews/logo-startup-speed/`) and the catalog https://claude.ai/artifact/VTuQTEC2DemrE6irGZFTs3 (`catalogs/logo-startup/`). The first version: preview https://claude.ai/artifact/QhYc6Y6GJJpoP76aBGss9p (`previews/startup/`), speed slider https://claude.ai/artifact/ReKHXp865HzzVrye8xupr2 (`previews/startup-speed/`) and the catalog it came from https://claude.ai/artifact/1Y2NxSmEgE8CdBsWy1g96M (`catalogs/startup/`)
 - **App icon logo catalog (53 logos):** https://claude.ai/artifact/LdyRNnYdR6gUT2rY97dvLr (`catalogs/logo/`). My pick, K1, is in the app as `app/icon.js`.
-- **Logo animation catalog (19 options, waiting for my picks):** https://claude.ai/artifact/6Nk1efrott4KDqhHmZrBVn (`catalogs/logo-animation/`)
+- **Logo animation catalog (20 options, picked):** https://claude.ai/artifact/6Nk1efrott4KDqhHmZrBVn (`catalogs/logo-animation/`)
 
 ## What works today
 - **Part A, canvas:** frames, shapes, text, pictures, pen, layers, groups, undo, projects and automatic saving. I confirmed saving, pictures, reopening and a second browser in the live app.
@@ -25,13 +25,12 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - **Part C, handoff:** notes with draggable pins and reference pictures (Note tool, `N`), dictation, strictness tags (must, preferred, optional, open), and a Send panel that lists unclear items, can send only what changed, and has three ways to send: "Have Claude open it", Copy, or Download (zip). Claude tested it on a local copy with stand-ins for my account, uploads, dictation and downloads. Confirmed in the live app: notes with pins, and "Have Claude open it". Two trial designs arrived complete, fresh Claude chats built them, and I said both look right. A detailed screen, "Taskflow test" (40 objects), also matched, which closed Part C on 2026-12-22.
 - **Capture:** ⌥⇧C, a menu bar icon or the corner-brackets button opens Apple's capture bar. Each screenshot opens at true size, ready to mark up. Captures have an inbox, and blur permanently changes the picture. There's an on/off switch. It works only in the installed Mac app. I confirmed it there on 2026-12-22.
 - **Motion:** ready-made movements (appear, leave, react), before and after, a timeline with steps, and "Act it out": I move, turn or resize something by hand and it plays back smoothed. "Play the rest" plays the other movements while I act. Send writes the exact timing, plus keyframes for curved paths. I confirmed each part in the app on 2026-12-22, and a build from Send of "Taskflow test" looks good by eye.
-- **Startup animation:** 4.2 seconds: the outline draws first, then my name is typed over, then the app assembles. A click or any key skips it. The App options button has On/Off and "Play it now". I said it runs extremely well (2026-12-22).
-- **Logo:** K1 "S splits the D" is the Dock icon, which I confirmed looks good. It also sits beside the Design Studio name on the home screen, and clicking it replays the startup. Claude checked that part on a local copy only.
+- **Startup animation:** 6 seconds: a little screen is drawn, its pieces gather into the logo while my name is typed over, then the logo and name fly to the top left as the app assembles. If designs are still loading, the light keeps running along the S with "Opening your designs" below. Opening straight to a design, the logo flies to the Home button and fades out. A click or any key skips it. The App options button has On/Off and "Play it now". I said it looks great (2026-12-22).
+- **Logo:** K1 "S splits the D" is the Dock icon, which I confirmed looks good. It also sits beside the Design Studio name on the home screen. Clicking it replays the startup, and pointing at the logo or name runs the light along the S once.
 
 ## What still needs work
-- [ ] Pick a logo animation in the Logo animation catalog and paste my answers into the chat. Claude recommends X2, Z1, V3 and G3. V1 and V2 would change the startup I approved; V3 leaves it as is. (Added 2026-12-22.)
 - [ ] Reopen the installed app and check that the "Take a capture" menu stays closed until I click its button, and that ⌥⇧C still starts a capture. The menu opening by itself may have meant the shortcut wasn't turning on. The fix is live but was only tested on a local copy. (Added 2026-12-22.)
-- [ ] In the installed app, check the logo beside the name, and that the startup animation doesn't play when the app reloads for an update. (Added 2026-12-22.)
+- [ ] In the installed app, check that the startup animation doesn't play when the app reloads for an update. (Added 2026-12-22.)
 - [ ] In Taskflow, check off "Pick a logo…" and "Match the app icon to the app"; both are done. The remaining steps were sent there as 12 tasks on 2026-12-22. (Added 2026-12-22.)
 - [ ] Send a design with a blurred picture and check that only the blurred version goes out. Also not confirmed: that the original upload is removed after a blur. (Added 2026-12-22.)
 - [ ] Paste a ⌃⇧⌘4 screenshot onto the canvas and check that it comes in at the right size. (Added 2026-12-22.)
@@ -42,7 +41,7 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - [ ] Try these in the live app: restoring an older version, and how smooth dragging 300 objects feels.
 
 ## Next milestone
-The logo animation in the live app, once I send my picks. Then finish the checks above and choose what to build next. Soft sounds come later. Other ideas, in no order: clickable previews, editable captures, comparing a build with its design, Claude helping inside the app, full 3D scenes, iPad and iPhone.
+Finish the checks above, then choose what to build next. Soft sounds come later. Other ideas, in no order: clickable previews, editable captures, comparing a build with its design, Claude helping inside the app, full 3D scenes, iPad and iPhone.
 
 ## Known limits
 - Dictation works in a Chrome-type browser or the main Claude window, not in the installed app's own window.
