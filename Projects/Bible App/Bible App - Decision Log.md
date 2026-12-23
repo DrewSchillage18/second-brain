@@ -56,3 +56,13 @@
 - **How Claude built the reading record (not confirmed by me):** it's under "What I've read" on Your reading. A verse counts after two seconds on screen in the feed.
 - **Source:** Claude Code chat, 2026-12-22.
 - **Status:** Current.
+
+## Highlights with notes, a Journal, and a backup
+- **Date:** 2026-12-22
+- **Decision:** I can highlight text in the Bible and attach notes, saved in a journal. My data is backed up to the private site.
+- **How Claude built it (I said both worked on my iPhone; the details weren't confirmed one by one):**
+  - Four colors: yellow, rose, green and blue. In another version, the whole verse is marked.
+  - The Journal is a tab in Saved, newest first, with search and filters.
+  - The backup runs by itself, joins changes from two devices, and keeps the last copy of each of the last 30 days of use.
+- **Source:** Claude Code chat, 2026-12-22.
+- **Status:** Current.

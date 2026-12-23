@@ -3,15 +3,17 @@
 ## Goal
 One app, for only me, that lets me scroll the Bible one verse at a time like social media, read the whole Bible in the versions I use, and keep my Jesus Calling reading in the same place. I may share it later, like [[Taskflow]]. It may become a mobile app later.
 
-**Status:** the interview, the look picks and the clickable design are done and approved (see [[Bible App - Decision Log]]). The real app isn't started.
+**Status:** the real app is live on its private site with KJV and World English Bible, a backup, and highlights with a Journal (see [[Bible App - Decision Log]]). I confirmed it works on my iPhone. NLT, NIV and my full Verses note aren't in yet.
 
 ## Last reviewed
-2026-12-22, 17:49
+2026-12-22, 18:40
 
 ## Where things are
 - Look catalog: [Bible App look and layout](https://claude.ai/artifact/7pXEQMZWkwQ1WDevnAuzSR). The page is only there; its working file was temporary.
 - Clickable design of every screen: [Bible App design](https://claude.ai/artifact/W8uBcFggg7e3zdDn6pL5ZW). I approved it on 2026-12-22 with four changes, listed in the Decision Log. It uses 23 sample chapters in KJV and World English Bible only.
-- Code folder: not made yet. It will be separate from Taskflow.
+- The app: https://bible-app-6d41c7e2.drew-tasks-2026.workers.dev, behind a passcode only I know. Changing it (steps in `DEPLOY.md`) locks every device until the new one is entered.
+- Code folder: `~/Documents/Claude/Bible App`, separate from Taskflow. `DEPLOY.md` there has the test and deploy steps; `design/` holds the approved design.
+- Backup: the `bible-app-data` database in my Cloudflare account.
 
 ## What I want (interview, 2026-12-22)
 - **Versions:** NLT is the default. I also use NRSV Anglicised Catholic Edition (the one I own), KJV and NIV, plus a set of popular versions. I don't want versions to be just links.
@@ -53,14 +55,18 @@ The note itself is on my phone, called "Verses".
 - [ ] Me: in Taskflow (the 14 build tasks arrived on 2026-12-22), set "Build V1 of the app" to wait on "Test everything on my iPhone, including offline", remove its link to "Find PDFs on my own", and mark the two design tasks done.
 - [ ] Me: pick an app name.
 - [ ] Me: paste my full Verses note again before Claude loads it, so my exact wording is kept.
-- [ ] Claude: make a separate code folder, then build.
-- [ ] Check before building: that the free API.Bible plan really includes NLT Catholic Edition (its pages are unclear), and that World English Bible's Psalm numbers match mine.
+- [x] Claude: make a separate code folder and put the private site online (2026-12-22).
+- [x] Claude: check that World English Bible's Psalm numbers match mine (2026-12-22; the well-known psalms checked match).
+- [ ] Claude: load my Verses note after showing me the plan. The app has only the shortened saves from the design.
+- [ ] Claude: confirm that the free plans really include NLT Catholic Edition and NIV, then connect them.
+- [ ] Claude: finish the feed. In Bible order it can't scroll back past where I left off after the app is reopened.
 
 ## Next milestone
-The design is approved. Next: the separate code folder, the Psalm number check and the private site with the built-in Bibles.
+Load my full Verses note, then connect NLT and NIV.
 
 ## Known limits
 - A Claude artifact can't load Bible text from outside services, so the real app has to be its own private site.
 - Licensed text can't be permanently downloaded, so NLT and NIV need internet.
 - Douay-Rheims numbers most Psalms differently from my note, so it isn't the fallback.
+- World English Bible leaves out a few verses KJV has (such as Acts 8:37), and KJV's Esther has 16 chapters instead of 10.
 - The catalog was checked at desktop and phone sizes in a browser, not on my iPhone.
