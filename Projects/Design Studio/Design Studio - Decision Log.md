@@ -26,7 +26,7 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Decision:** Objects are real web elements, not a painted picture. Add a canvas library only if smoothness fails.
 - **Why:** Measurements and styles come straight from the design, and auto layout and motion can use what browsers already do.
 - **Source:** `PLAN.md`.
-- **Status:** Current. On a local copy, 300 objects cost about 1 ms of work per drag movement; how it feels on screen is unconfirmed.
+- **Status:** Current. On a local copy, 300 objects cost about 1 ms of work per drag movement. On 2026-12-23 I dragged 320 objects in the live app and it felt very smooth.
 
 ## Saved styles belong to a project; component copies keep their own content
 - **Date:** 2026-12-21
@@ -40,7 +40,7 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Decision:** Both `/` and `\` hide or show all panels, except while typing text or a name.
 - **Why:** I pressed `/` and nothing happened; only `\` was set.
 - **Source:** Claude Code chat, 2026-12-21.
-- **Status:** Current
+- **Status:** Current. On 2026-12-23 I confirmed that the minimap should hide and come back with the panels.
 
 ## A handoff is written measurements plus pictures
 - **Date:** 2026-12-21

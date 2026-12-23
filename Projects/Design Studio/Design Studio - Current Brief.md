@@ -6,11 +6,11 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 **Status: the editor, handoff (Parts A, B and C), capture, motion, the app icon and the startup animation with my logo are done and live. Next are the checks below, then choosing what to build.**
 
 ## Last reviewed
-2026-12-23, 00:40 CT
+2026-12-23, 04:37 CT
 
 ## Where things are
 - **App (private):** https://claude.ai/artifact/6N5aEWAUkghm1e3ThwgJt3
-- **Code and full plan:** `~/Claude Code/Design Studio` (`PLAN.md`, `app/`, `tests/`). Not a git repository, so there is no version history of the code. `backups/` has a copy of the app from before each big change; the newest is `app-before-logo-startup-2026-12-22`.
+- **Code and full plan:** `~/Claude Code/Design Studio` (`PLAN.md`, `app/`, `tests/`). Not a git repository, so there is no version history of the code. `backups/` has a copy of the app from before each big change; the newest is `app-before-home-rename-2026-12-23`.
 - **Capture test (private, separate app):** https://claude.ai/artifact/SMJpJqUytL7R2zdBGtaRZg, code in `tests/capture/`. Installed on my Mac.
 - **Visual catalog my picks came from:** https://claude.ai/artifact/KUG2bvGeEQC4wU6ttJRUSQ
 - **Motion catalogs:** movements https://claude.ai/artifact/DfD8zPUnyZQ6BrNPT1NEGB and acting it out https://claude.ai/artifact/H6aSfng5ryAe39Zxypq29c
@@ -19,7 +19,7 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - **Logo animation catalog (20 options, picked):** https://claude.ai/artifact/6Nk1efrott4KDqhHmZrBVn (`catalogs/logo-animation/`)
 
 ## What works today
-- **Part A, canvas:** frames, shapes, text, pictures, pen, layers, groups, undo, projects and automatic saving. I confirmed saving, pictures, reopening and a second browser in the live app.
+- **Part A, canvas:** frames, shapes, text, pictures, pen, layers, groups, undo, projects and automatic saving. I confirmed saving, pictures, reopening, a second browser, restoring an older version and smooth dragging of 320 objects in the live app. Since 2026-12-23, clicking a design's name on the home page renames it (not for Inbox captures or deleted designs).
 - **Part B, precision:** snapping with distance tags, auto layout, exact numbers, saved colors and text styles, components, starter parts (Plain, Taskflow, Taskflow light, Eversite), canvas backgrounds, minimap and hide all panels. Claude tested it on a local copy.
 - Library saving to my account is confirmed: my colors, "Circle" component and Plain styles were found there.
 - **Part C, handoff:** notes with draggable pins and reference pictures (Note tool, `N`), dictation, strictness tags (must, preferred, optional, open), and a Send panel that lists unclear items, can send only what changed, and has three ways to send: "Have Claude open it", Copy, or Download (zip). Claude tested it on a local copy with stand-ins for my account, uploads, dictation and downloads. Confirmed in the live app: notes with pins, and "Have Claude open it". Two trial designs arrived complete, fresh Claude chats built them, and I said both look right. A detailed screen, "Taskflow test" (40 objects), also matched, which closed Part C on 2026-12-22.
@@ -35,16 +35,19 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - [x] A send with a blurred picture carries only the blurred version, and the original upload is removed from my account once I go back to the home screen. Confirmed 2026-12-22 with one picture in one design.
 - [x] A pasted ⌃⇧⌘4 screenshot comes in at the right size. Confirmed 2026-12-22.
 - [x] Text in the handoff picture has the right weight. Confirmed 2026-12-22.
-- [ ] Try Copy and Download in Send. **In progress; pick up here:** open "Test design", click Send, click Copy and paste into the chat, then click Download and check that the zip holds `handoff.md` and the pictures.
-- [ ] Dictate a note in the live app (main Claude window or Chrome).
-- [ ] After Copy works, try it in another AI tool. Pasting the words and picture together is untested.
-- [ ] After refreshing the live app, check that `/` or `\` hides and shows the panels and that the minimap appears. Both were fixed on 2026-12-21 and tested only on a local copy.
-- [ ] Try these in the live app: restoring an older version, and how smooth dragging 300 objects feels.
+- [x] Copy and Download in Send both work. The zip holds `handoff.md` and every picture. Confirmed 2026-12-23.
+- [ ] Dictate a note in the live app (main Claude window or Chrome), and check that it's still there after reopening the design. **Pick up here.**
+- [ ] Rename a design on the home page of the live app, and check that the name stays after reopening. Tested only on a local copy. (Added 2026-12-23.)
+- [ ] Decide whether Copy should become two clear steps, words then picture. Claude suggested it on 2026-12-23.
+- [x] Copy works in ChatGPT, in two pastes. Confirmed 2026-12-23.
+- [x] `/` and `\` hide and show the panels and minimap together. Confirmed 2026-12-23.
+- [x] Restoring an older version works, and dragging 320 objects feels very smooth. Confirmed 2026-12-23.
 
 ## Next milestone
 Finish the checks above, then choose what to build next. Soft sounds come later. Other ideas, in no order: clickable previews, editable captures, comparing a build with its design, Claude helping inside the app, full 3D scenes, iPad and iPhone.
 
 ## Known limits
+- Copy needs two pastes in Claude Code and ChatGPT: the words, then **Copy the picture**. Both tools keep only the words from the first paste.
 - Dictation works in a Chrome-type browser or the main Claude window, not in the installed app's own window.
 - In the pictures sent with a handoff, dashed and dotted borders look slightly different from the app.
 - Inter stands in for Eversite's font, Graphik, which is paid.
