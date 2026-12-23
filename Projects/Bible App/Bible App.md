@@ -4,4 +4,4 @@
 
 ## Contents
 - [[Bible App - Current Brief]] — Goal, my interview answers, what's in my Verses note, what still needs work, next milestone.
-- [[Bible App - Decision Log]] — Dated decisions: private site, original look, where each Bible version comes from, how Jesus Calling is handled, my look picks, the approved design, highlights, Journal and backup, how my Verses note was loaded, NLT and NIV through API.Bible, the My Cross name and opening, and the app icon (2026-12-22).
+- [[Bible App - Decision Log]] — Dated decisions: private site, original look, where each Bible version comes from, how Jesus Calling is handled, my look picks, the approved design, highlights, Journal and backup, how my Verses note was loaded, NLT and NIV through API.Bible, the My Cross name and opening, the app icon, the passcode page, and the Weathered stone color (2026-12-22 to 12-23).

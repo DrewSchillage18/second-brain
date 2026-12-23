@@ -99,11 +99,19 @@
 - **Decision:** the icon is a ribbon in the app's crimson (`#7A1C2C`) with a white cross, always on near-black (`#171213`). I picked it (C3, Bookmark) from a [catalog of 25 icons](https://claude.ai/artifact/7MxuczkKc5WBH8H5EWc4uc).
 - **Why:** I first wanted the background to follow light and dark mode. On my iPhone it didn't switch, and Claude found no way for a web app to do that: the iPhone keeps the picture it copied when the app was added. So I chose always dark.
 - **Source:** my catalog answers and Claude Code chat, 2026-12-22.
-- **Status:** Current. Live. Replaces the white book icon, kept as `design/icon-old-book.png`.
+- **Status:** Partly replaced on 2026-12-23: the ribbon is now Weathered stone (see the last entry). The Bookmark design and the always-dark background still stand. It replaced the white book icon, kept as `design/icon-old-book.png`.
 
 ## The passcode page stays plain, and its 400 days restart
 - **Date:** 2026-12-23
 - **Decision:** no new look for the passcode page. The 400 days a device is remembered start over each time I open the app online.
 - **Why:** I'll hardly ever see the page. It comes back only on a new device, after website data is cleared, if the passcode changes, or after 400 days without opening the app online.
 - **Source:** Claude Code chat, 2026-12-23.
-- **Status:** Current. Live.
+- **Status:** Current. Live. Its button and message color changed to Weathered stone later that day.
+
+## The main color is Weathered stone, not crimson
+- **Date:** 2026-12-23
+- **Decision:** the app's main color is Weathered stone, a warm gray-brown (`#5B4C40`; soft tan `#C1A592` in dark mode), and the icon's ribbon matches it. I picked it (E) from a [catalog of six colors](https://claude.ai/artifact/EQGDNdBc4e4NRxezSiV492). The layout stays, and so does the range of hues from deep to faint.
+- **Why:** crimson felt too aggressive. I wanted a stoic, calm feel.
+- **How Claude built it:** every crimson shade was worked out again from the new color, on the opening, the passcode page and the app. The gold moon, highlight colors, feed backgrounds, and the blue and gold collection covers didn't change.
+- **Source:** my catalog answers and Claude Code chat, 2026-12-23.
+- **Status:** Current. Live. Replaces the crimson (`#7A1C2C`) in the look picks, the opening and the icon.

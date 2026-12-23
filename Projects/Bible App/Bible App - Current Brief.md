@@ -3,15 +3,16 @@
 ## Goal
 One app, for only me, that lets me scroll the Bible one verse at a time like social media, read the whole Bible in the versions I use, and keep my Jesus Calling reading in the same place. I may share it later, like [[Taskflow]]. It may become a mobile app later.
 
-**Status:** the app is named **My Cross**. It opens with Luke 9:23 and has a dark Bookmark icon. The real app is live on its private site with NLT Catholic Edition (the default), NIV, KJV, World English Bible, my Verses note, a backup, and highlights with a Journal (see [[Bible App - Decision Log]]). I confirmed on my iPhone the first version, backup, highlights, the opening, the feed fix, the loaded note, the dark icon, and one NLT and one NIV chapter, also in Airplane Mode.
+**Status:** the app is named **My Cross**. It opens with Luke 9:23 and has a dark Bookmark icon. Its main color is Weathered stone (`#5B4C40`), which replaced crimson on 2026-12-23. The real app is live on its private site with NLT Catholic Edition (the default), NIV, KJV, World English Bible, my Verses note, a backup, and highlights with a Journal (see [[Bible App - Decision Log]]). I confirmed on my iPhone the first version, backup, highlights, the opening, the feed fix, the loaded note, the dark icon, and one NLT and one NIV chapter, also in Airplane Mode.
 
 ## Last reviewed
-2026-12-23, 02:28
+2026-12-23, 03:41
 
 ## Where things are
 - Look catalog: [Bible App look and layout](https://claude.ai/artifact/7pXEQMZWkwQ1WDevnAuzSR). The page is only there; its working file was temporary.
 - Clickable design of every screen: [Bible App design](https://claude.ai/artifact/W8uBcFggg7e3zdDn6pL5ZW). I approved it on 2026-12-22 with four changes, listed in the Decision Log. It uses 23 sample chapters in KJV and World English Bible only.
 - Icon catalog: [My Cross icons](https://claude.ai/artifact/7MxuczkKc5WBH8H5EWc4uc), 25 options. Its file is `design/icon-catalog.html` in the code folder.
+- Color catalog: [My Cross colors](https://claude.ai/artifact/EQGDNdBc4e4NRxezSiV492), 6 options. `design/color-catalog.mjs` builds it.
 - The app: https://bible-app-6d41c7e2.drew-tasks-2026.workers.dev, behind a passcode only I know. Changing it (steps in `DEPLOY.md`) locks every device until the new one is entered. A device is remembered for 400 days, and the count restarts each time I open the app online.
 - Code folder: `~/Documents/Claude/Bible App`, separate from Taskflow. `DEPLOY.md` there has the test and deploy steps; `design/` holds the approved design.
 - Backup: the `bible-app-data` database in my Cloudflare account. It also keeps the NLT and NIV chapters I've opened.
@@ -59,7 +60,9 @@ The note itself is on my phone, called "Verses".
 - [ ] When either one replies: show Claude before I agree to or pay for anything. No reply means no permission.
 - [x] The API.Bible question is answered: the free plan opens both NLT Catholic Edition and NIV, so no message is needed.
 - [x] Me: create the free API.Bible account (2026-12-22). YouVersion isn't needed.
-- [x] Me: the dark icon is on my iPhone (2026-12-23).
+- [x] Me: the dark icon is on my iPhone (2026-12-23). That was the red ribbon.
+- [ ] Me: add the app to my Home Screen again for the Weathered stone icon, and check the new color on my iPhone. First check that "Last backed up" in Settings is recent, because removing the old one can erase what's saved on the phone.
+- [ ] Taskflow: set "Get in touch to get permissions" to Waiting, and "Password" and "Test everything on my iPhone" to Done. Claude offered to do it, and I haven't answered.
 - [ ] Me: finish "Transfer content": the Bible & Faith windows in Safari are left. "Delete all former bible resources" and "Create a phone widget" wait on it.
 - [x] Me: the passcode page keeps its look (2026-12-23), so the "Password" task in Taskflow can be marked Done.
 - [x] "Build V1 of the app" and the two design tasks are Done in Taskflow, so their links no longer need changing (2026-12-22).

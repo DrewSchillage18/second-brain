@@ -2,7 +2,7 @@
 Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, which I no longer use.
 
 ## Last reviewed
-2026-12-22
+2026-12-23
 
 ## What works today
 - Dragging a task card between columns on the Status board updates its status (tested).
@@ -139,6 +139,8 @@ Use Taskflow as my day-to-day task manager. It has replaced my Notion setup, whi
     - Delegate confirmed for real (2026-12-22, 12:07): a Plan task ("Plan a clean-out of the garage") ran on the Mac, the checklist landed in its notes, the status became "Claude done – review" and the push reached my phone. Research and Session not yet run for real.
     - v628 (deployed 2026-12-22, both sites checked serving 628): the cloud inbox can also make a new Library note (`libNote`: title + Markdown body, `- [ ]` lines become a checklist). Tested on the practice cloud only.
     - v629 (deployed 2026-12-22, both sites checked serving 629): a Catholic cross icon (`catholic-cross`, an outlined Latin cross) in every icon picker. Search "cross", "catholic", "bible", "church" or "prayer". Checked in the project and Places pickers on the test copy; not checked in the Library picker or on the iPhone.
+    - v631–632 (deployed 2026-12-23, both sites checked serving 632): a Lead Deck icon (`lead-deck`, a contact card with a second card behind it) in the project icon picker. Search "lead", "sales", "cards" or "prospects". v631 had fixed colors; v632 is one color and takes any color picked. Set on my Lead Deck project in `#1C2A36`. Not checked in light mode or on the iPhone.
+    - Open question: `#1C2A36` is faint on the dark background. Should Taskflow show very dark icon colors a bit lighter in dark mode only? Claude offered on 2026-12-23; I haven't answered.
     - Flo, the side task nudge (built 2026-12-22, from the catalog [Side task nudge](https://claude.ai/artifact/KiC5JpvyFBMV3N87DzLL3b)): a Claude app mod, not part of Taskflow. After Claude has worked 20 s, a little robot band above the prompt shows one quick task (Estimate ≤15 min, overdue/soonest due/priority first, then pinned) with Done · Skip · Snooze 1h, a soft chime, wave/cheer/shrug/goodbye moves. Code in `Taskflow/mods/flo` (installed as `flo@taskflow-mods` for every session; edit there, then `/reload-plugins`), helper `tools/tf-flo.py` (`next` / `done ID`), chime `tools/flo-chime.wav`. Passed its test; not yet seen live in the app.
   - Pick up here: work through the Library note "Audit: Someday builds + changes v606–v628" (50 checkboxes, sent through the inbox; arrives on the next sync). Copy in `Taskflow/design/audit-checklist-628.md`.
   - For me to do in my own Taskflow: mark Canceled "Deploy command button" and "New Paused status"; merge the 3 split-screen tasks into one and the 3 voice tasks into one and mark them Done; pair Safari's copy on the iPhone in Settings › Sync; clean up the garage test task.

@@ -532,3 +532,10 @@
 - **Why:** I asked for the audit checklist as a note in Taskflow; the inbox could only touch tasks.
 - **Source:** Claude Code chat, 2026-12-22 (v628).
 - **Status:** Current
+
+## The Lead Deck icon is one color
+- **Date:** 2026-12-23
+- **Decision:** the Lead Deck icon is a one-color line icon that takes the picked color (v632). My Lead Deck project and its icon stay `#1C2A36`.
+- **Why:** the first version (v631) had fixed colors and didn't fit in with the other icons. `#1C2A36` is the color of Lead Deck's top bar.
+- **Source:** Claude Code chat, 2026-12-23.
+- **Status:** Current
