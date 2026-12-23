@@ -124,3 +124,11 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Claude's build choices:** Play sits beside Send, `K` also starts a link and Esc stops the preview. A slide takes 0.3 seconds and a fade 0.2. A screen opened on top is centered, and the one behind isn't dimmed. A Before and After change plays once and stays.
 - **Source:** My pasted picks from the clickable previews catalog; `PLAN.md`.
 - **Status:** Current. Live; confirmed 2026-12-23.
+
+## How editable captures work
+- **Date:** 2026-12-23
+- **Decision:** One button, **Make it editable**, then the whole picture or a box dragged over one part. Claude reads only what I choose, once, and the rest stays a picture. It works on any picture and makes words, boxes and pictures. The pieces swap in place, anything Claude wasn't sure of is marked, and the font matches the capture. Extra: a Compare slider.
+- **Why:** I wanted the box as an option only if it didn't waste tokens. Reading one part costs less than reading the whole picture.
+- **Claude's build choices:** Claude lists the pieces and reads the words; the app measures edges, colors and text size itself, which uses no tokens. Anything cut off at the box's edge stays a picture. A picture alone on the canvas becomes a screen; inside a screen it becomes a group. Blur also reaches the hidden original.
+- **Source:** My pasted picks and test results; `PLAN.md`.
+- **Status:** Current. Live 2026-12-23; waiting for me to confirm.
