@@ -117,3 +117,10 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Why:** I chose them by ear. The app saves by itself after most changes, so a bell on every save would play too often.
 - **Source:** My picks from the "Choose the soft sounds" catalog; `PLAN.md`.
 - **Status:** Current. Live; confirmed 2026-12-23.
+
+## How clickable previews work
+- **Date:** 2026-12-23
+- **Decision:** Press Link, then click the screen. A small tag names the screen a linked item opens, and the right panel can change it. The preview plays in place. Each link has its own screen change (instant, slide or fade), and a missed click flashes what's clickable. Extras: go back, open on top, choose the first screen, scroll tall screens, and R to start again.
+- **Claude's build choices:** Play sits beside Send, `K` also starts a link and Esc stops the preview. A slide takes 0.3 seconds and a fade 0.2. A screen opened on top is centered, and the one behind isn't dimmed. A Before and After change plays once and stays.
+- **Source:** My pasted picks from the clickable previews catalog; `PLAN.md`.
+- **Status:** Current. Live; confirmed 2026-12-23.
