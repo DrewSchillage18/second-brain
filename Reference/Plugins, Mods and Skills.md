@@ -42,17 +42,17 @@ My guide to everything I can use in Claude. Last updated 2026-12-22. Back to [[R
 ### Installed: token-saving mods (Ben AI)
 Source folder: `~/Downloads/token-saving-mods`
 
-| Name | What it does | How to use | Notes |
-|---|---|---|---|
-| `cache-clock` ✏️ | Counts down until the chat's cache goes cold; can keep it warm; offers a handoff when a big chat goes cold | `/cacheclock`, `/keepwarm`, `/keepwarm off` | 0.4.0. See [[#Keep warm]] |
-| `handoff` ✏️ | Writes a handoff of the whole chat with progress bars, then copies it or starts a new chat | `/handoff`, `/fresh`; offers itself at 250k tokens | 0.3.1. See [[#Handoff]] |
-| `mods` ✏️ | A pane listing every mod, with on/off switches | `/mods`, or right-click the chat and choose Open Mods | 0.4.0. Right-click works while Claude is busy; typed `/mods` waits |
-| `efficient-browser-use` | Makes browser tasks cheaper by shrinking screenshots or describing them in words | Automatic; `/efficient-browser full` lets one full screenshot through | |
-| `effort-optimizer` | Picks the effort level each prompt needs and offers to switch | `/effort-optimizer` | Can also switch by itself in auto mode |
-| `input-router` | A cheaper model (Haiku) reads big files and results first and gives Claude short notes | Automatic; `/input-router full` lets the next one through whole | |
-| `model-router` | Sends subagent tasks to a cheaper model when it is confident enough | Automatic | Never changes the main chat's model. Logs to `~/.claude/mods-logs/savings.jsonl` |
-| `research-router` | Keeps long web research out of the main chat and returns a short brief with sources | `/research-router` | |
-| `savings-proof` | Shows the tokens the other mods saved, today and this chat | `/savings` | |
+| Name                    | What it does                                                                                               | How to use                                                            | Notes                                                                            |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| `cache-clock` ✏️        | Counts down until the chat's cache goes cold; can keep it warm; offers a handoff when a big chat goes cold | `/cacheclock`, `/keepwarm`, `/keepwarm off`, `/cacheclock show`       | 0.4.0. See [[#Keep warm]]                                                        |
+| `handoff` ✏️            | Writes a handoff of the whole chat with progress bars, then copies it or starts a new chat                 | `/handoff`, `/fresh`; offers itself at 250k tokens                    | 0.3.1. See [[#Handoff]]                                                          |
+| `mods` ✏️               | A pane listing every mod, with on/off switches                                                             | `/mods`, or right-click the chat and choose Open Mods                 | 0.4.0. Right-click works while Claude is busy; typed `/mods` waits               |
+| `efficient-browser-use` | Makes browser tasks cheaper by shrinking screenshots or describing them in words                           | Automatic; `/efficient-browser full` lets one full screenshot through |                                                                                  |
+| `effort-optimizer`      | Picks the effort level each prompt needs and offers to switch                                              | `/effort-optimizer`                                                   | Can also switch by itself in auto mode                                           |
+| `input-router`          | A cheaper model (Haiku) reads big files and results first and gives Claude short notes                     | Automatic; `/input-router full` lets the next one through whole       |                                                                                  |
+| `model-router`          | Sends subagent tasks to a cheaper model when it is confident enough                                        | Automatic                                                             | Never changes the main chat's model. Logs to `~/.claude/mods-logs/savings.jsonl` |
+| `research-router`       | Keeps long web research out of the main chat and returns a short brief with sources                        | `/research-router`                                                    |                                                                                  |
+| `savings-proof`         | Shows the tokens the other mods saved, today and this chat                                                 | `/savings`                                                            |                                                                                  |
 
 ### Installed: more from Ben AI
 Source folder: `~/Downloads/benai-mods`

@@ -6,7 +6,7 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 **Status: the editor, handoff (Parts A, B and C), capture, motion, the app icon and the startup animation with my logo are done and live. Next are the checks below, then choosing what to build.**
 
 ## Last reviewed
-2026-12-22, 22:38 CT
+2026-12-23, 00:40 CT
 
 ## Where things are
 - **App (private):** https://claude.ai/artifact/6N5aEWAUkghm1e3ThwgJt3
@@ -29,14 +29,15 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - **Logo:** K1 "S splits the D" is the Dock icon, which I confirmed looks good. It also sits beside the Design Studio name on the home screen. Clicking it replays the startup, and pointing at the logo or name runs the light along the S once.
 
 ## What still needs work
-- [ ] Reopen the installed app and check that the "Take a capture" menu stays closed until I click its button, and that ⌥⇧C still starts a capture. The menu opening by itself may have meant the shortcut wasn't turning on. The fix is live but was only tested on a local copy. (Added 2026-12-22.)
+- [x] The "Take a capture" menu stays closed until I click its button, and ⌥⇧C starts a capture. Confirmed 2026-12-22. The shortcut had been off because the app was in full screen, where Claude couldn't ask for access.
 - [ ] In the installed app, check that the startup animation doesn't play when the app reloads for an update. (Added 2026-12-22.)
-- [ ] In Taskflow, check off "Pick a logo…" and "Match the app icon to the app"; both are done. The remaining steps were sent there as 12 tasks on 2026-12-22. (Added 2026-12-22.)
-- [ ] Send a design with a blurred picture and check that only the blurred version goes out. Also not confirmed: that the original upload is removed after a blur. (Added 2026-12-22.)
-- [ ] Paste a ⌃⇧⌘4 screenshot onto the canvas and check that it comes in at the right size. (Added 2026-12-22.)
-- [ ] In the next live send, check that text in the handoff picture has the right weight. It was too bold; the fix is live but was only checked on a local copy.
-- [ ] Try the rest of Part C in the live app: dictate a note, and use Copy and Download. A second send of "Test design" used one of those two, but the app doesn't record which.
-- [ ] Try Copy in another AI tool. Pasting the words and picture together is untested.
+- [x] In Taskflow, "Pick a logo…" and "Match the app icon to the app" are off the open list. Checked 2026-12-23: 9 tasks are open.
+- [x] A send with a blurred picture carries only the blurred version, and the original upload is removed from my account once I go back to the home screen. Confirmed 2026-12-22 with one picture in one design.
+- [x] A pasted ⌃⇧⌘4 screenshot comes in at the right size. Confirmed 2026-12-22.
+- [x] Text in the handoff picture has the right weight. Confirmed 2026-12-22.
+- [ ] Try Copy and Download in Send. **In progress; pick up here:** open "Test design", click Send, click Copy and paste into the chat, then click Download and check that the zip holds `handoff.md` and the pictures.
+- [ ] Dictate a note in the live app (main Claude window or Chrome).
+- [ ] After Copy works, try it in another AI tool. Pasting the words and picture together is untested.
 - [ ] After refreshing the live app, check that `/` or `\` hides and shows the panels and that the minimap appears. Both were fixed on 2026-12-21 and tested only on a local copy.
 - [ ] Try these in the live app: restoring an older version, and how smooth dragging 300 objects feels.
 
@@ -49,7 +50,8 @@ Finish the checks above, then choose what to build next. Soft sounds come later.
 - Inter stands in for Eversite's font, Graphik, which is paid.
 - Undo only affects the open design, not the library.
 - An installed artifact app can't take a screenshot itself: macOS checks `zsh`, not Claude or the app. Don't allow `zsh`. It opens Apple's capture bar instead.
-- Claude can't ask for access while the app is in full screen. Leave with ⌃⌘F first. It probably asks again after each app update.
+- Claude can't ask for access while the app is in full screen. Leave with ⌃⌘F first. Each app update needs access again, so ⌥⇧C stays off after an update until I leave full screen and click Allow.
+- After a blur, the original picture stays in my account until I go back to the home screen while online. It also stays if another design or saved component uses it. The screenshot file on my Mac is never touched.
 - Dragging the floating thumbnail away seems to stop the screenshot from saving, so the app never gets it.
 - For 2 minutes after a capture starts, any new screenshot in the folder opens in Design Studio, even if I canceled the bar.
 - Capture on a second monitor isn't confirmed.
