@@ -18,6 +18,13 @@ Source folder: `~/Downloads/token-saving-mods`. **An update from Ben AI that rep
 - My own mod, not Ben AI's. Source: `~/Documents/Claude/Taskflow/mods/flo`. Install with `claude plugin marketplace update taskflow-mods` and `claude plugin update flo@taskflow-mods`.
 - Has a `/mods` switch: `"flo": false` in `~/.claude/mods/switches.json` stops the robot, chime and task lookup. If Flo is already showing, it hides at the next button press or when Claude finishes.
 
+## Cache Clock (mod 0.4.0)
+- Keep warm stays on per chat until `/keepwarm off` or **Stop keeping warm**: my messages no longer stop it, and the 2-hour and 30-ping limits are gone, so it keeps using plan limits.
+- It still stops if Cache Clock is hidden or turned off in `/mods`, or after 3 failed pings. New chats start with it off.
+
+## Settings
+- `~/.claude/settings.json` has `"fastModePerSessionOptIn": true`: each session starts with fast mode off, and `/fast` turns it on for that session only.
+
 ## find-skills (skill from Vercel)
 - Only copy: `~/.claude/skills/find-skills`. Added a sandbox section so the search uses the network proxy (`NODE_USE_ENV_PROXY=1`).
 - `npx skills update` could overwrite that section or bring back the `~/.agents` copy.

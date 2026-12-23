@@ -45,3 +45,14 @@
 - **Not picked:** a weekly grace day, turning a verse into a picture.
 - **Source:** my catalog answers, Claude Code chat, 2026-12-22.
 - **Status:** Current. Replaces the page photos in "Free, permitted sources only".
+
+## Clickable design approved, with four changes
+- **Date:** 2026-12-22
+- **Decision:** I approve the [Bible App design](https://claude.ai/artifact/W8uBcFggg7e3zdDn6pL5ZW) with these changes:
+  - A number above the text size slider, in both places it appears.
+  - A place to see which books, chapters and verses I've read.
+  - The + must not cover the words "New collection".
+  - Text always fits its box, by resizing or adjusting it. This is a standing rule, above all for collection names in Saved.
+- **How Claude built the reading record (not confirmed by me):** it's under "What I've read" on Your reading. A verse counts after two seconds on screen in the feed.
+- **Source:** Claude Code chat, 2026-12-22.
+- **Status:** Current.

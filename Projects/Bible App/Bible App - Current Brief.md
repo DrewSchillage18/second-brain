@@ -3,14 +3,14 @@
 ## Goal
 One app, for only me, that lets me scroll the Bible one verse at a time like social media, read the whole Bible in the versions I use, and keep my Jesus Calling reading in the same place. I may share it later, like [[Taskflow]]. It may become a mobile app later.
 
-**Status:** planning. The interview and the look picks are done (see [[Bible App - Decision Log]]). No app code exists.
+**Status:** the interview, the look picks and the clickable design are done and approved (see [[Bible App - Decision Log]]). The real app isn't started.
 
 ## Last reviewed
-2026-12-22, 17:08
+2026-12-22, 17:49
 
 ## Where things are
 - Look catalog: [Bible App look and layout](https://claude.ai/artifact/7pXEQMZWkwQ1WDevnAuzSR). The page is only there; its working file was temporary.
-- Clickable design of every screen: [Bible App design](https://claude.ai/artifact/W8uBcFggg7e3zdDn6pL5ZW). Made 2026-12-22, waiting for me to try it on my iPhone. It uses 23 sample chapters in KJV and World English Bible only.
+- Clickable design of every screen: [Bible App design](https://claude.ai/artifact/W8uBcFggg7e3zdDn6pL5ZW). I approved it on 2026-12-22 with four changes, listed in the Decision Log. It uses 23 sample chapters in KJV and World English Bible only.
 - Code folder: not made yet. It will be separate from Taskflow.
 
 ## What I want (interview, 2026-12-22)
@@ -50,12 +50,14 @@ The note itself is on my phone, called "Verses".
 ## What still needs work
 - [ ] Me: send the three permission messages (drafts are in the chat from 2026-12-22): API.Bible first (does the free plan include NLT Catholic Edition and NIV?), then Friendship Press (NRSV Catholic), then HarperCollins Christian Publishing (Jesus Calling). None sent yet.
 - [ ] Me: create the free API.Bible and YouVersion developer accounts.
-- [ ] Me: open Taskflow so the 14 build tasks sent on 2026-12-22 come in. Then set "Build V1 of the app" to wait on "Test everything on my iPhone, including offline", and remove its link to "Find PDFs on my own".
+- [ ] Me: in Taskflow (the 14 build tasks arrived on 2026-12-22), set "Build V1 of the app" to wait on "Test everything on my iPhone, including offline", remove its link to "Find PDFs on my own", and mark the two design tasks done.
+- [ ] Me: pick an app name.
+- [ ] Me: paste my full Verses note again before Claude loads it, so my exact wording is kept.
 - [ ] Claude: make a separate code folder, then build.
 - [ ] Check before building: that the free API.Bible plan really includes NLT Catholic Edition (its pages are unclear), and that World English Bible's Psalm numbers match mine.
 
 ## Next milestone
-I approve a clickable design of every screen on my iPhone. Then the build starts.
+The design is approved. Next: the separate code folder, the Psalm number check and the private site with the built-in Bibles.
 
 ## Known limits
 - A Claude artifact can't load Bible text from outside services, so the real app has to be its own private site.

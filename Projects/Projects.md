@@ -12,4 +12,4 @@
 - [[Eversite Sales Automation]] — Automated Sales Log (Make + Airtable) and AI-Powered Lead Intelligence. Files are in `~/Documents/ChatGPT/Sales/Eversite-Claude-Code-Workspace`. Company knowledge is in [[Eversite]].
 - [[AI Agent Ecosystem]] — An owned, visual AI agent "headquarters" for whatever AI business I choose, starting with one research agent. Planning only; no platform, budget or business chosen. Moved from ChatGPT on 2026-12-20.
 - [[Design Studio]] — My private app for designing precisely and handing designs to Claude. The editor, handoff, capture and motion are live; what comes next is my choice. Code is in `~/Claude Code/Design Studio`.
-- [[Bible App]] — My personal Bible app (working title): verse feed, full Bible and a Jesus Calling journal. Planning; the look catalog is waiting for my picks. No code folder yet.
+- [[Bible App]] — My personal Bible app (working title): verse feed, full Bible and a Jesus Calling journal. The clickable design is approved; the real app isn't started. No code folder yet.

@@ -474,6 +474,7 @@
 - **Decision:** once Claude has built and tested a Taskflow change on the test copy, it deploys both sites (cloud and share) and checks they serve the new version, without asking "Deploy both?" first.
 - **Why:** I didn't want to click a button after every change. This also makes the "Make a deploy command button" Someday task unnecessary. Note: the shared copy (taskflow-app) gets every change too, on its users' next open.
 - **Source:** Claude Code chat, 2026-12-21 (first used for v615).
+- **Update 2026-12-22:** the rule is now also in my global Claude instructions (`~/.claude/CLAUDE.md`, "Taskflow deploys"), so sessions started in other folders follow it. Deploys run in a Terminal tab because the sandbox blocks them.
 - **Status:** Current
 
 ## Someday review picks
