@@ -90,7 +90,7 @@ Source folder: `~/Downloads/benai-mods`
 |---|---|---|---|
 | `handoff` | Writes a careful handoff file in the project folder, then runs checkpoint | Ask "give me a handoff" | Typing `/handoff` runs the mod instead. See [[#Handoff]] |
 | `decision-catalog` | Builds a page to compare options, pick, add notes and copy my answers back | `/decision-catalog` plus a topic | See [[Decision Catalog Skill]] |
-| `taskflow-project` | Plans a project's tasks with me and sends them into Taskflow with their order | `/taskflow-project` | |
+| `taskflow-project` | Plans a project's tasks with me and sends them into Taskflow with their order, and reminds me when to change each task's status | `/taskflow-project` | |
 | `watch-to-obsidian` | Watches a video and saves a note to the vault | Ask to watch or summarize a video | Notes go to [[Watched Videos]] |
 | `sync-taskflow` | Copies my Taskflow data into the published Taskflow page | `/sync-taskflow` | Only works in sessions in the Taskflow folder |
 | `interview-me` | Interviews me one question at a time before work starts | Ask to be interviewed | The app lists it under "My Uploads" |
