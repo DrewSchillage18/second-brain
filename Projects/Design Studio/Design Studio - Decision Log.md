@@ -131,4 +131,12 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Why:** I wanted the box as an option only if it didn't waste tokens. Reading one part costs less than reading the whole picture.
 - **Claude's build choices:** Claude lists the pieces and reads the words; the app measures edges, colors and text size itself, which uses no tokens. Anything cut off at the box's edge stays a picture. A picture alone on the canvas becomes a screen; inside a screen it becomes a group. Blur also reaches the hidden original.
 - **Source:** My pasted picks and test results; `PLAN.md`.
-- **Status:** Current. Live 2026-12-23; waiting for me to confirm.
+- **Status:** Current. Live; confirmed 2026-12-23.
+
+## Deleting projects and moving designs
+- **Date:** 2026-12-23
+- **Decision:** I can delete projects, and move one or several designs between them from the home screen.
+- **Claude's build choices:** Deleting a project keeps its designs and saved styles, and it can be restored from Deleted. Moving a screenshot out of Inbox also keeps it.
+- **Why:** Nothing is lost if I delete a project by mistake.
+- **Source:** My request in chat; `PLAN.md`.
+- **Status:** Current. Live; confirmed 2026-12-23.

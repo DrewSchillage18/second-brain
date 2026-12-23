@@ -3,19 +3,20 @@
 ## Goal
 Remove the guesswork between what I picture and what Claude builds. I design precisely, and Claude (or another AI tool) matches it.
 
-**Status: the editor, handoff (Parts A, B and C), capture, motion, the app icon and the startup animation with my logo are done and live. So are the first three features I ranked: Copy in two clear steps, soft sounds and clickable previews. The fourth, editable captures, is live and waiting for me to confirm it.**
+**Status: the editor, handoff (Parts A, B and C), capture, motion, the app icon and the startup animation with my logo are done and live. So are the first four features I ranked: Copy in two clear steps, soft sounds, clickable previews and editable captures. The fifth, 3D scenes, has a choices page waiting for my picks.**
 
 ## Last reviewed
-2026-12-23, 15:41 CT
+2026-12-23, 16:53 CT
 
 ## Where things are
 - **App (private):** https://claude.ai/artifact/6N5aEWAUkghm1e3ThwgJt3
-- **Code and full plan:** `~/Claude Code/Design Studio` (`PLAN.md`, `app/`, `tests/`). Not a git repository, so there is no version history of the code. `backups/` has a copy of the app from before each big change; the newest is `app-before-editable-captures-2026-12-23`. The live version is `1798060206-8e97`.
+- **Code and full plan:** `~/Claude Code/Design Studio` (`PLAN.md`, `app/`, `tests/`). Not a git repository, so there is no version history of the code. `backups/` has a copy of the app from before each big change; the newest is `app-before-fast-clicks-2026-12-23`. The live version is `1798066311-0abb`.
 - **"What to build next" catalog:** https://claude.ai/artifact/FjsmBxxDmA7Kju7dAhuEUk, code in `catalogs/build-next/`.
 - **Soft sounds catalog:** https://claude.ai/artifact/PEtY3xG9hc9k8zPR3DGv2L, code in `catalogs/sounds/`. The app's sounds are in `app/sounds.js`.
 - **Clickable previews catalog (picked):** https://claude.ai/artifact/FSgWuSgXJUhhHBES1sbE3k, code in `catalogs/previews/`. In the app they are `app/links.js` and `app/preview.js`.
 - **Editable captures choices page (picked):** https://claude.ai/artifact/EUy5DjzUXaqtLX6HcYtBoZ, code in `catalogs/captures/`. In the app it is `app/pieces.js` and the "making a picture editable" part of `app/app.js`.
 - **Editable captures test page:** https://claude.ai/artifact/VtWi2kjGgLuXQCAyWzR5C9, code in `tests/pieces/`. It has the first reader, without the later fixes.
+- **3D scenes choices page (waiting for my picks):** https://claude.ai/artifact/HsqiLBnemkdKat1Df1UBKh (`catalogs/scenes/`). The lag test is in `tests/scenes/`.
 - **Capture test (private, separate app):** https://claude.ai/artifact/SMJpJqUytL7R2zdBGtaRZg, code in `tests/capture/`. Installed on my Mac.
 - **Visual catalog my picks came from:** https://claude.ai/artifact/KUG2bvGeEQC4wU6ttJRUSQ
 - **Motion catalogs:** movements https://claude.ai/artifact/DfD8zPUnyZQ6BrNPT1NEGB and acting it out https://claude.ai/artifact/H6aSfng5ryAe39Zxypq29c
@@ -28,7 +29,8 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - **Part B, precision:** snapping with distance tags, auto layout, exact numbers, saved colors and text styles, components, starter parts (Plain, Taskflow, Taskflow light, Eversite), canvas backgrounds, minimap and hide all panels. Claude tested it on a local copy.
 - **Soft sounds:** Soft tick for a snap, Small bell for saved (at most once a minute), Rising sweep for sent, Two falling notes for undo, at 70% volume. Turn them off on the home screen, in App options. Silent for redo, the second Copy step, and while dictating. I confirmed them live on 2026-12-23.
 - **Clickable previews:** select something, press **Link** (or `K`) and click the screen it opens. **Play**, beside Send, runs the screens in place: R starts again, Esc stops. Each link can be instant, slide or fade, open on top, or go back. Movements play too, and the handoff lists every link. I confirmed them live on 2026-12-23.
-- **Editable captures (live, not yet confirmed by me):** press **Make it editable** on any picture, then choose the whole picture or drag a box over one part. Claude turns it into words, boxes and pictures in place, marks what it wasn't sure of, and a Compare slider shows the original. Tested on a local copy with a stand-in for Claude's reply; my 8 tries on the separate test page used the real Claude.
+- **Editable captures:** press **Make it editable** on any picture, then choose the whole picture or drag a box over one part. Claude turns it into words, boxes and pictures in place, marks what it wasn't sure of, and a Compare slider shows the original. I confirmed it live on 2026-12-23.
+- **Projects on the home screen:** tick designs (Shift ticks everything in between) and use **Move to…** to put them in another project or none. **Edit project**, then **Delete project**, deletes a project but keeps its designs under All; restore it from Deleted. I confirmed both live on 2026-12-23.
 - Library saving to my account is confirmed: my colors, "Circle" component and Plain styles were found there.
 - **Part C, handoff:** notes with draggable pins and reference pictures (Note tool, `N`), dictation, strictness tags (must, preferred, optional, open), and a Send panel that lists unclear items, can send only what changed, and has three ways to send: "Have Claude open it", Copy, or Download (zip). Claude tested it on a local copy with stand-ins for my account, uploads, dictation and downloads. Confirmed in the live app: notes with pins, and "Have Claude open it". Two trial designs arrived complete, fresh Claude chats built them, and I said both look right. A detailed screen, "Taskflow test" (40 objects), also matched, which closed Part C on 2026-12-22.
 - **Capture:** ⌥⇧C, a menu bar icon or the corner-brackets button opens Apple's capture bar. Each screenshot opens at true size, ready to mark up. Captures have an inbox, and blur permanently changes the picture. There's an on/off switch. It works only in the installed Mac app. I confirmed it there on 2026-12-22.
@@ -46,7 +48,10 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - [x] Copy and Download in Send both work. The zip holds `handoff.md` and every picture. Confirmed 2026-12-23.
 - [x] Clickable previews are built from my picks and work in the live app. Confirmed 2026-12-23.
 - [x] Editable captures: choices page made, my picks pasted, built and live. 2026-12-23.
-- [ ] Try **Make it editable** in the live app, including a photo or busy screen, a very large capture and dark mode, and tell Claude if it works. Then both editable captures tasks go to Done in Taskflow. **Pick up here.** (Added 2026-12-23.)
+- [x] **Make it editable** works in the live app, and both editable captures tasks were sent to Taskflow as Done. Confirmed 2026-12-23. I didn't say whether I tried a busy screen, a very large capture or dark mode.
+- [x] Deleting projects and moving several designs work in the live app. Confirmed 2026-12-23.
+- [ ] Pick one per question on the [3D scenes choices page](https://claude.ai/artifact/HsqiLBnemkdKat1Df1UBKh) and paste my answers to Claude. **Pick up here.** (Added 2026-12-23.)
+- [ ] Check that clicking objects in "Taskflow Changes view" feels fast in the installed app. Fixed and live 2026-12-23: about 210 ms down to 13 for a click in Layers, timed on a copy with about 2,600 objects. (Added 2026-12-23.)
 - [ ] Blur can say it failed after it worked, when a saved design has no contents (`imagesIn` in `store.js`). Seen only in Claude's test browser; not fixed. (Added 2026-12-23.)
 - [x] Both clickable previews tasks are off Taskflow's open list, so their change to Done went through. Checked 2026-12-23.
 - [ ] Decide whether to remove the snap sound. "Remove snapping sound" is a Someday task in Taskflow. (Added 2026-12-23.)
@@ -60,7 +65,7 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - [x] Restoring an older version works, and dragging 320 objects feels very smooth. Confirmed 2026-12-23.
 
 ## Next milestone
-Editable captures: I confirm they work live. After that, on my yes and in the order I ranked: 3D scenes (starting with a small lag test), comparing a build with its design, Claude helping inside the app, iPad, then iPhone for looking and notes (no editing). Each is a linked task in Taskflow.
+3D scenes: I paste my picks, then Claude builds only those and measures lag again inside the app (3D alone passed on 2026-12-23). After that, on my yes and in the order I ranked: comparing a build with its design, Claude helping inside the app, iPad, then iPhone for looking and notes (no editing). Each is a linked task in Taskflow.
 
 ## Known limits
 - Copy needs two pastes in Claude Code and ChatGPT: the words, then **2. Copy the picture**. Both tools keep only the words from a joint paste, so the Send panel now walks through the two steps.
