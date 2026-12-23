@@ -32,7 +32,9 @@ Source folder: `~/Downloads/token-saving-mods`. **An update from Ben AI that rep
 - Boxes commands, questions and action sentences at the end of a reply. It finds them by wording, so it can miss some. No tokens per reply.
 - Passed its 2 tests. I confirmed it works in the desktop app on 2026-12-23, on one plain chat reply (a cake recipe).
 
-## Cache Clock (mod 0.4.0)
+## Cache Clock (mod 0.4.2)
+- 0.4.2: demo mode's short timer is no longer saved.
+- 0.4.1: the clock comes back when a chat reloads.
 - Keep warm stays on per chat until `/keepwarm off` or **Stop keeping warm**: my messages no longer stop it, and the 2-hour and 30-ping limits are gone, so it keeps using plan limits.
 - It still stops if Cache Clock is hidden or turned off in `/mods`, or after 3 failed pings. New chats start with it off.
 

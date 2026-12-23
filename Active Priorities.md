@@ -34,6 +34,7 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **Eversite contractor:** find my signed contractor terms and get the commission rules in writing; note where they're kept in [[Contractor Admin]]. (Added 2026-12-07.)
 - [x] **Plugins, skills and mods:** my changes are wrapped up (see [[Claude Code Mod Changes]] and [[Plugins, Mods and Skills]]). (2026-12-22)
 - [ ] **/taskflow-project status reminders:** check them on the next real run: the 🔁 line in each new task, the list in chat and the status colors; also check that Status Colors and Next steps have switches in `/mods`. (Added 2026-12-22.)
+- [ ] **Cache Clock:** after restarting the app, check that the clock comes back when I return to a chat (it needs one reply with 0.4.2 first). (Added 2026-12-23.)
 
 ## Completed
 - [x] **Plugins:** removed the `watch` plugin; `watch-video` is the one I use. (2026-12-22)

@@ -100,3 +100,10 @@
 - **Why:** I first wanted the background to follow light and dark mode. On my iPhone it didn't switch, and Claude found no way for a web app to do that: the iPhone keeps the picture it copied when the app was added. So I chose always dark.
 - **Source:** my catalog answers and Claude Code chat, 2026-12-22.
 - **Status:** Current. Live. Replaces the white book icon, kept as `design/icon-old-book.png`.
+
+## The passcode page stays plain, and its 400 days restart
+- **Date:** 2026-12-23
+- **Decision:** no new look for the passcode page. The 400 days a device is remembered start over each time I open the app online.
+- **Why:** I'll hardly ever see the page. It comes back only on a new device, after website data is cleared, if the passcode changes, or after 400 days without opening the app online.
+- **Source:** Claude Code chat, 2026-12-23.
+- **Status:** Current. Live.
