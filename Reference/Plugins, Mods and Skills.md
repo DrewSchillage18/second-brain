@@ -1,6 +1,6 @@
 # Plugins, Mods and Skills
 
-My guide to everything I can use in Claude. Last updated 2026-12-22. Back to [[Reference]].
+My guide to everything I can use in Claude. Last updated 2026-12-23. Back to [[Reference]].
 
 **Jump to:** [[#Quick finder]] · [[#Mods]] · [[#Plugins]] · [[#Skills]] · [[#Connectors]] · [[#Downloaded but not installed]] · [[#Detailed notes]] · [[#Keeping this note current]]
 
@@ -44,7 +44,7 @@ Source folder: `~/Downloads/token-saving-mods`
 
 | Name                    | What it does                                                                                               | How to use                                                            | Notes                                                                            |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| `cache-clock` ✏️        | Counts down until the chat's cache goes cold; can keep it warm; offers a handoff when a big chat goes cold | `/cacheclock`, `/keepwarm`, `/keepwarm off`, `/cacheclock show`       | 0.4.2. See [[#Keep warm]]                                                        |
+| `cache-clock` ✏️        | Counts down until the chat's cache goes cold; can keep it warm; offers a handoff when a big chat goes cold | `/cacheclock`, `/keepwarm`, `/keepwarm off`, `/cacheclock show`       | 0.4.3. See [[#Keep warm]]                                                        |
 | `handoff` ✏️            | Writes a handoff of the whole chat with progress bars, then copies it or starts a new chat                 | `/handoff`, `/fresh`; offers itself at 250k tokens                    | 0.3.1. See [[#Handoff]]                                                          |
 | `mods` ✏️               | A pane listing every mod, with on/off switches                                                             | `/mods`, or right-click the chat and choose Open Mods                 | 0.4.0. Right-click works while Claude is busy; typed `/mods` waits               |
 | `efficient-browser-use` | Makes browser tasks cheaper by shrinking screenshots or describing them in words                           | Automatic; `/efficient-browser full` lets one full screenshot through |                                                                                  |
