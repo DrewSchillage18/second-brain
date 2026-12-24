@@ -140,3 +140,19 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Why:** Nothing is lost if I delete a project by mistake.
 - **Source:** My request in chat; `PLAN.md`.
 - **Status:** Current. Live; confirmed 2026-12-23.
+
+## Layers button, copy shortcut and link arrows
+- **Date:** 2026-12-23
+- **Decision:** One button collapses and expands all layers, not two. The shortcuts list shows ⌘D to duplicate instead of ⌥ + drag. A Link arrows switch shows every link's arrow. It was in Canvas options, and moved to the Link section of the right panel later the same day at my request.
+- **Claude's build choices:** The layers button collapses if any layer is open, otherwise it expands. Link arrows starts off. Auto-scroll covers dragging objects and selection boxes, not resizing, drawing or 3D scenes. Selecting an object with Library open doesn't switch tabs.
+- **Why:** ⌥ + drag sends to Claude in the live app, so listing it as Copy was misleading.
+- **Source:** My requests in chat; `PLAN.md`.
+- **Status:** Current. Live; not yet confirmed by me.
+
+## Resizable panels and the full shortcuts list
+- **Date:** 2026-12-23
+- **Decision:** I can drag the edges of the panels. With nothing selected, the right panel lists every key, command and shortcut. Earlier versions folds. Dragging a layer scrolls the left panel.
+- **Claude's build choices:** Double-clicking an edge resets it. The right panel's old width is its narrowest, and the canvas always keeps room for its toolbar, so nothing is cut off. Earlier versions starts closed and sits above the shortcuts. ⌥ + drag to copy is left out of the list. New shortcuts must be added to `KEYS` in `app/app.js`.
+- **Why:** The longer shortcuts list would have pushed Earlier versions far down the panel. ⌥ + drag sends to Claude in the live app.
+- **Source:** My requests in chat; `PLAN.md`.
+- **Status:** Current. Live; not yet confirmed by me.
