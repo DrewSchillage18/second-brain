@@ -3,10 +3,10 @@
 ## Goal
 Remove the guesswork between what I picture and what Claude builds. I design precisely, and Claude (or another AI tool) matches it.
 
-**Status: the editor, handoff (Parts A, B and C), capture, motion, the app icon and the startup animation with my logo are done and live. So are the first six features I ranked: Copy in two clear steps, soft sounds, clickable previews, editable captures, 3D scenes, and comparing a build with its design. I haven't confirmed Compare in the live app yet.**
+**Status: the editor, handoff (Parts A, B and C), capture, motion, the app icon and the startup animation with my logo are done and live. So are the first six features I ranked: Copy in two clear steps, soft sounds, clickable previews, editable captures, 3D scenes, and comparing a build with its design. Next is Claude inside the app, which waits for my picks.**
 
 ## Last reviewed
-2026-12-23, 21:22 CT
+2026-12-24, 00:27 CT
 
 ## Where things are
 - **App (private):** https://claude.ai/artifact/6N5aEWAUkghm1e3ThwgJt3
@@ -16,7 +16,9 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - **Clickable previews catalog (picked):** https://claude.ai/artifact/FSgWuSgXJUhhHBES1sbE3k, code in `catalogs/previews/`. In the app they are `app/links.js` and `app/preview.js`.
 - **Editable captures choices page (picked):** https://claude.ai/artifact/EUy5DjzUXaqtLX6HcYtBoZ, code in `catalogs/captures/`. In the app it is `app/pieces.js` and the "making a picture editable" part of `app/app.js`.
 - **Editable captures test page:** https://claude.ai/artifact/VtWi2kjGgLuXQCAyWzR5C9, code in `tests/pieces/`. It has the first reader, without the later fixes.
-- **3D scenes choices page (waiting for my picks):** https://claude.ai/artifact/HsqiLBnemkdKat1Df1UBKh (`catalogs/scenes/`). The lag test is in `tests/scenes/`.
+- **3D scenes choices page (my picks are built):** https://claude.ai/artifact/HsqiLBnemkdKat1Df1UBKh (`catalogs/scenes/`). The lag test is in `tests/scenes/`.
+- **Compare choices page (my picks are built):** https://claude.ai/artifact/XGkPHknxV1F79fvVdSrcu9 (`catalogs/compare/`). The code is in `app/compare.js` and `app/comparing.js`.
+- **Claude inside the app choices page (waiting for my picks):** https://claude.ai/artifact/H6G9DMd43WvKKb6z7trtoa (`catalogs/claude-inside/`).
 - **Capture test (private, separate app):** https://claude.ai/artifact/SMJpJqUytL7R2zdBGtaRZg, code in `tests/capture/`. Installed on my Mac.
 - **Visual catalog my picks came from:** https://claude.ai/artifact/KUG2bvGeEQC4wU6ttJRUSQ
 - **Motion catalogs:** movements https://claude.ai/artifact/DfD8zPUnyZQ6BrNPT1NEGB and acting it out https://claude.ai/artifact/H6aSfng5ryAe39Zxypq29c
@@ -30,6 +32,8 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - **Soft sounds:** Soft tick for a snap, Small bell for saved (at most once a minute), Rising sweep for sent, Two falling notes for undo, at 70% volume. Turn them off on the home screen, in App options. Silent for redo, the second Copy step, and while dictating. I confirmed them live on 2026-12-23.
 - **Clickable previews:** select something, press **Link** (or `K`) and click the screen it opens. **Play**, beside Send, runs the screens in place: R starts again, Esc stops. Each link can be instant, slide or fade, open on top, or go back. Movements play too, and the handoff lists every link. I confirmed them live on 2026-12-23.
 - **Editable captures:** press **Make it editable** on any picture, then choose the whole picture or drag a box over one part. Claude turns it into words, boxes and pictures in place, marks what it wasn't sure of, and a Compare slider shows the original. I confirmed it live on 2026-12-23.
+- **3D scenes:** press D to draw one, then fill it with screens, shapes, 3D words or .glb files, and set the view and light. Claude gets a picture, numbers and working code. 3D files stay on this Mac. I confirmed them live on 2026-12-23.
+- **Compare:** beside Play. Add a screenshot of what Claude built, and the app lists what's wrong, with a slider and hold `F` to flip. Then **Copy fixes** or **Add as notes on my design**. I confirmed it live on 2026-12-24.
 - **Projects on the home screen:** tick designs (Shift ticks everything in between) and use **Move to…** to put them in another project or none. **Edit project**, then **Delete project**, deletes a project but keeps its designs under All; restore it from Deleted. I confirmed both live on 2026-12-23.
 - **Layers and canvas (2026-12-23, live, not yet confirmed by me):** one button collapses or expands all layers; selecting an object opens its groups in Layers and scrolls to its row; dragging objects or a selection box to an edge scrolls the canvas; **Link arrows** in the right panel's Link section shows every link's arrow. Use ⌘D to copy: ⌥ + drag sends to Claude in the live app.
 - **Panels (2026-12-23, live, not yet confirmed by me):** drag the inner edge of the left, right or Send panel to resize it, and double-click the edge to reset. With nothing selected, the right panel lists every key and gesture, with a folding Earlier versions section above. Dragging a layer near the top or bottom of the left panel scrolls the list.
@@ -54,7 +58,9 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - [x] **Make it editable** works in the live app, and both editable captures tasks were sent to Taskflow as Done. Confirmed 2026-12-23. I didn't say whether I tried a busy screen, a very large capture or dark mode.
 - [x] Deleting projects and moving several designs work in the live app. Confirmed 2026-12-23.
 - [x] Pick one per question on the [3D scenes choices page](https://claude.ai/artifact/HsqiLBnemkdKat1Df1UBKh) and paste my answers to Claude. Built from my picks and confirmed live, per `PLAN.md`. (Added and done 2026-12-23.)
-- [ ] Confirm Compare works in the live app. **Pick up here.** Built from my picks and live; details in `PLAN.md`. (Added 2026-12-23.)
+- [x] Confirm Compare works in the live app. (Added 2026-12-23, done 2026-12-24.)
+- [ ] Pick on the [Claude inside the app choices page](https://claude.ai/artifact/H6G9DMd43WvKKb6z7trtoa) and paste my answers to Claude. **Pick up here.** Claude tests speed and accuracy first, then builds. (Added 2026-12-24.)
+- [ ] Try Compare on a real build by Claude, and capture a screenshot from inside it. Neither is tested. (Added 2026-12-24.)
 - [ ] Check that clicking objects in "Taskflow Changes view" feels fast in the installed app. Fixed and live 2026-12-23: about 210 ms down to 13 for a click in Layers, timed on a copy with about 2,600 objects. (Added 2026-12-23.)
 - [ ] Confirm in the live app: the collapse and expand button, auto-scroll while dragging (speed, and in a big design), the Link arrows switch (now in the Link section), and selection showing in Layers. (Added 2026-12-23.)
 - [ ] Confirm in the live app: dragging panel edges, the full shortcuts list, folding Earlier versions, and the left panel scrolling while I drag a layer (is the speed right?). (Added 2026-12-23.)
@@ -73,9 +79,10 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - [x] Restoring an older version works, and dragging 320 objects feels very smooth. Confirmed 2026-12-23.
 
 ## Next milestone
-I confirm Compare and the newest panel, Layers and text box changes in the live app. After that, on my yes and in the order I ranked: Claude helping inside the app, iPad, then iPhone for looking and notes (no editing). Each is a linked task in Taskflow.
+I make my picks for Claude inside the app, and Claude builds it. I also confirm the newest panel, Layers and text box changes in the live app. After that, on my yes and in the order I ranked: iPad, then iPhone for looking and notes (no editing). Each is a linked task in Taskflow.
 
 ## Known limits
+- Compare doesn't notice a missing shadow and can't read words, only that they look different. It needs a screenshot of the whole screen in the design's proportions.
 - Copy needs two pastes in Claude Code and ChatGPT: the words, then **2. Copy the picture**. Both tools keep only the words from a joint paste, so the Send panel now walks through the two steps.
 - In a clickable preview, links can't be followed with the keyboard alone, and typing into fields isn't included.
 - Dictation works in a Chrome-type browser or the main Claude window, not in the installed app's own window.

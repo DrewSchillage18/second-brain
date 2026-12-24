@@ -164,3 +164,16 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Why:** Nested text took a double-click per group, editing began with every word selected, so one key could wipe them, and dragging a corner locked the height, so longer text spilled out.
 - **Source:** My request in chat; `PLAN.md`.
 - **Status:** Current. Live; not yet confirmed by me.
+
+## How 3D scenes work
+- **Date:** 2026-12-23
+- **Decision:** A box on the canvas holds screens, solid shapes, 3D files, a phone body and 3D words. Everything can be dragged, with View buttons, snapping in depth and a slow turn in Play. Ready-made light plus a sun I drag, and shiny and glass surfaces. Claude gets a picture, numbers and working code. 3D files stay on this Mac.
+- **Source:** My picks on the 3D scenes choices page, and my answer in chat; `PLAN.md`.
+- **Status:** Current. Live and confirmed by me on 2026-12-23.
+
+## How comparing a build works
+- **Date:** 2026-12-23
+- **Decision:** I add a screenshot, or several at once, and can check only one part. A slider and hold to flip show the difference. The app checks each object in my design, and I can mark a mistake as fine. Fixes go out as a list I tick or as notes on my design. Rounds are kept, and I can keep Claude's version.
+- **Not wanted:** every other option on the page.
+- **Source:** My picks on the Compare choices page; `PLAN.md`.
+- **Status:** Current. Live and confirmed by me on 2026-12-24.

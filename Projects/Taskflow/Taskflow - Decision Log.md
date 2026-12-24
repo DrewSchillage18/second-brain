@@ -541,3 +541,15 @@
 - **Why:** the first version (v631) had fixed colors and didn't fit in with the other icons. `#1C2A36` is the color of Lead Deck's top bar.
 - **Source:** Claude Code chat, 2026-12-23.
 - **Status:** Current
+
+## Workshop: one place to send changes and questions to Claude
+- **Decision:** Workshop (v639) is a side menu view on my copy only, built from my catalog picks (the first option on questions 1 to 15) and not from Design Studio. Changes and questions stay apart from each other and from tasks. One session does a whole batch, good changes go live even if one fails, and unclear ones come back to Holding with a question. Finished entries are deleted after 90 days.
+- **Why:** I want to stop matching Claude's report to each line and copying lines between sections. Other people shouldn't be able to send changes to an AI.
+- **Source:** Claude Code chat, 2026-12-23 (catalog `Taskflow/design/changes-view-catalog.html`).
+- **Status:** Current
+
+## Claude runs on the Mac skip connectors
+- **Decision:** Delegate and Workshop runs don't load my connectors.
+- **Why:** loading them made one tiny question re-read about 1,025,000 tokens instead of 27,000, and those runs couldn't use them anyway.
+- **Source:** Claude Code chat, 2026-12-23.
+- **Status:** Current
