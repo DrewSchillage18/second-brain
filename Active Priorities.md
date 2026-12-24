@@ -32,11 +32,11 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **Eversite sales materials:** get Patrick's tracker contents and the complete training library, and add what matters to [[Sales Playbook]]. (Added 2026-12-07.)
 - [ ] **Token-saving mods:** decide whether to keep `model-router` (it picks subagent models and may override the Sonnet setting in `~/.claude/settings.json`). Check each mod's code before installing more. (Added 2026-12-16.)
 - [ ] **Eversite contractor:** find my signed contractor terms and get the commission rules in writing; note where they're kept in [[Contractor Admin]]. (Added 2026-12-07.)
-- [x] **Plugins, skills and mods:** my changes are wrapped up (see [[Claude Code Mod Changes]] and [[Plugins, Mods and Skills]]). (2026-12-22)
 - [ ] **/taskflow-project status reminders:** check them on the next real run: the 🔁 line in each new task, the list in chat and the status colors; also check that Status Colors and Next steps have switches in `/mods`. (Added 2026-12-22.)
 - [ ] **Cache Clock:** after restarting the app, check that the clock comes back when I return to a chat (it needs one reply with 0.4.2 first). (Added 2026-12-23.)
 
 ## Completed
+- [x] **Plugins, skills and mods:** my changes are wrapped up (see [[Claude Code Mod Changes]] and [[Plugins, Mods and Skills]]). (2026-12-22)
 - [x] **Plugins:** removed the `watch` plugin; `watch-video` is the one I use. (2026-12-22)
 - [x] **Vault:** Quit and reopen Obsidian, then confirm today's daily note opens automatically. (2026-12-14)
 - [x] **Notion:** delete the empty free workspace or account when I'm ready. Nothing needs to move and nothing is being billed. (2026-12-04.)
