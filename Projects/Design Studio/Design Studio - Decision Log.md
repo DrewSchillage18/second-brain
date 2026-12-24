@@ -156,3 +156,11 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Why:** The longer shortcuts list would have pushed Earlier versions far down the panel. ⌥ + drag sends to Claude in the live app.
 - **Source:** My requests in chat; `PLAN.md`.
 - **Status:** Current. Live; not yet confirmed by me.
+
+## Easier text boxes
+- **Date:** 2026-12-23
+- **Decision:** Make text boxes easier to change.
+- **Claude's build choices:** One double-click edits text at any group depth, with the cursor where I clicked. The words can also be changed under Lettering. A text box's height follows its words when I drag a side or corner; the top and bottom handles, or ⇧, still set the height.
+- **Why:** Nested text took a double-click per group, editing began with every word selected, so one key could wipe them, and dragging a corner locked the height, so longer text spilled out.
+- **Source:** My request in chat; `PLAN.md`.
+- **Status:** Current. Live; not yet confirmed by me.

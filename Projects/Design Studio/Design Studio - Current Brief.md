@@ -6,11 +6,11 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 **Status: the editor, handoff (Parts A, B and C), capture, motion, the app icon and the startup animation with my logo are done and live. So are the first six features I ranked: Copy in two clear steps, soft sounds, clickable previews, editable captures, 3D scenes, and comparing a build with its design. I haven't confirmed Compare in the live app yet.**
 
 ## Last reviewed
-2026-12-23, 20:14 CT
+2026-12-23, 21:22 CT
 
 ## Where things are
 - **App (private):** https://claude.ai/artifact/6N5aEWAUkghm1e3ThwgJt3
-- **Code and full plan:** `~/Claude Code/Design Studio` (`PLAN.md`, `app/`, `tests/`). Not a git repository, so there is no version history of the code. `backups/` has a copy of the app from before each big change; the newest is `app-before-all-shortcuts-2026-12-23`. The live version is `1798077482-c36b`.
+- **Code and full plan:** `~/Claude Code/Design Studio` (`PLAN.md`, `app/`, `tests/`). Not a git repository, so there is no version history of the code. `backups/` has a copy of the app from before each big change; the newest is `app-before-easier-text-2026-12-23`. The live version is `1798080381-2eb2`.
 - **"What to build next" catalog:** https://claude.ai/artifact/FjsmBxxDmA7Kju7dAhuEUk, code in `catalogs/build-next/`.
 - **Soft sounds catalog:** https://claude.ai/artifact/PEtY3xG9hc9k8zPR3DGv2L, code in `catalogs/sounds/`. The app's sounds are in `app/sounds.js`.
 - **Clickable previews catalog (picked):** https://claude.ai/artifact/FSgWuSgXJUhhHBES1sbE3k, code in `catalogs/previews/`. In the app they are `app/links.js` and `app/preview.js`.
@@ -33,6 +33,7 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - **Projects on the home screen:** tick designs (Shift ticks everything in between) and use **Move to…** to put them in another project or none. **Edit project**, then **Delete project**, deletes a project but keeps its designs under All; restore it from Deleted. I confirmed both live on 2026-12-23.
 - **Layers and canvas (2026-12-23, live, not yet confirmed by me):** one button collapses or expands all layers; selecting an object opens its groups in Layers and scrolls to its row; dragging objects or a selection box to an edge scrolls the canvas; **Link arrows** in the right panel's Link section shows every link's arrow. Use ⌘D to copy: ⌥ + drag sends to Claude in the live app.
 - **Panels (2026-12-23, live, not yet confirmed by me):** drag the inner edge of the left, right or Send panel to resize it, and double-click the edge to reset. With nothing selected, the right panel lists every key and gesture, with a folding Earlier versions section above. Dragging a layer near the top or bottom of the left panel scrolls the list.
+- **Text boxes (2026-12-23, live, not yet confirmed by me):** double-click any text to edit it where I click, even inside groups; or press T and click it; or change the words under Lettering. Dragging a side or corner sets the width and the height follows the words. Dragging the top or bottom sets the height.
 - Library saving to my account is confirmed: my colors, "Circle" component and Plain styles were found there.
 - **Part C, handoff:** notes with draggable pins and reference pictures (Note tool, `N`), dictation, strictness tags (must, preferred, optional, open), and a Send panel that lists unclear items, can send only what changed, and has three ways to send: "Have Claude open it", Copy, or Download (zip). Claude tested it on a local copy with stand-ins for my account, uploads, dictation and downloads. Confirmed in the live app: notes with pins, and "Have Claude open it". Two trial designs arrived complete, fresh Claude chats built them, and I said both look right. A detailed screen, "Taskflow test" (40 objects), also matched, which closed Part C on 2026-12-22.
 - **Capture:** ⌥⇧C, a menu bar icon or the corner-brackets button opens Apple's capture bar. Each screenshot opens at true size, ready to mark up. Captures have an inbox, and blur permanently changes the picture. There's an on/off switch. It works only in the installed Mac app. I confirmed it there on 2026-12-22.
@@ -57,6 +58,8 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - [ ] Check that clicking objects in "Taskflow Changes view" feels fast in the installed app. Fixed and live 2026-12-23: about 210 ms down to 13 for a click in Layers, timed on a copy with about 2,600 objects. (Added 2026-12-23.)
 - [ ] Confirm in the live app: the collapse and expand button, auto-scroll while dragging (speed, and in a big design), the Link arrows switch (now in the Link section), and selection showing in Layers. (Added 2026-12-23.)
 - [ ] Confirm in the live app: dragging panel edges, the full shortcuts list, folding Earlier versions, and the left panel scrolling while I drag a layer (is the speed right?). (Added 2026-12-23.)
+- [ ] Confirm in the live app: editing text with one double-click, the words box under Lettering, and dragging a text box's corner. Claude didn't test rotated text, text in rows and columns, or the After view. (Added 2026-12-23.)
+- [ ] Decide whether I want a tool that adds blank columns or rows in one step, where I choose how many. Claude offered it; for now, draw boxes, select them and press ⇧A. (Added 2026-12-23.)
 - [ ] Blur can say it failed after it worked, when a saved design has no contents (`imagesIn` in `store.js`). Seen only in Claude's test browser; not fixed. (Added 2026-12-23.)
 - [x] Both clickable previews tasks are off Taskflow's open list, so their change to Done went through. Checked 2026-12-23.
 - [ ] Decide whether to remove the snap sound. "Remove snapping sound" is a Someday task in Taskflow. (Added 2026-12-23.)
@@ -70,7 +73,7 @@ Remove the guesswork between what I picture and what Claude builds. I design pre
 - [x] Restoring an older version works, and dragging 320 objects feels very smooth. Confirmed 2026-12-23.
 
 ## Next milestone
-I confirm Compare and the newest panel and Layers changes in the live app. After that, on my yes and in the order I ranked: Claude helping inside the app, iPad, then iPhone for looking and notes (no editing). Each is a linked task in Taskflow.
+I confirm Compare and the newest panel, Layers and text box changes in the live app. After that, on my yes and in the order I ranked: Claude helping inside the app, iPad, then iPhone for looking and notes (no editing). Each is a linked task in Taskflow.
 
 ## Known limits
 - Copy needs two pastes in Claude Code and ChatGPT: the words, then **2. Copy the picture**. Both tools keep only the words from a joint paste, so the Send panel now walks through the two steps.
