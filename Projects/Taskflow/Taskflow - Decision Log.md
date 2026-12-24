@@ -546,6 +546,12 @@
 - **Decision:** Workshop (v639) is a side menu view on my copy only, built from my catalog picks (the first option on questions 1 to 15) and not from Design Studio. Changes and questions stay apart from each other and from tasks. One session does a whole batch, good changes go live even if one fails, and unclear ones come back to Holding with a question. Finished entries are deleted after 90 days.
 - **Why:** I want to stop matching Claude's report to each line and copying lines between sections. Other people shouldn't be able to send changes to an AI.
 - **Source:** Claude Code chat, 2026-12-23 (catalog `Taskflow/design/changes-view-catalog.html`).
+- **Status:** Current, except the look: see the next entry.
+
+## Workshop's look follows my Design Studio handoff
+- **Decision:** Workshop's look (v641) follows my Design Studio handoff "Taskflow Changes view". This replaces "not from Design Studio" in the entry above; what Workshop does stays the same. Where the handoff showed several options, Claude used my saved catalog picks: versions beside the title, and two separate buttons for Finished and History.
+- **Why:** I sent the handoff and asked Claude to build from it.
+- **Source:** Claude Code chat, 2026-12-24.
 - **Status:** Current
 
 ## Claude runs on the Mac skip connectors
