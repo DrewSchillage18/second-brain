@@ -554,6 +554,12 @@
 - **Source:** Claude Code chat, 2026-12-24.
 - **Status:** Current
 
+## "New version ready" button
+- **Decision:** Taskflow shows a "New version ready" button in the top bar ("Update" on the phone) when a newer version is live. One tap saves and reloads. Both sites have it (v642).
+- **Why:** Workshop batches go live by themselves, so an open window could stay on an old version without my knowing.
+- **Source:** Claude Code chat, 2026-12-24.
+- **Status:** Current
+
 ## Claude runs on the Mac skip connectors
 - **Decision:** Delegate and Workshop runs don't load my connectors.
 - **Why:** loading them made one tiny question re-read about 1,025,000 tokens instead of 27,000, and those runs couldn't use them anyway.
