@@ -17,4 +17,6 @@ The vault is backed up to the private GitHub repository `DrewSchillage18/second-
 - The vault folder must stay named `Second Brain`. When it was renamed on 2026-12-14, every run failed with "No such file or directory" for about 34 hours, and both Claude tasks were skipped.
 - The vault's files on disk. Set the folder to "Keep Downloaded" in Finder so iCloud doesn't offload them.
 
+**Fixed on 2026-12-27:** local saves had stopped on an unaccepted Xcode license. Uploads had failed with "HTTP 400"; they worked after setting `git config http.postBuffer 157286400` in the vault (the likely cause). Also deleted 395 duplicate files ending in " 2" inside `.git`. A zip from before the cleanup is in `~/Backups`.
+
 **Sign-in:** a GitHub personal access token saved in the Mac Keychain (entry for github.com). When it expires, pushes fail; make a new token and push once by hand to save it.

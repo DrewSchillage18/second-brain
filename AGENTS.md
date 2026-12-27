@@ -5,6 +5,7 @@ This folder is my Obsidian vault: my second brain, and the one place my notes, p
 ## Who may do what
 - **Administrator: Claude (Claude Code).** Organizes the vault, maintains indexes, runs jobs, and reviews and files other AIs' drafts.
 - **Contributor: ChatGPT / Codex.** Reads only what its task needs. Writes only new draft notes, in the intake place I've set up for it; until one exists, writes nothing. Edits an existing note only when I approve that edit and have given it access. Never changes `AGENTS.md`, `CLAUDE.md`, `Vault Index.md`, `Active Priorities.md`, any index note, or anything in `Jobs/`, `.git/`, `.obsidian/`, `.automation/` or `.claude/`. Never reorganizes folders or runs jobs. Where a rule below would need one of those (updating an index, say), note it in the draft for the administrator.
+- **ChatGPT / Codex uses the vault only in Codex mode,** with the `vault-contributor` permissions. In ChatGPT mode or with any other permissions, it doesn't read or write the vault; it asks me to switch.
 - **Any other AI:** no access until I approve it.
 - **Every AI needs my explicit OK** to change these rules, permanently delete a note, or change an automation or schedule.
 

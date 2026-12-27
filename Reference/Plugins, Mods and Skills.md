@@ -73,7 +73,7 @@ Source folder: `~/Downloads/benai-mods`
 | `plugin-authoring` | Lets Claude build and check new mods | Ask for a new mod | |
 
 ---
-
+ 
 ## Plugins
 | Name | From | What it does | How to use | Notes |
 |---|---|---|---|---|
@@ -235,6 +235,11 @@ The mod and the skill share a template and both checkpoint, but their instructio
 
 ### Other changes I made
 See [[Claude Code Mod Changes]] for what an update would undo.
+
+---
+
+## ChatGPT on this Mac (changed 2026-12-27)
+Turned off for the vault pilot: ChatGPT's browser, computer use (both plugins) and Node tool. All local Codex work now runs under the `vault-contributor` permission profile. To undo, copy `config.toml.before-vault-pilot` over `config.toml` and `AGENTS.md.before-vault-pilot` over `AGENTS.md`, both in `~/.codex`.
 
 ---
 

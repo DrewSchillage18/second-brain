@@ -17,7 +17,8 @@ The starting point for all open work. Each open item is written down in exactly 
 - **[[My Cross]]:** open items are in [[My Cross - Current Brief]] under "What still needs work" and "Next milestone".
 
 ## Open
-- [ ] **Vault backup is failing:** nothing has reached GitHub since 2026-12-22 00:34 ("HTTP 400" upload error, cause not found), and local saves stopped on 2026-12-24 at 15:00. I accepted the Xcode license on 2026-12-27, which was stopping local saves; check that the next hourly run saves. Then have Claude fix the upload error. The log is `/tmp/vault-backup.log`. See [[Vault Backup]]. (Added 2026-12-25.)
+- [ ] **ChatGPT vault pilot:** on 2026-12-27 a Codex-mode test passed (read the rules, saved a draft in `~/Vault Intake`, was blocked from the canary file and `Inbox`). Still open: the `artifact_session` JavaScript tool is untested, ChatGPT-mode chats don't apply the limits and can read the whole vault, and the draft import, sync and rollback checks. The two-week pilot hasn't started. See [[Second Brain Multi-AI Handoff 2026-12-27]]. (Added 2026-12-27.)
+- [ ] **Vault, second backup:** set up a Time Machine drive; GitHub and one zip in `~/Backups` are the only copies outside iCloud. (Added 2026-12-27.)
 - [ ] **Claude setup detox:** tick what I want on the [checklist page](https://claude.ai/artifact/LWttMxZgVpr6mr8F29Vu9a), press Begin optimizing, then type "go" in the detox chat. Nothing has changed yet. (Added 2026-12-25.)
 - [ ] **Vault, iPhone:** open the phone-only "Second Brain" vault (the one without "(iCloud)"), copy any notes that exist only there into Second Brain (iCloud), then delete it. (Added 2026-12-14.)
 - [ ] **Vault, Finder:** right-click iCloud Drive → Obsidian → Second Brain and choose "Keep Downloaded", so iCloud can't offload files the backup and Claude tasks need. (Added 2026-12-14.)
@@ -38,6 +39,7 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **Cache Clock:** after restarting the app, check that the clock comes back when I return to a chat (it needs one reply with 0.4.3 first). Also type `/clear`, send a message, and check that the clock shows and `/keepwarm` works. The clock should also say 1 hour again, now that the Xcode license is accepted; keep warm is safe to use once it does. (Added 2026-12-23.)
 
 ## Completed
+- [x] **Vault backup fixed:** GitHub matches the vault again and the 3:48 PM hourly run saved and uploaded. See [[Vault Backup]]. (2026-12-27)
 - [x] **Plugins, skills and mods:** my changes are wrapped up (see [[Claude Code Mod Changes]] and [[Plugins, Mods and Skills]]). (2026-12-22)
 - [x] **Plugins:** removed the `watch` plugin; `watch-video` is the one I use. (2026-12-22)
 - [x] **Vault:** Quit and reopen Obsidian, then confirm today's daily note opens automatically. (2026-12-14)
