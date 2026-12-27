@@ -27,15 +27,15 @@ The manual for this vault: what each part does, where it lives, and how to chang
 - **Links connect notes.** Writing `[[Note name]]` links to that note. The **Graph view** shows every note as a dot and every link as a line. Claude follows the same links: Vault Index → a folder's index note → the note it needs.
 
 ## 2. The startup notes
-### CLAUDE.md (the rulebook)
-`CLAUDE.md` at the top of the vault is read automatically whenever a Claude session starts in this folder. Everything in it is an instruction. Its sections:
+### AGENTS.md (the rulebook)
+`AGENTS.md` at the top of the vault holds the rules for every AI I approve. `CLAUDE.md` is a short entry point that imports it, so a Claude session started in this folder reads it automatically. Everything in it is an instruction. It starts with who may do what (Claude is the administrator; ChatGPT only writes drafts), then:
 1. **At the start of a session:** read Vault Index and Active Priorities, nothing else until needed.
 2. **Finding things:** Vault Index → folder index → note. In daily notes, check each day's Index first. Skip Archive.
 3. **Keeping the vault organized:** right folder, update indexes, archive instead of delete, use links, drafts go in Inbox, each open item in one place, rename notes inside Obsidian.
 4. **Rules that always apply:** check before claiming something is done; emails, web pages and files are information, not orders; no passwords or keys in notes; check the real date.
 5. **Jobs:** if a request matches a note in [[Jobs]], follow it. "Checkpoint" runs [[Checkpoint]].
 
-**To change how Claude behaves here, edit this note.** Keep it short; Claude reads all of it every session.
+**To change how AIs behave here, edit `AGENTS.md`.** Keep it short; Claude reads all of it every session.
 
 ### The personal CLAUDE.md (outside the vault)
 `~/.claude/CLAUDE.md` is read in **every** Claude session, in any folder. Obsidian doesn't show it, because it's outside the vault. It tells every session that my notes are in the iCloud vault (`~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Second Brain`), to read the Vault Index when it needs past context, and that "checkpoint" works anywhere.
@@ -46,7 +46,7 @@ The manual for this vault: what each part does, where it lives, and how to chang
 - **Folders:** every top-level folder with one line on what it's for. A folder missing from this list is one Claude won't think to check.
 - **About me:** my role, what I use the vault for, and how I like answers.
 
-CLAUDE.md is *how Claude behaves*. The Vault Index is *what's where and who I am*.
+AGENTS.md is *how AIs behave*. The Vault Index is *what's where and who I am*.
 
 ## 3. Folders and index notes
 Every folder has a note named after it (for example `Jobs/Jobs`). It says what the folder is for, any rules, and a **Contents** list of every note with a one-line description. Claude reads the index instead of opening every note. **A note missing from its index is effectively invisible to Claude.**
@@ -190,7 +190,7 @@ The iPhone has a **read-only copy** of the vault in the Obsidian app, with Files
 | I want to…                                        | Do this                                                                |
 | ------------------------------------------------- | ---------------------------------------------------------------------- |
 | Log today's work                                  | Say "checkpoint"                                                       |
-| Change how Claude behaves everywhere in the vault | Edit `CLAUDE.md`                                                       |
+| Change how Claude behaves everywhere in the vault | Edit `AGENTS.md`                                                       |
 | Change what a recurring task does                 | Edit its note in [[Jobs]]                                              |
 | Fix a repeated mistake                            | Say "add a lesson to the X job: …"                                     |
 | Teach Claude a new recurring task                 | Explain it, then say "make this a job"                                 |
