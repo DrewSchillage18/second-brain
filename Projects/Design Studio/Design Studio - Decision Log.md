@@ -19,7 +19,7 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Date:** 2026-12-21
 - **Decision:** Graphite, dark by default with a light switch, blue `#2F7DE1`, Inter, layers left, settings right, tools at the bottom center, dots by default (grid and plain also available).
 - **Source:** My visual catalog picks.
-- **Status:** Current
+- **Status:** Partly replaced on 2026-12-25 by "Premium look" below: the material, where blue is used and the home screen. The rest still holds.
 
 ## Real web elements, no canvas library
 - **Date:** 2026-12-21
@@ -132,6 +132,7 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Claude's build choices:** Claude lists the pieces and reads the words; the app measures edges, colors and text size itself, which uses no tokens. Anything cut off at the box's edge stays a picture. A picture alone on the canvas becomes a screen; inside a screen it becomes a group. Blur also reaches the hidden original.
 - **Source:** My pasted picks and test results; `PLAN.md`.
 - **Status:** Current. Live; confirmed 2026-12-23.
+- **Added 2026-12-25:** I asked for editable pieces to drag over anything. Claude's build choices: a moved piece leaves its small screen and goes on top of what it's moved over, words on a button stay on the button, and a whole picture made editable stays a normal screen. Live as `1798182715-4bcc`, not yet confirmed by me.
 
 ## Deleting projects and moving designs
 - **Date:** 2026-12-23
@@ -184,4 +185,42 @@ Full details are in `~/Claude Code/Design Studio/PLAN.md`.
 - **Not wanted:** every other option on the page, including using only my saved colors and text styles.
 - **Claude's build choices:** The app does the measuring for lining up and spacing. Only objects I tagged Must-have myself, and what's inside them, are protected; the project's default setting doesn't count, because it would block almost everything. Locked and hidden objects are off limits too. If a row or column makes neighbors shift, the app says so; a change that would move a Must-have is left out. Claude can't delete anything. One request covers up to 250 selected objects and works only in Before. The last five requests stay on the device I made them on. While Claude works or a change is showing, I can only move around and zoom. A kept change is one undo step.
 - **Source:** My picks on the Claude inside the app choices page; `PLAN.md`.
-- **Status:** Current. Built and live 2026-12-24, after real Claude got 12 of 12 test requests right. Not yet confirmed by me.
+- **Status:** Current. Built and live 2026-12-24, after real Claude got 12 of 12 test requests right. I confirmed it the same day.
+
+## How the iPad version works
+- **Date:** 2026-12-24
+- **Decision:** One panel that switches, with a swap-sides setting and a hide-everything button. Fingers do everything until a Pencil touches the screen; then the Pencil edits and one finger moves the canvas. Numbers show clear of my finger. A small bar by what I picked, a touch-and-hold menu and nudge arrows replace the keyboard. Play, Ask Claude, movement, Send, Compare and 3D scenes all work by touch.
+- **Not wanted:** a two-finger tap to undo, and a corner button to hold. Without that button, I pick several things by dragging a box.
+- **Source:** My picks on the iPad choices page; `PLAN.md`.
+- **Status:** Current. Built and live 2026-12-24, tested only with made-up touches.
+
+## Leave the iPad version ready, and don't host the app outside Claude
+- **Date:** 2026-12-24
+- **Decision:** I keep using Design Studio on my Mac. The iPad version stays ready for a newer iPad.
+- **Why:** My iPad (7th generation) stops at iPadOS 18, and Claude's site needs 26.2. Hosting it elsewhere would mean rebuilding saving, syncing and signing in, plus a paid API key for Ask Claude, for one older iPad.
+- **Status:** Current
+
+## iPhone version: whole canvas, Add note first, and all five extras
+- **Date:** 2026-12-25
+- **Decision:** A2 the whole canvas. B2 press Add note first, plus change or delete my notes and add a photo. C1 Play, C2 all notes in one list, C3 ask Claude for an opinion, C4 Send, C5 sizes and colors.
+- **Not picked, so not built:** open where I left off.
+- **How it's built:** the phone saves one note at a time and never a whole design, so nothing touched there can change one. Notes join a design that changed elsewhere instead of making a second copy. The message in Send stays on the phone.
+- **Added by Claude:** tapping a note's pin opens it, and for a group the note box offers the item inside it.
+- **Source:** My picks on the iPhone choices page; `PLAN.md`.
+- **Status:** Current. Built and live 2026-12-25. I confirmed the same day that it works on my iPhone.
+
+## Moved edits leave nothing in the original spot
+- **Date:** 2026-12-25
+- **Decision:** When I move something I made editable, no copy stays where it was.
+- **How it's built (Claude's choice):** the pieces are erased from the picture when they become editable, and the untouched picture is kept as a hidden "(original)" layer for Compare. Older captures are cleaned when I open them. Deleting an editable part doesn't bring the old pieces back; undo does.
+- **Source:** My request in Claude Code; `PLAN.md`.
+- **Status:** Current. Live 2026-12-25, not yet confirmed by me.
+
+## Premium look: milled graphite, front page home screen, six moments
+- **Date:** 2026-12-25
+- **Decision:** Milled graphite, blue only for selections and Send, one redrawn icon set and our own pointers. Settings start with a drawing of the object, and any number can be dragged. Lettering stays Inter, set properly. The home screen is Front page, mixed with an always-there search bar, the big color background of my last design, and project covers holding floating stacks, plus a better empty screen. All six moments: Send takes the design apart, designs open out of their card, what I drag lifts, panels step back, light follows the pointer, numbers roll.
+- **Why:** I want it to look like it's worth $100,000, for me and people I show it to. It must work on mobile. I saw a picture of the home screen before saying "Build it".
+- **How it's built (Claude's choices):** each stack layer draws one screen of a design, because whole very large designs stalled for about 0.4 seconds. "What changed" counts only edits made on that device, and otherwise says when the design last changed. The iPhone can search but not create.
+- **Open:** New design is still blue; I decide whether it stays.
+- **Source:** My picks and "Build it" in Claude Code; `PLAN.md`.
+- **Status:** Current. Live 2026-12-25, not yet confirmed by me.

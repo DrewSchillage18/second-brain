@@ -1,4 +1,4 @@
-# Bible App - Decision Log
+# My Cross - Decision Log
 
 ## Private site, like Taskflow
 - **Date:** 2026-12-22
@@ -48,7 +48,7 @@
 
 ## Clickable design approved, with four changes
 - **Date:** 2026-12-22
-- **Decision:** I approve the [Bible App design](https://claude.ai/artifact/W8uBcFggg7e3zdDn6pL5ZW) with these changes:
+- **Decision:** I approve the [My Cross design](https://claude.ai/artifact/W8uBcFggg7e3zdDn6pL5ZW) with these changes:
   - A number above the text size slider, in both places it appears.
   - A place to see which books, chapters and verses I've read.
   - The + must not cover the words "New collection".

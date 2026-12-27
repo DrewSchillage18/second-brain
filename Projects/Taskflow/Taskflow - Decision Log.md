@@ -519,6 +519,7 @@
 - **Why:** more useful than edits only (it can test); I chose it over the "edit files only" recommendation.
 - **Source:** Claude Code chat, 2026-12-22 (v627).
 - **Update 2026-12-23:** Taskflow changes are now the exception to "no deploying". When a delegated Session changes the app, the Mac raises the version, rebuilds both upload folders, runs the checks, deploys both sites and confirms they're live, with no click from me. If a check fails, the session doesn't finish, or Claude holds it back, nothing goes live and the task's notes say why. Publishing, pushing and messaging are still left for me.
+- **Update 2026-12-27:** when I send Claude a task, it gets done. A Session may do everything the task itself asks for, also outside its folder, and it can now change this vault. It deploys, publishes, pushes, messages or deletes for good only when the task says to. Payments and passwords stay with me. If something is blocked, it does the rest and names the one step I have to do. Why: the My Cross rename came back undone because Sessions had to stay in their folder.
 - **Status:** Current
 
 ## Flo: the side task nudge is a robot in the Claude app
@@ -542,6 +543,20 @@
 - **Source:** Claude Code chat, 2026-12-23.
 - **Status:** Current
 
+## Very dark icon colors show lighter in dark mode
+- **Date:** 2026-12-25
+- **Decision:** in dark mode only, Taskflow shows very dark icon colors (v649) and project colors (v650) a bit lighter. The saved color stays as picked.
+- **Why:** `#1C2A36` was too faint to see on the dark background.
+- **Source:** Claude Code chat, 2026-12-25.
+- **Status:** Reversed 2026-12-25 (v655). I liked the dark icons how they were before, so very dark colors show as picked.
+
+## Pin and Send to Claude live in the task page's ⋯ menu
+- **Date:** 2026-12-25
+- **Decision:** on the task page, Pin and Send to Claude sit in the ⋯ menu under Template (v651), and the top bar shows only ⋯ and Save Task. At Full width every button still shows in the bar.
+- **Why:** it's how I drew it in Design Studio. The handoff didn't show the order of the last two, so Claude put Pin first.
+- **Source:** Design Studio handoff "Capture Dec 25, 1:48 AM", Claude Code chat, 2026-12-25.
+- **Status:** Current
+
 ## Workshop: one place to send changes and questions to Claude
 - **Decision:** Workshop (v639) is a side menu view on my copy only, built from my catalog picks (the first option on questions 1 to 15) and not from Design Studio. Changes and questions stay apart from each other and from tasks. One session does a whole batch, good changes go live even if one fails, and unclear ones come back to Holding with a question. Finished entries are deleted after 90 days.
 - **Why:** I want to stop matching Claude's report to each line and copying lines between sections. Other people shouldn't be able to send changes to an AI.
@@ -560,8 +575,44 @@
 - **Source:** Claude Code chat, 2026-12-24.
 - **Status:** Current
 
+## Relay: sending tasks to Claude from Status
+- **Decision:** the third tab in Status is called Relay. Equal columns for Delegate, Research, Learning and the next batch; two-line cards; Needs detail and Someday are small tags, not groups. A batch uses one Claude run for each kind of work: Haiku for Quick answers and Plans, Sonnet for Research, Opus for Sessions, with my Effort Optimizer on Auto. The daily limit starts at 300,000 tokens and only warns. Results are a list with a reader.
+- **Why:** I want one place to hand tasks to Claude and check what comes back, using as few tokens as possible.
+- **Source:** Claude Code chat, 2026-12-24 (catalog `Taskflow/design/claude-subview-catalog.html`).
+- **Status:** Current
+
 ## Claude runs on the Mac skip connectors
 - **Decision:** Delegate and Workshop runs don't load my connectors.
 - **Why:** loading them made one tiny question re-read about 1,025,000 tokens instead of 27,000, and those runs couldn't use them anyway.
 - **Source:** Claude Code chat, 2026-12-23.
 - **Status:** Current
+
+## Workshop notes: a side panel
+- **Decision:** Workshop gets a free notes area for loose thoughts, standing notes and testing notes.
+  - **Where:** one set of notes, the same on Plan, Check and Reports. A Notes button in the title row opens a panel beside the entries, and it stays open when I change tabs.
+  - **What Claude reads:** each note is its own card with a "Claude reads this" switch, off by default. When a batch runs, Claude reads only the notes switched on.
+  - **iPhone:** the Notes button opens a sheet over the page.
+  - **Not chosen:** a notes row above the entries, two writing boxes, a note on each entry, and links to Library notes.
+- **Why:** both stay in view, so I can write while I test, and a loose thought can't be mistaken for a request.
+- **Source:** Claude Code chat, 2026-12-25 (catalog `Taskflow/design/workshop-notes/index.html`).
+- **Status:** Current (built in v653, 2026-12-25)
+
+## Workshop's second line
+- **Decision:** the Now and Next versions sit on the left of the Plan, Check and Reports line, and Finished, History and Notes on the right (v654). This replaces "versions beside the title" in "Workshop's look follows my Design Studio handoff". The Notes button keeps its count. The arrow button beside Send batch is the same height as it. Now and Next line up with the three buttons (v656), not lower as in the design file. Plan, Check and Reports sit higher than that line, between it and the title (v658, from my handoff "Capture Dec 25, 4:00 AM"); this replaces lining them up with the buttons (v657).
+- **Why:** I laid it out this way in Design Studio and chose the whole layout, not only the three buttons that were sent.
+- **Source:** Claude Code chat, 2026-12-25 (Design Studio handoff "Capture Dec 25, 3:06 AM").
+- **Status:** Current (built in v654, 2026-12-25)
+
+## Premium look: looks only
+- **Date:** 2026-12-26
+- **Decision:** the premium restyle changes only how Taskflow looks. The setup and layout stay as they are.
+- **Why:** I don't want to change anything with the setup or layout.
+- **Source:** Claude Code chat, 2026-12-26.
+- **Status:** Current
+
+## Taskflow's look: Brand light
+- **Date:** 2026-12-27
+- **Decision:** Taskflow uses the Brand light look, with a matching light mode: near-black (or pale blue-white), with the logo's blue to green along the edges of boxes and the New button. Status and priority labels are a soft tint of their own color. Page title icons get a soft fill of their own color. The glow on titles, icons and the logo stays, and so does JetBrains Mono. Boxes lift, glow and get the spinning color ring under the pointer, as before v664. The Dashboard's small charts have a soft fill.
+- **Why:** I picked these on the Taskflow premium finish page. I also picked a quieter hover there, then undid it the same day because I liked the app better before it.
+- **Source:** Claude Code chats, 2026-12-27.
+- **Status:** Current (built in v664, old hover back in v665, 2026-12-27)

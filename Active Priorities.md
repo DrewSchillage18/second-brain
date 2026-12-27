@@ -14,9 +14,11 @@ The starting point for all open work. Each open item is written down in exactly 
 - **[[Eversite Sales Automation]]:** open items are in [[Eversite Sales Automation - Current Brief]] under "What still needs work" and "Next milestone".
 - **[[AI Agent Ecosystem]]:** open items are in [[AI Agent Ecosystem - Current Brief]] under "What still needs work" and "Next milestone".
 - **[[Design Studio]]:** open items are in [[Design Studio - Current Brief]] under "What still needs work" and "Next milestone".
-- **[[Bible App]]:** open items are in [[Bible App - Current Brief]] under "What still needs work" and "Next milestone".
+- **[[My Cross]]:** open items are in [[My Cross - Current Brief]] under "What still needs work" and "Next milestone".
 
 ## Open
+- [ ] **Vault backup is failing:** nothing has reached GitHub since 2026-12-22 00:34 ("HTTP 400" upload error, cause not found), and local saves stopped on 2026-12-24 at 15:00. I accepted the Xcode license on 2026-12-27, which was stopping local saves; check that the next hourly run saves. Then have Claude fix the upload error. The log is `/tmp/vault-backup.log`. See [[Vault Backup]]. (Added 2026-12-25.)
+- [ ] **Claude setup detox:** tick what I want on the [checklist page](https://claude.ai/artifact/LWttMxZgVpr6mr8F29Vu9a), press Begin optimizing, then type "go" in the detox chat. Nothing has changed yet. (Added 2026-12-25.)
 - [ ] **Vault, iPhone:** open the phone-only "Second Brain" vault (the one without "(iCloud)"), copy any notes that exist only there into Second Brain (iCloud), then delete it. (Added 2026-12-14.)
 - [ ] **Vault, Finder:** right-click iCloud Drive → Obsidian → Second Brain and choose "Keep Downloaded", so iCloud can't offload files the backup and Claude tasks need. (Added 2026-12-14.)
 - [ ] **Claude artifacts:** choose which of my 21 artifacts to delete and unpin the rest. Recommended: keep 8 (Taskflow, Feature Menu, Motion Menu, Tasks Redesign Menu, Library Top Layouts, Body Views Interview, Startup Animation Options, Taskflow Phone Prototype) and delete 13. All 21 are pinned now.
@@ -33,7 +35,7 @@ The starting point for all open work. Each open item is written down in exactly 
 - [ ] **Token-saving mods:** decide whether to keep `model-router` (it picks subagent models and may override the Sonnet setting in `~/.claude/settings.json`). Check each mod's code before installing more. (Added 2026-12-16.)
 - [ ] **Eversite contractor:** find my signed contractor terms and get the commission rules in writing; note where they're kept in [[Contractor Admin]]. (Added 2026-12-07.)
 - [ ] **/taskflow-project status reminders:** check them on the next real run: the 🔁 line in each new task, the list in chat and the status colors; also check that Status Colors and Next steps have switches in `/mods`. (Added 2026-12-22.)
-- [ ] **Cache Clock:** after restarting the app, check that the clock comes back when I return to a chat (it needs one reply with 0.4.3 first). Also type `/clear`, send a message, and check that the clock shows and `/keepwarm` works. (Added 2026-12-23.)
+- [ ] **Cache Clock:** after restarting the app, check that the clock comes back when I return to a chat (it needs one reply with 0.4.3 first). Also type `/clear`, send a message, and check that the clock shows and `/keepwarm` works. The clock should also say 1 hour again, now that the Xcode license is accepted; keep warm is safe to use once it does. (Added 2026-12-23.)
 
 ## Completed
 - [x] **Plugins, skills and mods:** my changes are wrapped up (see [[Claude Code Mod Changes]] and [[Plugins, Mods and Skills]]). (2026-12-22)
