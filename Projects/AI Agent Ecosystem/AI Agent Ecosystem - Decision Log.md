@@ -80,3 +80,10 @@
 - **Source:** My request in the Agentic OS project chat.
 - **Status:** Current
 
+## One vault for several AIs, with different permissions
+- **Date:** 2026-12-27
+- **Decision:** `AGENTS.md` is the one rulebook. Claude administers the vault, ChatGPT drafts from Codex mode into `~/Vault Intake`, and any other AI (including future agents) gets no access until I approve it.
+- **Why:** ChatGPT can contribute without Claude passing everything along, and the vault stays mine, not one AI's.
+- **Source:** [[Second Brain Multi-AI Handoff 2026-12-27]]; pilot status in [[Active Priorities]].
+- **Status:** Current
+

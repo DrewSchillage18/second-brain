@@ -17,7 +17,7 @@ The starting point for all open work. Each open item is written down in exactly 
 - **[[My Cross]]:** open items are in [[My Cross - Current Brief]] under "What still needs work" and "Next milestone".
 
 ## Open
-- [ ] **ChatGPT vault pilot:** on 2026-12-27 a Codex-mode test passed (read the rules, saved a draft in `~/Vault Intake`, was blocked from the canary file and `Inbox`). Still open: the `artifact_session` JavaScript tool is untested, ChatGPT-mode chats don't apply the limits and can read the whole vault, and the draft import, sync and rollback checks. The two-week pilot hasn't started. See [[Second Brain Multi-AI Handoff 2026-12-27]]. (Added 2026-12-27.)
+- [ ] **ChatGPT vault pilot:** started 2026-12-27; review it with Claude on or after 2027-01-10 (draft quality, rework, duplicates or bad links, boundary problems, backups, time and tokens). Vault work is in Codex mode only; drafts land in `~/Vault Intake`, and I ask Claude to import them. Accepted risks: the `artifact_session` JavaScript tool is untested, and ChatGPT mode has only a written rule, no enforced limit. iPhone sync not checked. See [[Second Brain Multi-AI Handoff 2026-12-27]]. (Added 2026-12-27.)
 - [ ] **Vault, second backup:** set up a Time Machine drive; GitHub and one zip in `~/Backups` are the only copies outside iCloud. (Added 2026-12-27.)
 - [ ] **Claude setup detox:** tick what I want on the [checklist page](https://claude.ai/artifact/LWttMxZgVpr6mr8F29Vu9a), press Begin optimizing, then type "go" in the detox chat. Nothing has changed yet. (Added 2026-12-25.)
 - [ ] **Vault, iPhone:** open the phone-only "Second Brain" vault (the one without "(iCloud)"), copy any notes that exist only there into Second Brain (iCloud), then delete it. (Added 2026-12-14.)
