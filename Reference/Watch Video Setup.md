@@ -14,3 +14,5 @@ I wanted no payment and no keys. The other plugin, `watch` (by Taoufik), has far
 - Python 3.15 is too new for `faster-whisper`; `av` 19 crashes it.
 - Claude's sandbox is allowed to write to the Watched Videos folder only (added 2026-12-22), so saving needs no Terminal step.
 - On-Mac transcription is less accurate than captions.
+- YouTube downloads need the sandbox to allow these hosts: `www.youtube.com`, `youtube.com`, `youtu.be`, `*.googlevideo.com`, `*.ytimg.com`. Checked 2026-12-28; the first try was blocked.
+- `report.docx` needs `python-docx` in the venv (`~/.watch-video/venv/bin/pip install python-docx`). Not installed 2026-12-28. Optional: the Markdown and HTML reports are still made.
