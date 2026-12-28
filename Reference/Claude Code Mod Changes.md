@@ -24,6 +24,9 @@ Source folder: `~/Downloads/token-saving-mods`. **An update from Ben AI that rep
 - After `/taskflow-project` runs in a chat, status names in Claude's replies show in Taskflow's colors. It runs on screen only, so it adds no tokens.
 - 0.1.1 added the `/mods` switch. Passed its 3 tests; neither colors nor switch seen in the desktop app yet.
 
+## watch-to-obsidian (skill)
+- My own skill: `~/.claude/skills/watch-to-obsidian/SKILL.md`. Changed 2026-12-27: each note ends with a next step (try it, save for later, skip), only useful frames are saved, only claims I might act on are checked, and edits to other notes wait for my OK. Not tried on a video yet.
+
 ## taskflow-project (skill)
 - My own skill: `~/.claude/skills/taskflow-project/SKILL.md`. It now adds a status reminder line to each new task and lists in chat when to change each status. Not tried on a real project yet.
 
