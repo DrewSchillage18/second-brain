@@ -21,8 +21,8 @@ My guide to everything I can use in Claude. Last updated 2026-12-23. Back to [[R
 | Stop a chat's cache going cold | `/keepwarm` |
 | Choose between designs or features | `/decision-catalog` |
 | Plan a project into Taskflow | `/taskflow-project` |
-| Watch a video and save notes | ask "watch this video" |
-| Improve an app or website's design | `impeccable` or `frontend-design` |
+| Watch a video | ask "watch this video" |
+| Improve an app or website's design | `frontend-design` |
 | Find a new skill | `find-skills` |
 | Clean up my Claude setup | `/detox` |
 | Be interviewed before a big job | `interview-me` |
@@ -78,7 +78,7 @@ Source folder: `~/Downloads/benai-mods`
 | Name | From | What it does | How to use | Notes |
 |---|---|---|---|---|
 | `ponytail` | Dietrich Gebert | Makes Claude write the smallest code that fully works | On by itself; `/ponytail lite`, `full` or `ultra`; "stop ponytail" | 5.3.3. See [[Ponytail Plugin]] |
-| `frontend-design` | Anthropic | Better-looking, less generic interface design | Used automatically for design work | Keeping it alongside `impeccable` |
+| `frontend-design` | Anthropic | Better-looking, less generic interface design | Used automatically for design work |  |
 | `claude-code-setup` | Anthropic | Looks at a project and suggests automations (hooks, skills, connectors) | Ask "what should I automate here?" | |
 | `watch-video` | Marcin Sufa | Lets Claude watch a video: frames plus transcript, free on my Mac | Ask "watch this video" | See [[Watch Video Setup]] |
 | `claude-platform` | Anthropic | Official documentation for building with the Claude API | Used automatically | Shows as a docs connector |
@@ -93,9 +93,11 @@ Source folder: `~/Downloads/benai-mods`
 | `handoff` | Writes a careful handoff file in the project folder, then runs checkpoint | Ask "give me a handoff" | Typing `/handoff` runs the mod instead. See [[#Handoff]] |
 | `decision-catalog` | Builds a page to compare options, pick, add notes and copy my answers back | `/decision-catalog` plus a topic | See [[Decision Catalog Skill]] |
 | `taskflow-project` | Plans a project's tasks with me and sends them into Taskflow with their order, and reminds me when to change each task's status | `/taskflow-project` | |
-| `watch-to-obsidian` | Watches a video and saves a note to the vault: main points, a next step, useful frames only; changes to other notes wait for my OK | Ask to watch or summarize a video | Notes go to [[Watched Videos]] |
+| `watch-to-obsidian` | Watches a video and saves a note to the vault (my video library) | Send a video link | See [[Watch Video Setup]] |
 | `sync-taskflow` | Copies my Taskflow data into the published Taskflow page | `/sync-taskflow` | Only works in sessions in the Taskflow folder |
 | `interview-me` | Interviews me one question at a time before work starts | Ask to be interviewed | The app lists it under "My Uploads" |
+
+Moved out on 2026-12-28: `impeccable` is in `~/.claude/detox-backup/2026-12-28/skills/`. Move the folder back to `~/.claude/skills` to restore it. (`watch-to-obsidian` was moved out the same day and restored.)
 
 ### Uploaded by me, made by someone else
 | Name | What it does | How to use | Notes |
@@ -106,7 +108,6 @@ Source folder: `~/Downloads/benai-mods`
 | Name | From | What it does | How to use | Notes |
 |---|---|---|---|---|
 | `find-skills` ✏️ | Vercel | Searches for and installs new skills | Ask "is there a skill for...?" | I added a network fix; `npx skills update` could overwrite it |
-| `impeccable` | Paul Bakaus | Designs, critiques and polishes app and website screens | `/impeccable`, or ask for a design review | 4.13.16 |
 
 ### Come with a plugin
 | Name                            | Plugin            | What it does                     |
@@ -184,12 +185,12 @@ Source folder: `~/Downloads/benai-mods`
 ## Connectors
 Links to outside services. They sit next to plugins in the app.
 
-| Name | What it does | State on 2026-12-22 |
+| Name | What it does | State on 2026-12-28 |
 |---|---|---|
 | Airtable | Bases, records, forms and automations | Connected |
 | Make | Automation scenarios | Connected |
-| Render | Hosting for websites and services | Connected |
-| Claude Docs | Shared documents | Connected |
+| Render | Hosting for websites and services | Turned off 2026-12-28 |
+| Claude Docs | Shared documents | Turned off 2026-12-28 |
 | Notion | Notion pages | Added, turned off |
 
 ---

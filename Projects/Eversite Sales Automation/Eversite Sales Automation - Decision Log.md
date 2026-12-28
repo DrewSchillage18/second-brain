@@ -182,4 +182,11 @@
   - Gas stations and low-ticket retail are off walk-in routes (I turned down Johnny's Conoco and Land of Sports).
 - **Why:** the leads were for a face-to-face day the next morning, and I wanted them in Prospects and batched that night.
 - **Source:** `ROUTE_2026-12-16_DRAFT.md`, `PROSPECTS_FIELDS_2026-12-16.md`, `HANDOFF_2026-12-15.md` in the workspace.
-- **Status:** Current. Earlier exceptions: 12/9 (11 Baton Rouge roofers), 12/13 (Test Plumbing and 4 Baton Rouge HVAC leads).
+- **Status:** Superseded 2026-12-28 (see below). Earlier exceptions: 12/9 (11 Baton Rouge roofers), 12/13 (Test Plumbing and 4 Baton Rouge HVAC leads).
+
+## Claude adds approved leads to Prospects
+- **Date:** 2026-12-28
+- **Decision:** Once I approve a lead, Claude adds it to Prospects without asking again, after a duplicate check. Leads I send from Lead Deck aren't added twice. A lead I haven't approved is never added.
+- **Why:** I want approved leads added without doing it by hand or confirming each exception.
+- **Source:** `GUARDRAILS.md` rule 3 in the workspace (rewritten in the detox).
+- **Status:** Current. Replaces "I add each lead by hand" in the earlier lead-flow decisions.

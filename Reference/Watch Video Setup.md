@@ -4,7 +4,7 @@ How Claude watches videos for me: free, no API keys, on the Mac, saved into this
 
 ## Parts
 - **`watch-video` plugin** (by Marcin Sufa): downloads the video, extracts frames, gets a transcript (the video's captions if it has them, otherwise transcribed on the Mac).
-- **`watch-to-obsidian` skill** (`~/.claude/skills/watch-to-obsidian/SKILL.md`): runs it, reads every frame, saves a note under [[Watched Videos]].
+- **`watch-to-obsidian` skill** (in `~/.claude/skills/watch-to-obsidian`): runs it, reads every frame, saved a note under [[Watched Videos]].
 - **Tools:** Homebrew, `ffmpeg`, and Python 3.13 in `~/.watch-video/venv` with `faster-whisper`, `yt-dlp` and `av<19`; speech model `small.en` downloaded.
 
 ## Why this one

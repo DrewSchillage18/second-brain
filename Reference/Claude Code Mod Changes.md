@@ -25,6 +25,7 @@ Source folder: `~/Downloads/token-saving-mods`. **An update from Ben AI that rep
 - 0.1.1 added the `/mods` switch. Passed its 3 tests; neither colors nor switch seen in the desktop app yet.
 
 ## watch-to-obsidian (skill)
+- Turned off in the 2026-12-28 detox and restored the same day, for the YouTube/TikTok video library.
 - My own skill: `~/.claude/skills/watch-to-obsidian/SKILL.md`. Changed 2026-12-27: each note ends with a next step (try it, save for later, skip), only useful frames are saved, only claims I might act on are checked, and edits to other notes wait for my OK. Not tried on a video yet.
 
 ## taskflow-project (skill)
