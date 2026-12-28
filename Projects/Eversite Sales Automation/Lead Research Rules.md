@@ -21,6 +21,7 @@ A lead is Ready only with all three:
 Calling and visiting are judged separately:
 - **Call:** needs a verified public business number. A main office number counts.
 - **Visit:** Hammond only at first; needs a confirmed street address, walk-ins, and a verified stop-by window.
+- **Walk-in rule (approved 2026-12-09):** an office or storefront with posted public hours counts as accepting walk-ins unless it says appointment-only.
 
 ## Intent tiers (added 2026-12-14)
 Leads who asked for help come first. Every lead gets a tier, and batches list them in this order:
@@ -41,6 +42,7 @@ A Tier 1 lead still has to pass every Ready rule. The opener says where I saw th
 The reason to contact, source links, the date checked, and an opener based on what was observed.
 
 ## Guardrails (`GUARDRAILS.md`)
+Workspace files (`~/Documents/ChatGPT/Sales/Eversite-Claude-Code-Workspace`): `MASTER_PROMPTS.md`, `READY_RULES.md`, `GUARDRAILS.md`.
 - Research stays in staging. I approve and enter each lead myself, and I do all outreach.
 - Live accounts and changes need my approval, as the file describes.
 
