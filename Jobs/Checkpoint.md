@@ -20,6 +20,13 @@
 7. Give anything new a proper home too, not just a daily note entry. Update the relevant note (such as a project's Current Brief or Decision Log), or create one in the right folder and add it to that folder's index.
 8. Keep [[Plugins, Mods and Skills]] current: run `python3 "$HOME/Library/Mobile Documents/iCloud~md~obsidian/Documents/Second Brain/Jobs/check_plugin_guide.py"` and add a row for anything it lists. Also add any connector or skill in this chat's lists that the note lacks, and update rows for anything installed, changed or removed in this chat. Do this even if the rest of the checkpoint is already covered. If nothing is new, change nothing.
 9. Read back what you changed to confirm it saved, then reply with the entry you wrote.
+10. **File any pending ChatGPT checkpoint.** Check `Vault Intake/` for files named `* Checkpoint.md` with `source_ai: ChatGPT` in the header. For each one:
+    - Check that its sections are complete. If one is missing, say so in the entry instead of guessing.
+    - Copy its "What Got Done", "Still In Progress", "Decisions Made" and "Notes Touched" into today's `## Entries` as a `### HH:MM — <title>` entry, marked as coming from ChatGPT. Use the time from the draft's heading.
+    - Apply the changes listed under "For the administrator", after checking each one against the vault's rules.
+    - Add the entry's `## Index` bullet as in step 4.
+    - Move the draft to `Archive/Vault Intake/` once filed. Don't delete it. If that folder doesn't exist, create it with an index note named `Vault Intake.md` and add it to `Vault Index.md`.
+    - Report any draft that couldn't be filed, and why.
 
 ## Lessons
 <!-- When I correct how a checkpoint was done, add the lesson here so it's right next time. -->

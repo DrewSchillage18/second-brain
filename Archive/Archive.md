@@ -13,3 +13,4 @@
 - [[Weekly Review 2026-12-20]] — Weekly tidy-up: indexes fine and backup healthy; old links to the deleted Eversite Import note, and the 12/7 Eversite follow-ups look stale.
 - [[Eversite Preparation (2026-10-01)]] — My first Eversite research doc; replaced by the Eversite Textbook.
 - [[Eversite Setup Walkthrough]] — Step-by-step guide for building the Eversite folder by hand, with every note's format and draft text. Done 2026-12-08.
+- [[Vault Intake]] — Folder of ChatGPT checkpoint drafts after Claude has filed them. Contains the fictional pilot draft.

@@ -22,7 +22,7 @@ New to this vault, or need a reminder how it works? Read [[How This Vault Works]
 - [[Personal]] — Personal projects, preferences and anything about me Claude should know.
 - [[Templates]] — Starting layouts for daily notes and jobs.
 - [[Attachments]] — Images and files pasted into notes. Obsidian fills it automatically.
-- [[Archive]] — Inactive notes. Not searched unless asked.
+- [[Archive]] — Inactive notes. Not searched unless asked. Includes `Archive/Vault Intake/`, where ChatGPT checkpoint drafts go after Claude files them.
 
 ## About me
 - **Work:** I sell for Eversite, a website-as-a-service and digital marketing company (see [[Eversite]]), and I also build personal tools with Claude.
