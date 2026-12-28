@@ -10,4 +10,4 @@
 
 ## Contents
 - [[2026-12-27 1619 Pilot test]] — Made-up test draft from ChatGPT, imported by Claude to check the pilot; safe to archive.
-- [[Weekly Review 2026-12-20]] — Weekly tidy-up: indexes fine and backup healthy; old links to the deleted Eversite Import note, and the 12/7 Eversite follow-ups look stale.
+- [[Weekly Review 2026-12-27]] — Weekly tidy-up: indexes fine and backup working again; 12/7 Eversite follow-ups look stale.
