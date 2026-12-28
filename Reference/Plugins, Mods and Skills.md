@@ -231,7 +231,7 @@ The mod and the skill share a template and both checkpoint, but their instructio
 ### Detox
 - **Sessions only:** type `/detox` and say "sessions only". It normally covers five areas, and limiting it to one hasn't been tried.
 - **Choose Archive over Delete:** archived sessions can be brought back, deleted ones can't.
-- **The installed copy is incomplete (2026-12-25):** it has only `SKILL.md`, without its scripts, page template and references. Until I upload the whole folder again, Claude has to use `~/Documents/Claude/detox`.
+- **Full copy installed (2026-12-28):** uploaded again with its scripts, page template and references; matches `~/Documents/Claude/detox`.
 - **It misses my mods:** its scan looks for folders in `~/.claude/mods`, but my mods are installed as plugins, so Claude has to add them by hand.
 
 ### Other changes I made
