@@ -55,5 +55,9 @@ Source folder: `~/Downloads/token-saving-mods`. **An update from Ben AI that rep
 - Moving a file needs write access to its source folder as well as its destination. `Inbox` is not on the list, so moves out of it are blocked and need Finder.
 - Settings are validated as JSON; a session must be restarted to pick up a change.
 
+## Settings file repair (2026-12-28)
+- `~/.claude/settings.json` was not valid JSON: a stray path to `Reference/Watch Video Setup.md` sat after the closing brace. Claude Code then ignored the file, so skills and plugins failed in new sessions. The stray line is removed; the broken file is backed up as `~/.claude/settings.json.broken-2026-12-28`.
+- A fresh session then listed 22 skills and 4 plugins, and the file parsed. The cause of the stray line is not found yet.
+
 ## Checkpoint job (2026-12-28)
 - `Jobs/Checkpoint.md` step 10 files ChatGPT drafts from `Vault Intake` into today's Daily Notes without asking, then moves each one to `Archive/Vault Intake`. Each draft is copied into Daily Notes, not deleted. Approved by Drew.
