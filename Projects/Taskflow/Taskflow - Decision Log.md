@@ -616,3 +616,15 @@
 - **Why:** I picked these on the Taskflow premium finish page. I also picked a quieter hover there, then undid it the same day because I liked the app better before it.
 - **Source:** Claude Code chats, 2026-12-27.
 - **Status:** Current (built in v664, old hover back in v665, 2026-12-27)
+
+## Research goes to ChatGPT, the rest to Claude
+- **Date:** 2026-12-29
+- **Decision:**
+  - ChatGPT does Workshop's questions, Relay's Quick answer and Research, and Research from a task's own page. Claude does Plan, Session and Workshop's changes. This replaces the parts of the earlier Delegate, Workshop and Relay decisions that gave this work to Claude.
+  - ChatGPT models: Luna, Sol and Astra. Quick answer starts on Luna, Research on Sol. Workshop's model is picked when sending. The thinking level is set automatically.
+  - If ChatGPT can't do a job, it comes back with the reason. Claude never takes over.
+  - The statuses are "✦ AI" and "AI review", with a ChatGPT or Claude tag on the card. Each AI has its own daily limit.
+  - For Workshop questions ChatGPT may read the Taskflow folder, Claude's saved memory about Taskflow, and the vault within its current limits (not Eversite Sales Automation).
+- **Why:** I want research done by ChatGPT, with planning, sessions and changes left to Claude.
+- **Source:** Claude Code chat, 2026-12-29.
+- **Status:** Current (built in v669, 2026-12-29)
