@@ -239,8 +239,10 @@ See [[Claude Code Mod Changes]] for what an update would undo.
 
 ---
 
-## ChatGPT on this Mac (changed 2026-12-27)
+## ChatGPT on this Mac (changed 2026-12-27, updated 2026-12-28)
 Turned off for the vault pilot: ChatGPT's browser, computer use (both plugins) and Node tool. All local Codex work now runs under the `vault-contributor` permission profile. To undo, copy `config.toml.before-vault-pilot` over `config.toml` and `AGENTS.md.before-vault-pilot` over `AGENTS.md`, both in `~/.codex`.
+- 2026-12-28: `~/.codex/AGENTS.md` has a `## Checkpoint` section. It applies to every Codex session on this Mac and tells ChatGPT to write one draft to `~/Vault Intake` by a single file write, with no heredoc, and to stop on any error instead of creating a second file.
+- No Codex skill is installed. A skill draft is in `Documents/Codex/2026-12-28/.../second-brain-checkpoint`, unused and not installed.
 
 ---
 

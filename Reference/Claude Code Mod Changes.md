@@ -49,3 +49,11 @@ Source folder: `~/Downloads/token-saving-mods`. **An update from Ben AI that rep
 ## find-skills (skill from Vercel)
 - Only copy: `~/.claude/skills/find-skills`. Added a sandbox section so the search uses the network proxy (`NODE_USE_ENV_PROXY=1`).
 - `npx skills update` could overwrite that section or bring back the `~/.agents` copy.
+
+## Sandbox write list (2026-12-28)
+- `~/.claude/settings.json` → `sandbox.filesystem.allowWrite` now has the Second Brain `Archive/Vault Intake` folder and `~/Vault Intake`, so drafts can be filed and archived from Claude's shell. The `Reference/Watched Videos` entry was already there.
+- Moving a file needs write access to its source folder as well as its destination. `Inbox` is not on the list, so moves out of it are blocked and need Finder.
+- Settings are validated as JSON; a session must be restarted to pick up a change.
+
+## Checkpoint job (2026-12-28)
+- `Jobs/Checkpoint.md` step 10 files ChatGPT drafts from `Vault Intake` into today's Daily Notes without asking, then moves each one to `Archive/Vault Intake`. Each draft is copied into Daily Notes, not deleted. Approved by Drew.
