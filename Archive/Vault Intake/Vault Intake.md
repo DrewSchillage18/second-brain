@@ -12,3 +12,4 @@
 - [[2026-12-28 1945 Checkpoint]] — Restart checklist (work access, VPN, peripherals). Filed to Daily Notes at 19:45.
 - [[2026-12-28 1957 Checkpoint]] — Mac Desktop and Obsidian Gold work. Filed to Daily Notes at 20:13, superseded by the 20:00 draft.
 - [[2026-12-28 2000 Checkpoint]] — Mac Desktop, Golden Silk on Plash, Spotify notch. Filed to Daily Notes at 20:13.
+- [[2026-12-29 2300 Checkpoint]] — Mac Desktop: widget areas, app prices, Dock border. Filed to Daily Notes on 2026-12-29 at 23:00.
